@@ -70,7 +70,7 @@ into .cmpres and vice versa)*:\
 Blender
 ==================
 
-#### Creating a new scene
+### Creating a new scene
 Start by **decompressing the environment file** (`GameCube - Super Monkey Ball 2 - Paradise Street.zip`) to its own directory somewhere. 84 files will come out: an **.obj model**, a **.mtl file**, and 82 **.png texture files**. Once that is done, open **Blender**. If you get the splash screen, choose **General** under the *New File* column. If the splash screen does not show, go to **File \> New \> General**. Once you've done this, take a look at the **Collection pane** in the top-right. In that pane, right-click the **Camera**, the **Cube**, and the **Light** and click **Delete** on each of them so that the scene is truly empty.
 
 <p align="center">
@@ -78,7 +78,7 @@ Start by **decompressing the environment file** (`GameCube - Super Monkey Ball 2
 <sub><i>A very empty scene.</i></sub>
 </p>
 
-#### Importing the model
+### Importing the model
 Next, go to **File \> Import \> Wavefront (.obj)** and select the file
 that came out of the environment box .zip above. It should simply be
 named **Model.obj**.
@@ -88,7 +88,7 @@ named **Model.obj**.
 <sub><i>Looking a bit grey. This is because Blender's viewport doesn't show textures by default.</i></sub>
 </p>
 
-#### Enabling textures in the 3D viewport
+### Enabling textures in the 3D viewport
 The scene should come in completely gray. This is okay and is only because the viewport, by default, shows all objects with solid shading. To enable the textures, simply click the **Material Preview button** in the upper-right corner of Blender's 3D viewport:
 
 <p align="center">
@@ -103,7 +103,7 @@ The scene should come in completely gray. This is okay and is only because the v
 
 This is great! But...you might have noticed that some of the textures look a bit off. There is some black border below the net, as well as some of that same weird border around the letters on the Monkey Café sign in the back. This is totally fixable in Blender, but we can actually ignore this here: we'll use the Alpha Function in BrawlCrate so this won't show up in-game. In the long run, I've found that this is the easiest way to handle it.
 
-#### Overview of viewport controls
+### Overview of viewport controls
 Moving onward! If you are using a standard three-button mouse and are running Windows, the controls for the viewport are as follows:
 
 **Rotate the camera**: click and hold the scroll wheel down and drag the mouse around.\
@@ -111,7 +111,7 @@ Moving onward! If you are using a standard three-button mouse and are running Wi
 **Move the camera forward and backward**: Ctrl + click and hold the scroll wheel down and drag the mouse around.\
 **Camera zoom**: Scroll wheel up and down.
 
-#### Using the Peach's Castle Ground model to gauge the imported model's size
+### Using the Peach's Castle Ground model to gauge the imported model's size
 The first thing we need to do once we have the environment loaded is to see how it compares to the size Fortune Street is expecting. In most cases, Fortune Street will want an environment box that is **much smaller** than the one we are importing. As such, we need to measure this and scale down to match what the game expects. Enter the *Peach's Castle Ground model*: it is okay to go larger than this but try and be in the same ballpark. Going dramatically higher is not likely to work in my experience. To check, **import the Peach's Castle Grounds file** by going to **File > Import > Collada (.dae)**.
 
 <p align="center">
@@ -133,7 +133,7 @@ Once it imports, it will be selected automatically. It looks like it is under th
 <sub><i>Object Properties!</i></sub>
 </p>
 
-#### Resizing the model
+### Resizing the model
 From here, we can scale things down. However, in order to do so, you need to use the **Alt** key. Just typing a number and pressing enter will only apply the value to one of the selected objects, but pressing **Alt + Enter** applies it to all of them. Try changing this to **0.25** in each of the **Scale X**, **Scale Y**, and **Scale Z** boxes, pressing **Alt + Enter** to confirm each of the values. If you mess up, **Ctrl + Z** to undo works.
 
 **Import the Castle Grounds** again as you did above and observe.
@@ -143,7 +143,7 @@ From here, we can scale things down. However, in order to do so, you need to use
 <sub><i>Better!</i></sub>
 </p>
 
-#### Rotating the environment
+### Rotating the environment
 This is in the right direction and I feel good about starting here at least. One thing though, I'd like to rotate the environment so that the player is facing the Monkey Café as it is in the actual game. The camera in-game is going to face the direction of that path. I've drawn the arrows on the next image to illustrate the direction of the camera and the type of rotation we're going to have to do to get this to line up.
 
 <p align="center">
@@ -160,7 +160,7 @@ This is in the right direction and I feel good about starting here at least. One
 <sub><i>Woo!</i></sub>
 </p>
 
-#### Moving the environment
+### Moving the environment
 It's a little far back though. Let's move it slightly forward by moving the environment in the opposite direction of the Monkey Café. **Delete the Castle Grounds object** again, **click into the Viewport**, make sure you are in **Object Mode**, then **press A** to **select all the Meshes**. Click the **Move tool** on the left side of the Viewport, and **use the** **Gizmo** in the middle to move the environment a bit in that direction. **Click the green arrow** and **drag away from the Café**. Do your best to estimate an amount that will allow that road to overlap the net approximately halfway.
 
 <p align="center">
@@ -185,7 +185,7 @@ I ended up going about **-2.5m** on the **Location Y** axis, if it helps to know
 
 Now that this has been done, we're ready to begin the process of saving and exporting the file.
 
-#### Packing external files into the .blend file
+### Packing external files into the .blend file
 First, **pack the textures into the .blend file** so they don't get lost. Go to **File > External Data > Pack All into .blend**.
 
 <p align="center">
@@ -199,7 +199,7 @@ At the bottom of the window, you should see a prompt telling you the files have 
 <sub><i>The dark deed you have requested is done.</i></sub>
 </p>
 
-#### Separating the model into objects by material
+### Separating the model into objects by material
 Next, we want to **separate everything by its material**. This is because BrawlCrate reads textures on a per-object basis. So rather than the six objects we have now, we need each polygon that has its own texture to be a separate item. In the image below, the first three would work fine since the objects only have one Material, but the last one would not as it is one Object with five materials.
 
 <p align="center">
@@ -213,7 +213,7 @@ Luckily, Blender has a button for this. Use the drop-down menu in the top-left o
 <sub><i>Split by Material is a little unwieldy, but it's going to make things work a lot better in BrawlCrate.</i></sub>
 </p>
 
-#### Removing a mesh we don't want to deal with (lol)
+### Removing a mesh we don't want to deal with (lol)
 Looking at the Mesh though...there's something here that isn't right. If
 we compare what we see in Blender with what it looks like in its actual
 game, Super Monkey Ball 2, you'll see that there is a lot of untextured
@@ -238,7 +238,7 @@ All that shadowing mesh is one object, **all.032**. You can either grab it by **
 <sub><i>It's fiiiiine. Right, guys?</i></sub>
 </p>
 
-#### Saving the .blend file and exporting the model to .fbx
+### Saving the .blend file and exporting the model to .fbx
 From here, we're ready to save and export. **Save the .blend file** somewhere you will know where to find it by using **File \> Save**, then **click into the Scene Collection pane** and **press A** **to select everything**. Then go to **File \> Export \> FBX (.fbx)**. On this screen, **change the Path Mode to Copy** and **click the tiny button** just to the right of that menu to enable embedding of textures. Next, **deselect all Object Types** except **Mesh**, then under **Armature**, **uncheck Add Leaf Bones**. Name the file and save it somewhere you will be able to find it.
 
 <p align="center">
@@ -246,8 +246,8 @@ From here, we're ready to save and export. **Save the .blend file** somewhere yo
 <sub><i>Do all these things before you export!</i></sub>
 </p>
 
-### Autodesk FBX Converter
-#### Converting the .fbx file to .dae
+## Autodesk FBX Converter
+### Converting the .fbx file to .dae
 Now, open **Autodesk FBX Converter** and **add the .fbx file** you just exported as a **Source file**. Change the **Destination Format** to **DAE Collada**, then click **Convert**.
 
 <p align="center">
@@ -264,7 +264,7 @@ Once this has been done, a **.dae file with the same filename** should appear in
 
 BrawlCrate
 =====================
-#### Creating a new BRRES file
+### Creating a new BRRES file
 In BrawlCrate, **create a new BRRES file** by choosing **File > New > Archives > BRRES Resource Pack**.
 
 <p align="center">
@@ -272,7 +272,7 @@ In BrawlCrate, **create a new BRRES file** by choosing **File > New > Archives >
 <sub><i>New file ahoy!</i></sub>
 </p>
 
-#### Importing textures to the BRRES file
+### Importing textures to the BRRES file
 Once done, a **NewBRRESNode** should appear in the list on the left side. To add textures to it, **right-click that node**, then go to **Import > Textures**.
 
 <p align="center">
@@ -289,7 +289,7 @@ Go to the .fbm folder that was created earlier and **select all 82 textures**. U
 
 Once that is complete, go ahead and save the file. Click **File > Save** and place it somewhere. Next, it's time to import the model. 
 
-#### Importing models to the BRRES file
+### Importing models to the BRRES file
 **Right-click the main node**, then click **Import > Models**. Find and select **the .dae file** we exported from Autodesk FBX Converter.
 
 <p align="center">
@@ -306,7 +306,7 @@ On import, make sure the **model** **Version is 11**. That one is 100% required 
 
 You should now see the model appear both in the list and in the preview panel in the bottom right. This is good! We now need to change some settings in its default shader to be compatible with Fortune Street. 
 
-#### Configuring shader settings
+### Configuring shader settings
 **Click the + sign** to the left of the model, then **expand Shaders \> Shader 0 \> Stage0**. Select **Stage0**.
 
 In the upper-right corner, you should see a list of options. Some of these options exist under multiple headers, so be careful to choose the correct ones. Under **bTEV Color Output**, change **Scale** from **MultiplyBy4** to **MultiplyBy2**. We may need to bump this down to **MultiplyBy1** in some cases, but in almost all cases that I have seen so far, **MultiplyBy4** results in a very bright and washed out image.
@@ -318,7 +318,7 @@ Next, scroll down and under **cTEV Alpha Output**, change **Selection C** to **Z
 <sub><i>bTEV Color Output Scale \> MultiplyBy2, and cTEV Alpha Output C \> Zero and D \> TextureAlpha.</i></sub>
 </p>
 
-#### Configuring material settings for fully- or partially-transparent textures
+### Configuring material settings for fully- or partially-transparent textures
 Now, we have another bit of tedium ahead of us. We haven't yet dealt with the transparency issue we mentioned earlier, so there are still black borders around everything that should be partially transparent. *(You can see this by right-clicking the model and choosing Preview, though the controls to navigate the viewport are different than Blender's are and explaining them fully here is outside the scope of this guide. You can see a detailed explanation of the controls by clicking the arrow at the top of the Advanced Model Editor window, then choosing the View menu \> Help.)*
 
 <p align="center">
@@ -347,7 +347,7 @@ Now, when you right-click the model and choose Preview, you should see a mostly-
 <sub><i>Holy carp! It looks a little dark, but it often does versus the actual game. We need to see it in-game to know if we should bump its MultiplyBy value to 4 or not.</i></sub>
 </p>
 
-#### Importing the default Intro and Switch camera animations
+### Importing the default Intro and Switch camera animations
 Now that it looks okay, let's **add the Intro and Switch camera files**. You can do this by **right-clicking the main node**, then choosing **Import > Scene Settings**, then choosing **the .scn0 files in the Helper Files zip** linked at the top of this document.
 
 <p align="center">
@@ -358,8 +358,8 @@ Now that it looks okay, let's **add the Intro and Switch camera files**. You can
 
 Finally, **save the BRRES file** by going to **File > Save**. 
 
-### NTCompress
-#### Compressing the .brres file into .cmpres
+## NTCompress
+### Compressing the .brres file into .cmpres
 Now, we need to get it **compressed into a .cmpres file** that we can then **swap into a Fortune Street ISO**. We use **NTCompress.exe** for this. **Copy the ntcompress.exe file** to the same directory as the .brres file you just saved, and **open a PowerShell window to that directory**. An easy way to do this in Windows 10 is to **hold Shift**, then **right-click in the empty space** next to the .brres and ntcompress.exe files, then choose **Open PowerShell window here** in the context menu.
 
 <p align="center">
@@ -382,8 +382,8 @@ into bg003_EN.cmpres**. The command to do this is as follows:
 <sub><i>Now we have a bg003_EN.cmpres file to swap into an ISO!</i></sub>
 </p>
 
-### Adding the Files to the Fortune Street ISO
-#### Moving the .cmpres file
+## Adding the Files to the Fortune Street ISO
+### Moving the .cmpres file
 Our goals from here are to **swap in our environment**, then **edit the corresponding scene file to properly reference the new file**. This is
 simple to do. Take your .cmpres file and **name it bg103_EN.cmpres**, then **copy it to \\\_working_directory\\DATA\\files\\bg\\langEN**.
 You will be asked if you want to replace an existing file. Click **Yes** on that prompt.
@@ -393,7 +393,7 @@ You will be asked if you want to replace an existing file. Click **Yes** on that
 <sub><i>Your new file should be in the folder now, and you can tell because its Date Modified timestamp won't match the other files.</i></sub>
 </p>
 
-#### Moving the .scene file
+### Moving the .scene file
 Let's move onto the .scene file. Go up a couple directories to the **files** folder, then navigate to the **scene** folder. What we want to do is take the empty/template scene file from the **Helper Files zip** linked at the top of this document and replace the appropriate scene file that matches our new environment. Because we swapped the background in on *bg103_EN.cmpres*, let's **replace bg103.scene**. Take the helper .scene file, **name it bg103.scene**, then **replace the file by the same name in \\\_working_directory\\DATA\\files\\scene\\**.
 
 <p align="center">
@@ -401,7 +401,7 @@ Let's move onto the .scene file. Go up a couple directories to the **files** fol
 <sub><i>Make sure to replace the same number of both bg and scene!</i></sub>
 </p>
 
-### Editing the .scene file
+## Editing the .scene file
 Now we need to edit that .scene file to properly reference the model (or models) that we imported to the .brres file inside that .cmpres file. If you're using Notepad++, **right-click the bg103.scene file** and **choose Edit With Notepad++.**
 
 <p align="center">
