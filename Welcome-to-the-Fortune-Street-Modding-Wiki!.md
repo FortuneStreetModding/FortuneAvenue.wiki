@@ -1,4 +1,4 @@
-Welcome to the Fortune Street Modding Wiki! We currently have three guides available:
+We currently have three guides available:
 
 * [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments)
 * [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music)
