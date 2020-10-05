@@ -1,9 +1,12 @@
 ### What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
-<https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>\
-\
+<https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
+
 **The helper files:**<br> 
 <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
+
+**Notepad++:** (or any text editor)<br>
+<https://notepad-plus-plus.org/downloads/>
 
 ### Instructions:
 There are two main goals of this section: **to replace one of the default environment files with a new .cmpres file**, and **to edit the
