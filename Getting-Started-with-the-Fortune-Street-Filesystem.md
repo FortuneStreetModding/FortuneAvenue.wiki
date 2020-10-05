@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 
 * [Getting Started](#getting-started)
    * [Extracting the Fortune Street ISO](#extracting-the-fortune-street-iso)
@@ -7,8 +7,7 @@
    * [Environment, Scene, and Music File Chart](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Getting-Started-with-the-Fortune-Street-Filesystem#environment-scene-and-music-file-chart)
 * [Next Steps](#next-steps)
 
-Getting Started
-===============
+## Getting Started
 ### Extracting the Fortune Street ISO
 There are many methods to do this, but if you have never done it before, see our guide [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO) for a deep dive on the process using [CSMM 0.94](https://github.com/nikkiwritescode/CustomStreetManager/releases).
 
@@ -27,7 +26,6 @@ There are many methods to do this, but if you have never done it before, see our
 | sound       | Holds the music files as well as Itast.brsar, an Index file of sorts for the music files in the stream subfolder.|
 
 ### How to Edit Various Aspects of the Game
-
 Many tools exist that are compatible with the files found in the Fortune Street ISO. This section of the guide will attempt to list some of them.
 
 | Aspect            | How to Edit                        |
@@ -67,9 +65,7 @@ The **BG numbers** correspond with the files located in `/files/bg/langEN/` for 
 The **Scene numbers** correspond with the files located in `/files/scene/`\
 The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
-Next Steps
-==========
-
+## Next Steps
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
 **Nikkums' House** *(where the most active FS modding-related discussion
