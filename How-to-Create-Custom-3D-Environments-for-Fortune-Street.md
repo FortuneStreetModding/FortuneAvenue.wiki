@@ -148,7 +148,7 @@ well as the stuff inside it**, then **right clicking the selection** and
 choosing **Delete**:
 
 <p align="center">
-<img src="../images/image009.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image009.png"><br>
 <sub><i>Yeet thyself from my collection, ground.</i></sub>
 </p>
 
@@ -158,7 +158,7 @@ right side of the Viewport, **click the icon that looks like a square
 with brackets around it** to open the **Object Properties pane**.
 
 <p align="center">
-<img src="../images/image011.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image011.png"><br>
 <sub><i>Object Properties!</i></sub>
 </p>
 
@@ -173,7 +173,7 @@ Z** to undo works.
 **Import the Castle Grounds** again as you did above and observe.
 
 <p align="center">
-<img src="../images/image012.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image012.png"><br>
 <sub><i>Better!</i></sub>
 </p>
 
@@ -185,7 +185,7 @@ arrows on the next image to illustrate the direction of the camera and
 the type of rotation we're going to have to do to get this to line up.
 
 <p align="center">
-<img src="../images/image014.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image014.png"><br>
 <sub><i>It's really hard to see here, but the path is pointing northeast, the same direction as the arrow near the net.</i></sub>
 </p>
 
@@ -204,7 +204,7 @@ it is what we expect. I've (poorly) traced the outline in this next
 screenshot to make it easier to see, but it does look correct.
 
 <p align="center">
-<img src="../images/image016.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image016.png"><br>
 <sub><i>Woo!</i></sub>
 </p>
 
@@ -219,7 +219,7 @@ Café**. Do your best to estimate an amount that will allow that road to
 overlap the net approximately halfway.
 
 <p align="center">
-<img src="../images/image018.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image018.png"><br>
 <sub><i>Grab the green arrow and drag it.</i></sub>
 </p>
 
@@ -228,7 +228,7 @@ to know that. **Import the Castle Ground** file again and see where we
 are. *(Outlined here again for ease of viewing)*
 
 <p align="center">
-<img src="../images/image019.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image019.png"><br>
 <sub><i>This is close!</i></sub>
 </p>
 
@@ -246,8 +246,8 @@ choose **All Transforms**. The values in the **Object Properties pane**
 should **return to their default values** mentioned above.
 
 <p align="center">
-<img src="../images/image021.png"><br>
-<img src="../images/image023.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image021.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image023.png"><br>
 <sub><i>Back to defaults!</i></sub>
 </p>
 
@@ -258,7 +258,7 @@ First, **pack the textures into the .blend file** so they don't get
 lost. Go to **File \> External Data \> Pack All into .blend**.
 
 <p align="center">
-<img src="../images/image024.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image024.png"><br>
 </p>
 
 At the bottom of the window, you should see a prompt telling you the
@@ -267,7 +267,7 @@ doesn't rely on any external paths. This makes the file portable,
 shareable, and easier to deal with in general.
 
 <p align="center">
-<img src="../images/image025.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image025.png"><br>
 <sub><i>The dark deed you have requested is done.</i></sub>
 </p>
 
@@ -279,7 +279,7 @@ work fine since the objects only have one Material, but the last one
 would not as it is one Object with five materials.
 
 <p align="center">
-<img src="../images/image027.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image027.png"><br>
 </p>
 
 Luckily, Blender has a button for this. Use the drop-down menu in the
@@ -289,7 +289,7 @@ but when it completes you should see a lot of objects in the Collection
 pane. This is exactly what we want.
 
 <p align="center">
-<img src="../images/image028.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image028.png"><br>
 <sub><i>Split by Material is a little unwieldy, but it's going to make things work a lot better in BrawlCrate.</i></sub>
 </p>
 
@@ -299,12 +299,12 @@ game, Super Monkey Ball 2, you'll see that there is a lot of untextured
 white mesh here.
 
 <p align="center">
-<img src="../images/image031.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image031.png"><br>
 <sub><i>What we see in Blender</i></sub>
 </p>
 
 <p align="center">
-<img src="../images/image032.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image032.png"><br>
 <sub><i>What it looks like in-game. Notice this should be dark and semi-transparent.</i></sub>
 </p>
 
@@ -323,7 +323,7 @@ selected, **right-click it in the Scene Collection pane** and choose
 **Delete**. This is good enough for now.
 
 <p align="center">
-<img src="../images/image034.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image034.png"><br>
 <sub><i>It's fiiiiine. Right, guys?</i></sub>
 </p>
 
@@ -338,7 +338,7 @@ just to the right of that menu to enable embedding of textures. Next,
 be able to find it.
 
 <p align="center">
-<img src="../images/image036.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image036.png"><br>
 <sub><i>Do all these things before you export!</i></sub>
 </p>
 
@@ -347,7 +347,7 @@ exported as a **Source file**. Change the **Destination Format** to
 **DAE Collada**, then click **Convert**.
 
 <p align="center">
-<img src="../images/image038.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image038.png"><br>
 <sub><i>This is a lot of arrows, but it should show Converted in the end.</i></sub>
 </p>
 
@@ -358,7 +358,7 @@ the scene's 82 texture files. These are ready to **import to
 BrawlCrate**.
 
 <p align="center">
-<img src="../images/image040.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.pngimages/image040.png"><br>
 <sub><i>The .dae file and the textures inside the .fbm folder can be imported to BrawlCrate. Textures first. We'll handle this in the next section.</i></sub>
 </p>
 
