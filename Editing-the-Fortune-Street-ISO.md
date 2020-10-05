@@ -1,13 +1,13 @@
 ### Table of Contents
 
-* [What You Need](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#what-you-need)
-* [Instructions](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#instructions)
-   * [Extracting CSMM](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#extracting-csmm)
-   * [Editing the batch file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-batch-file)
-   * [Moving the .cmpres file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#moving-the-cmpres-file)
-   * [Editing the .scene file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-scene-file)
+* [What You Need](#what-you-need)
+* [Instructions](#instructions)
+   * [Extracting CSMM](#extracting-csmm)
+   * [Editing the batch file](#editing-the-batch-file)
+   * [Moving the .cmpres file](#moving-the-cmpres-file)
+   * [Editing the .scene file](#editing-the-scene-file)
 * [Next Steps](#next-steps)
-* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#where-to-go-from-here)
+* [Where to Go from Here](#where-to-go-from-here)
 
 ### What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
