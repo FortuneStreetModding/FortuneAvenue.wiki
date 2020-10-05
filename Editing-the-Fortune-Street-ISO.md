@@ -6,7 +6,7 @@
    * [Editing the batch file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-batch-file)
    * [Moving the .cmpres file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#moving-the-cmpres-file)
    * [Editing the .scene file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-scene-file)
-* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#next-steps)
+* [Next Steps](#next-steps)
 * [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#where-to-go-from-here)
 
 ### What You Need:
