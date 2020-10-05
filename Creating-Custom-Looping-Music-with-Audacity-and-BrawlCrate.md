@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 
 * [What You Need](#what-you-need)
 * [Instructions](#instructions)
@@ -11,14 +11,14 @@
    * [Editing Itast.brsar](#editing-itastbrsar)
 * [Next Steps](#next-steps)
 
-### What You Need:
+## What You Need:
 **Audacity:**<br>
 <https://www.audacityteam.org/download/>
 
 **BrawlCrate:**<br>
 <https://github.com/soopercool101/BrawlCrate/releases>
 
-### Instructions
+## Instructions
 Custom music is a surprisingly important aspect for making custom environments feel truly new. All the .brstm files in this section can be found in the **\\files\\sound\\stream** directory. The main file for each environment's BGM can be found in the table above, but there are a few more files you should keep in mind if you really want to alter the feeling of the game:
 
 **12_BGM_CHANCECARD.brstm** -- Chance Card music, heard when choosing a chance card\
@@ -122,9 +122,7 @@ expect it to.
 From here, you're ready to compress your ISO back up, load it into
 Dolphin, and test it out!
 
-Next Steps
-==========
-
+## Next Steps
 If you need help getting into the ISO and editing or adding files to it, continue forward with our guide, [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO).
 
 If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate).
