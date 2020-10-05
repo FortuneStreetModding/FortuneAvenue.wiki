@@ -678,10 +678,10 @@ for each environment's BGM can be found in the table above, but there
 are a few more files you should keep in mind if you really want to alter
 the feeling of the game:
 
-12_BGM_CHANCECARD.brstm -- Chance Card music, heard when choosing a
+**12_BGM_CHANCECARD.brstm** -- Chance Card music, heard when choosing a
 chance card\
-13_BGM_STOCK.brstm -- Stockbroker theme, heard when buying stocks\
-14_BGM_AUCTION.brstm -- Auction theme, heard while an auction is active.
+**13_BGM_STOCK.brstm** -- Stockbroker theme, heard when buying stocks\
+**14_BGM_AUCTION.brstm** -- Auction theme, heard while an auction is active.
 
 These three themes are global, meaning if you swap in multiple maps, you
 can still only have one of each theme. But...if you're only putting one
@@ -805,8 +805,8 @@ aspects of the modding process)*:\
 **OpenVFX: The Blender Hub** *(for help with Blender)*:\
 <https://discord.gg/blender>
 
-For the latest Fortune Street modding tools:\
+**For the latest Fortune Street modding tools:**\
 <https://github.com/FortuneStreetModding>
 
-Additional Fortune Street discussion:\
+**Additional Fortune Street discussion:**\
 <https://gamefaqs.gamespot.com/boards/632973-fortune-street>
