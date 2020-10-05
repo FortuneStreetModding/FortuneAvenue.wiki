@@ -76,7 +76,7 @@ the **Light** and click **Delete** on each of them so that the scene is
 truly empty.
 
 <p align="center">
-<img src="../images/image001.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image001.png"><br>
 <sub><i>A very empty scene.</i></sub>
 </p>
 
@@ -85,7 +85,7 @@ that came out of the environment box .zip above. It should simply be
 named **Model.obj**.
 
 <p align="center">
-<img src="../images/image003.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image003.png"><br>
 <sub><i>Looking a bit grey. This is because Blender's viewport doesn't show textures by default.</i></sub>
 </p>
 
@@ -95,12 +95,12 @@ To enable the textures, simply click the **Material Preview button** in
 the upper-right corner of Blender's 3D viewport:
 
 <p align="center">
-<img src="../images/image004.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image004.png"><br>
 <sub><i>Let there be textures!</i></sub>
 </p>
 
 <p align="center">
-<img src="../images/image006.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image006.png"><br>
 <sub><i>Woah!</i></sub>
 </p>
 
@@ -134,7 +134,7 @@ my experience. To check, **import the Peach's Castle Grounds file** by
 going to **File \> Import \> Collada (.dae)**.
 
 <p align="center">
-<img src="../images/image008.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.png"><br>
 <sub><i>That's tiny!</i></sub>
 </p>
 
