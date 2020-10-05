@@ -39,6 +39,9 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 | UI                | A program called [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) can open the .arc files in the game folder and edit the .brlyt UI files within. |
 
 ### Environment, Scene, and Music File Chart
+In the chart below, the **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
+The **Scene numbers** correspond with the files located in `/files/scene/`\
+The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
 | BG and Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
 |:------------------:|:------------------:|:-------------------------:|:--------------------------:|
@@ -60,10 +63,6 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 |         107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
 |         108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
 |         109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
-
-The **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
-The **Scene numbers** correspond with the files located in `/files/scene/`\
-The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
 ## Next Steps
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
