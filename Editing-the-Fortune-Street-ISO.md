@@ -87,3 +87,37 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image077.png"><br>
 <sub><i>If you see your custom environment, nicely done!</i></sub>
 </p>
+
+Next Steps
+==========
+
+If you'd like to learn how to create new 3D environments for the game, continue forward with our guide, [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments).
+
+If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music).
+
+Where to Go from Here
+=====================
+
+If you need help with anything, feel free to reach out! The best place
+to reach out is on Discord: there are several active communities which
+can help with the various aspects of mod-making.
+
+**Nikkums' House** *(where the most active FS modding-related discussion
+is taking place)*:\
+<https://discord.gg/DE9Hn7T>
+
+**Brawl Knowledge Compendium** *(for help with BrawlCrate)*:\
+<https://discord.gg/s7c8763>
+
+**Custom Brawl Modding** *(for help with all non-Fortune-Street-specific
+aspects of the modding process)*:\
+<https://discord.gg/GbxJhbv>
+
+**OpenVFX: The Blender Hub** *(for help with Blender)*:\
+<https://discord.gg/blender>
+
+**For the latest Fortune Street modding tools:**\
+<https://github.com/FortuneStreetModding>
+
+**Additional Fortune Street discussion:**\
+<https://gamefaqs.gamespot.com/boards/632973-fortune-street>
