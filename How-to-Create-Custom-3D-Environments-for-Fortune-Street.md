@@ -52,9 +52,6 @@ work with the aforementioned camera files:\
 I will be using Paradise Street from Super Monkey Ball 2):*\
 <https://www.models-resource.com/gamecube/supermonkeyball2/model/33080/>
 
-\-**Audacity** (for music editing):\
-<https://www.audacityteam.org/download/>
-
 Blender
 ==================
 
