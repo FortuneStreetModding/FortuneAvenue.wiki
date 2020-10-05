@@ -15,6 +15,7 @@
    * [Separating the model into objects by material](#separating-the-model-into-objects-by-material)
    * [Removing a mesh we don't want to deal with (lol)](#removing-a-mesh-we-dont-want-to-deal-with-lol)
    * [Saving the .blend file and exporting the model to .fbx](#saving-the-blend-file-and-exporting-the-model-to-fbx)
+* [Autodesk FBX Converter](#autodesk-fbx-converter)
    * [Converting the .fbx file to .dae](#converting-the-fbx-file-to-dae)
 * [BrawlCrate](#brawlcrate)
    * [Creating a new BRRES file](#creating-a-new-brres-file)
@@ -23,6 +24,7 @@
    * [Configuring shader settings](#configuring-shader-settings)
    * [Configuring material settings for fully- or partially-transparent textures](#configuring-material-settings-for-fully--or-partially-transparent-textures)
    * [Importing the default Intro and Switch camera animations](#importing-the-default-intro-and-switch-camera-animations)
+* [NTCompress](#ntcompress)
    * [Compressing the .brres file into .cmpres](#compressing-the-brres-file-into-cmpres)
 * [Next Steps](#next-steps)
 * [Where to Go from Here](#where-to-go-from-here)
@@ -247,6 +249,7 @@ From here, we're ready to save and export. **Save the .blend file** somewhere yo
 <sub><i>Do all these things before you export!</i></sub>
 </p>
 
+### Autodesk FBX Converter
 #### Converting the .fbx file to .dae
 Now, open **Autodesk FBX Converter** and **add the .fbx file** you just exported as a **Source file**. Change the **Destination Format** to **DAE Collada**, then click **Convert**.
 
@@ -358,6 +361,7 @@ Now that it looks okay, let's **add the Intro and Switch camera files**. You can
 
 Finally, **save the BRRES file** by going to **File > Save**. 
 
+### NTCompress
 #### Compressing the .brres file into .cmpres
 Now, we need to get it **compressed into a .cmpres file** that we can then **swap into a Fortune Street ISO**. We use **NTCompress.exe** for this. **Copy the ntcompress.exe file** to the same directory as the .brres file you just saved, and **open a PowerShell window to that directory**. An easy way to do this in Windows 10 is to **hold Shift**, then **right-click in the empty space** next to the .brres and ntcompress.exe files, then choose **Open PowerShell window here** in the context menu.
 
