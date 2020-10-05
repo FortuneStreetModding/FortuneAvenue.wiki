@@ -1,3 +1,14 @@
+### Table of Contents
+
+* [What You Need](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#what-you-need)
+* [Instructions](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#instructions)
+   * [Extracting CSMM](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#extracting-csmm)
+   * [Editing the batch file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-batch-file)
+   * [Moving the .cmpres file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#moving-the-cmpres-file)
+   * [Editing the .scene file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-scene-file)
+* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#next-steps)
+* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#where-to-go-from-here)
+
 ### What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
