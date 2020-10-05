@@ -509,9 +509,12 @@ into bg003_EN.cmpres**. The command to do this is as follows:
 <sub><i>Now we have a bg003_EN.cmpres file to swap into an ISO!</i></sub>
 </p>
 
-If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with the guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO)
+Next Steps
+==========
 
-If you would like to add custom music to your new environment, continue forward with the guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music)!
+If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO)
+
+If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music)!
 
 Where to Go from Here
 ================================
