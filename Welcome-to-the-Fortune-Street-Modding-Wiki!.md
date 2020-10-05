@@ -1,7 +1,0 @@
-We currently have three guides available:
-
-* [How to Create Custom 3D Environments](How-to-Create-Custom-3D-Environments)
-* [How to Create Custom Music](How-to-Create-Custom-Music)
-* [Editing the Fortune Street ISO](Editing-the-Fortune-Street-ISO)
-
-Many more are planned so stay tuned!
