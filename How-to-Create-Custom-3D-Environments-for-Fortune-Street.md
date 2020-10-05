@@ -1,3 +1,11 @@
+**Table of Contents**
+1. [Getting Set Up](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-0-getting-set-up)
+1. [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-1-blender)
+1. [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-2-brawlcrate)
+1. [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-3-editing-the-fortune-street-iso)
+1. [Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-4-music)
+1. [Where to go from here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-5-where-to-go-from-here)
+
 Chapter 0: Getting Set Up 
 =========================
 
