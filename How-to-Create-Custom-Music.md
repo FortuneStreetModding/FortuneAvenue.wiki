@@ -1,3 +1,11 @@
+### What You Need:
+**Audacity:**<br>
+<https://www.audacityteam.org/download/>
+
+**BrawlCrate:**<br>
+<https://github.com/soopercool101/BrawlCrate/releases>
+
+### Instructions
 Custom music is a surprisingly important aspect for making custom environments feel truly new. All the .brstm files in this section can be found in the **\\files\\sound\\stream** directory. The main file for each environment's BGM can be found in the table above, but there are a few more files you should keep in mind if you really want to alter the feeling of the game:
 
 **12_BGM_CHANCECARD.brstm** -- Chance Card music, heard when choosing a chance card\
