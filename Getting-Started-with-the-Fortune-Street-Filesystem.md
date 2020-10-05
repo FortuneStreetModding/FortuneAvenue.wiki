@@ -4,6 +4,7 @@
    * [Extracting the Fortune Street ISO](#extracting-the-fortune-street-iso)
    * [Important Folders in the Filesystem and What They Do](#important-folders-in-the-filesystem-and-what-they-do)
    * [How to Edit Various Aspects of the Game](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/_new#how-to-edit-various-aspects-of-the-game)
+   * [Environment, Scene, and Music File Chart](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Getting-Started-with-the-Fortune-Street-Filesystem/_edit#environment-scene-and-music-file-chart)
 * [Next Steps](#next-steps)
 
 Getting Started
@@ -38,6 +39,33 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 | Maps              | The [Fortune Avenue](https://github.com/FortuneStreetModding/FortuneAvenue/releases) map editor.     |
 | Scene             | Any text editor can .scene files. I recommend [Notepad++](https://notepad-plus-plus.org/downloads/).
 | UI                | A program called [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) can open the .arc files in the game folder and edit the .brlyt UI files within. |
+
+### Environment, Scene, and Music File Chart
+
+| BG or Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
+|:-----------------:|:------------------:|:-------------------------:|:--------------------------:|
+|        001        | Yoshi's Island     |            No             | 20_BGM_MAP_YOSHI.brstm     |
+|        002        | Mario Circuit      |            Yes            | 21_BGM_MAP_CIRCUIT.brstm   |
+|        003        | Peach's Castle     |            Yes            | 22_BGM_MAP_PEACH.brstm     |
+|        004        | Mario Stadium      |            Yes            | 23_BGM_MAP_STADIUM.brstm   |
+|        005        | Delfino Plaza      |            Yes            | 24_BGM_MAP_DOLPIC.brstm    |
+|        006        | Super Mario Bros.  |            Yes            | 25_BGM_MAP_SMB.brstm       |
+|        007        | Bowser's Castle    |            Yes            | 26_BGM_MAP_KOOPA.brstm     |
+|        008        | Starship Mario     |            Yes            | 27_BGM_MAP_STARSHIP.brstm  |
+|        009        | Good Egg Galaxy    |            Yes            | 28_BGM_MAP_EGG.brstm       |
+|        101        | Castle Trodain     |            Yes            | 29_BGM_MAP_TRODAIN.brstm   |
+|        102        | Ghost Ship         |            Yes            | 30_BGM_MAP_GHOSTSHIP.brstm |
+|        103        | Colossus           |            Yes            | 31_BGM_MAP_MAJINZOU.brstm  |
+|        104        | Mt. Magmageddon    |            No             | 32_BGM_MAP_SINOKAZAN.brstm |
+|        105        | Slimenia           |            Yes            | 33_BGM_MAP_SLABACCA.brstm  |
+|        106        | Robbin Hood Ruins  |            Yes            | 34_BGM_MAP_KANDATA.brstm   |
+|        107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
+|        108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
+|        109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
+
+The BG numbers correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
+The Scene numbers correspond with the files located in `/files/scene/`\
+The Music Filename corresponds with files found in `/files/sound/stream`
 
 Next Steps
 ==========
