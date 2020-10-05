@@ -513,12 +513,12 @@ into bg003_EN.cmpres**. The command to do this is as follows:
 Next Steps
 ==========
 
-If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO)
+If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO).
 
-If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music)!
+If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music).
 
 Where to Go from Here
-================================
+=====================
 
 If you need help with anything, feel free to reach out! The best place
 to reach out is on Discord: there are several active communities which
