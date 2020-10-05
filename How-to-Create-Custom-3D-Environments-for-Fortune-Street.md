@@ -4,6 +4,7 @@
 * [Getting Set Up: Required Programs](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#getting-set-up-required-programs)
 * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
 * [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#brawlcrate)
+* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#next-steps)
 * [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#where-to-go-from-here)
 
 About This Guide 
