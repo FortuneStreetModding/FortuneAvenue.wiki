@@ -4,8 +4,7 @@
 * [Instructions](#instructions)
    * [Extracting CSMM](#extracting-csmm)
    * [Editing the batch file](#editing-the-batch-file)
-   * [Moving the .cmpres file](#moving-the-cmpres-file)
-   * [Editing the .scene file](#editing-the-scene-file)
+   * [Recompressing the ISO](#Recompressing-the-ISO)
 * [Next Steps](#next-steps)
 
 ### What You Need:
@@ -47,56 +46,10 @@ exists, it simply skips extraction and compresses the files that already exist i
 <sub><i>Your .cmpres file will now replace one of the environment files in \_working_directory\DATA\files\bg\langEN</i></sub>
 </p>
 
-#### Moving the .cmpres file
-Our goals from here are to **swap in our environment**, then **edit the corresponding scene file to properly reference the new file**. This is
-simple to do. Take your .cmpres file and **name it bg103_EN.cmpres**, then **copy it to** **\\\_working_directory\\DATA\\files\\bg\\langEN**.
-You will be asked if you want to replace an existing file. Click **Yes** on that prompt.
+From here, you can swap whichever files in you would like. 
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image068.png"><br>
-<sub><i>Your new file should be in the folder now, and you can tell because its Date Modified timestamp won't match the other files.</i></sub>
-</p>
-
-#### Moving the .scene file
-Let's move onto the .scene file. Go up a couple directories to the **files** folder, then navigate to the **scene** folder. What we want to do is take the empty/template scene file from the **Helper Files zip** linked at the top of this document and replace the appropriate scene file that matches our new environment. Because we swapped the background in on *bg103_EN.cmpres*, let's **replace bg103.scene**. Take the helper .scene file, **name it bg103.scene**, then **replace the file by the same name in \\\_working_directory\\DATA\\files\\scene\\**.
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image070.png"><br>
-<sub><i>Make sure to replace the same number of both bg and scene!</i></sub>
-</p>
-
-#### Editing the .scene file
-Now we need to edit that .scene file to properly reference the model (or models) that we imported to the .brres file inside that .cmpres file. If you're using Notepad++, **right-click the bg103.scene file** and **choose Edit With Notepad++.**
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image071.png"><br>
-<sub><i>If you prefer another text editor, just open the file in that program.</i></sub>
-</p>
-
-Inside the .scene file, we only need to update one part. Scroll down to the entry for **yourfirstmodel.rmdl**:
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image072.png"><br>
-<sub><i>The first mention is a label, so it's the filename entry we're after. Edit both though to keep things clear.</i></sub>
-</p>
-
-We need to edit the **Filename attribute** of this entry to **match the name of the 3D model(s) in our .brres file**. Luckily for us, everything we imported to the .brres file counts as one "model." *(You will need to separate out any models that you want to animate, but animation in BrawlCrate is beyond the scope of this guide.)*
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image073.png"><br>
-<sub><i>Just name it like you see it in BrawlCrate!</i></sub>
-</p>
-
-**Save the bg103.scene file**. From here, we're ready to test it out! **Go back up four directories** to the csmm0.94 folder and open the **Windows** folder. **Open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. [This ISO can be anything because it is basically ignored when the \_working_directory folder exists.]{.ul} Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**.
-
-**Now it is time to test it in Dolphin!!**
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image075.png"><br>
-<sub><i>Click Open, find your ISO, load into the Colossus map, and see if it works!</i></sub><br>
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image077.png"><br>
-<sub><i>If you see your custom environment, nicely done!</i></sub>
-</p>
+#### Recompressing the ISO
+Once you've copied your files into their appropriate directories, you're ready to recompress the ISO and test it out in Dolphin. Go back to the Windows folder and **open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. **This ISO can be anything because it is basically ignored when the \_working_directory folder exists.** Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**. The resultant ISO is ready for testing.
 
 Next Steps
 ==========
