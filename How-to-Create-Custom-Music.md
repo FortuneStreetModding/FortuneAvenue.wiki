@@ -1,16 +1,16 @@
 ### Table of Contents
 
-* [What You Need](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#what-you-need)
-* [Instructions](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#instructions)
-   * [Creating a new track](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#creating-a-new-track)
-   * [Normalizing the track to 0.0 dB](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#normalizing-the-track-to-00-db)
-   * [Exporting the track as WAV](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#exporting-the-file-as-wav)
-   * [Creating the .brstm file in BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#creating-the-brstm-file-in-brawlcrate)
-   * [Setting the loop keyframes](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#setting-the-loop-keyframes)
-   * [Saving the .brstm file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#saving-the-brstm-file)
-   * [Editing Itast.brsar](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#editing-itastbrsar)
-* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#next-steps)
-* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#where-to-go-from-here)
+* [What You Need](#what-you-need)
+* [Instructions](#instructions)
+   * [Creating a new track](#creating-a-new-track)
+   * [Normalizing the track to 0.0 dB](#normalizing-the-track-to-00-db)
+   * [Exporting the track as WAV](#exporting-the-file-as-wav)
+   * [Creating the .brstm file in BrawlCrate](#creating-the-brstm-file-in-brawlcrate)
+   * [Setting the loop keyframes](#setting-the-loop-keyframes)
+   * [Saving the .brstm file](#saving-the-brstm-file)
+   * [Editing Itast.brsar](#editing-itastbrsar)
+* [Next Steps](#next-steps)
+* [Where to Go from Here](#where-to-go-from-here)
 
 ### What You Need:
 **Audacity:**<br>
