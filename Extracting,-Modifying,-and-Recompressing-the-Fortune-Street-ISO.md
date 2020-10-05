@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 
 * [What You Need](#what-you-need)
 * [Before We Begin](#before-we-begin)
@@ -8,7 +8,7 @@
    * [Recompressing the ISO](#Recompressing-the-ISO)
 * [Next Steps](#next-steps)
 
-### What You Need:
+## What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
 
@@ -18,10 +18,10 @@
 **Notepad++:** (or any text editor for editing .scene files)<br>
 <https://notepad-plus-plus.org/downloads/>
 
-### Before We Begin
+## Before We Begin
 If you already know how to replace files on disc, you can skip this page, even if your method is different than the one outlined. Any method of file-swapping is valid if it works. Other known valid methods of swapping files into Wii discs include using [Wiimms ISO Tools](https://wit.wiimm.de/) directly or using a program called [WiiScrubber](https://wiidatabase.de/downloads/pc-tools/wiiscrubber/).
-### Instructions:
-#### Extracting CSMM
+## Instructions:
+### Extracting CSMM
 For CSMM, unzip the file linked at the top of this document and navigate to the **Windows** folder. Find the `\_windowspatchscript_compileDisc.bat` file and **right-click it**, then choose **Edit**. This should open it in Notepad.
 
 <p align="center">
@@ -29,7 +29,7 @@ For CSMM, unzip the file linked at the top of this document and navigate to the 
 <sub><i>This line is responsible for removing the extracted files after the disc recompiles. We want to remove this, so those files stay and become reusable.</i></sub>
 </p>
 
-#### Editing the batch file
+### Editing the batch file
 **Remove the third line** starting with \@RD, then **save the file. Open CustomStreetManager.exe** and **click Set Input WBFS/ISO**. Find your
 unmodified Fortune Street ISO, select it, then **click Open**. Next, **click Set Output ISO**, name it something, and click **Save**. We will
 not actually use this ISO, so feel free to delete it as soon as this process completes. Finally, **click Go!**. This will take a moment, but
@@ -45,7 +45,7 @@ exists, it simply skips extraction and compresses the files that already exist i
 
 From here, you can swap whichever files in you would like. 
 
-#### Recompressing the ISO
+### Recompressing the ISO
 Once you've copied your files into their appropriate directories, you're ready to recompress the ISO and test it out in Dolphin. Go back to the **Windows** folder and **open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. **This ISO can be anything because it is basically ignored when the \_working_directory folder exists.** Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**. The resultant ISO is ready for testing.
 
 Next Steps
