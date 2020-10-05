@@ -23,14 +23,14 @@ https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-
 '''A foreword:<br />
 I am illustrating this process using a simple model that is already largely put together for brevity's sake. It should, however, be a sufficiently complex example so I can point out the most obvious and annoying pitfalls in porting an environment. But, I can't show you every single possible pitfall in one go: porting your own environment is a process of trial-and-error, so you're going to need to try it in-game a lot before it's the way you'd like it.
 
-'''What this guide covers:<br />
-'''-Pulling a model from the internet<br />
+'''What this guide covers:'''<br />
+-Pulling a model from the internet<br />
 -Sizing it appropriately and converting it to the correct format for Fortune Street<br />
 -Using BrawlCrate and NTCompress to import it to the ISO<br />
 -Creating and configuring custom music for your stage
 
-'''What this guide does not cover:<br />
-'''-Ripping models from other games<br />
+'''What this guide does not cover:'''<br />
+-Ripping models from other games<br />
 -Environment animation<br />
 -Installing the various required programs.
 
