@@ -32,7 +32,7 @@ These three themes are global, meaning if you swap in multiple maps, you can sti
 So let's finally create a theme for the new environment box we made in [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments)! We'll use the Monkey Tennis 2: Normal Court 2 theme so it fits the environment. You can find a short game rip of this track (and a ton of other music, it is an excellent source for this!) on Kingdom Hearts Insider: [Super Monkey Ball 2: Normal Court 2](https://downloads.khinsider.com/game-soundtracks/album/super-monkey-ball-2/Monkey%2520Tennis%2520-%2520Normal%2520Court%25202.mp3)
 
 #### Normalizing the track to 0.0 dB
-**Download the MP3 file above** and save it somewhere, then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect -\> Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
+**Download the MP3 file above** and save it somewhere, then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image080.png"><br>
@@ -40,7 +40,7 @@ So let's finally create a theme for the new environment box we made in [How to C
 </p>
 
 #### Amplifying the track
-We're normalized to 0, and we're going to go with this, but if you find that the music is too loud or too quiet, you can **Amplify** it in either direction by choosing **Effect \> Amplify**. On this screen, if you **type 1** into the **Amplification box** it will **increase the volume of music by 1db**. At that point, you can click OK then go to **Effect \> Repeat Amplify** to **add 1dB at a time** until it is a volume in-game that you are satisfied with. Alternatively, you can **type -1** into the box to **decrease its volume by 1dB at a time**.
+We're normalized to 0, and we're going to go with this, but if you find that the music is too loud or too quiet, you can **Amplify** it in either direction by choosing **Effect > Amplify**. On this screen, if you **type 1** into the **Amplification box** it will **increase the volume of music by 1db**. At that point, you can click OK then go to **Effect > Repeat Amplify** to **add 1dB at a time** until it is a volume in-game that you are satisfied with. Alternatively, you can **type -1** into the box to **decrease its volume by 1dB at a time**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image083.png"><br>
@@ -48,14 +48,12 @@ We're normalized to 0, and we're going to go with this, but if you find that the
 </p>
 
 #### Exporting the file as WAV
-When you're ready, go to **File \> Export \> Export as WAV**. Save the
-file somewhere and **click OK** on the metadata screen -- that doesn't
-matter for our purposes here one way or the other.
+When you're ready, go to **File > Export > Export as WAV**. Save the file somewhere and **click OK** on the metadata screen -- that doesn't matter for our purposes here one way or the other.
 
 Now, **open BrawlCrate**.
 
 #### Creating the .brstm file in Brawlcrate
-**Create a new .brstm file** by going to **File \> New \> BRSTM Audio Stream**.
+**Create a new .brstm file** by going to **File > New > BRSTM Audio Stream**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image084.png"><br>
@@ -64,7 +62,7 @@ Now, **open BrawlCrate**.
 This option will open an **Open File dialog**. Find the **.WAV file** you just exported and **open it**. 
 
 #### Setting the loop keyframes
-On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: [try to set the start and end keyframes to the same beat on either side]{.ul}. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
+On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image085.png"><br>
@@ -74,7 +72,7 @@ If you would like to take a moment and figure this out on your own, feel free! O
 
 #### Saving the .brstm file
 
-From here, **click File \> Save** to **save the .brstm file** somewhere.
+From here, **click File > Save** to **save the .brstm file** somewhere.
 
 | BG or Scene Number| Associated Map Name| Environment Swaps Work?| Associated Music Filename  |
 |:-----------------:|:------------------:|:----------------------:|:--------------------------:|
