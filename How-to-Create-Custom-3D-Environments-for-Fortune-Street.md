@@ -1,16 +1,29 @@
 **Table of Contents**
-1. [Getting Set Up](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-0-getting-set-up)
-1. [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-1-blender)
-1. [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-2-brawlcrate)
-1. [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-3-editing-the-fortune-street-iso)
-1. [Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-4-music)
-1. [Where to go from here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-5-where-to-go-from-here)
 
-Chapter 0: Getting Set Up 
+0. [About This Guide](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-0-about-this-guide)
+1. [Getting Set Up: Required Programs](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-1-getting-set-up)
+1. [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-2-blender)
+1. [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-3-brawlcrate)
+1. [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-4-editing-the-fortune-street-iso)
+1. [Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-5-music)
+1. [Where to go from here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#chapter-6-where-to-go-from-here)
+
+About This Guide 
+================
+This guide covers, in basic detail, the process for importing 3D environments and skyboxes to Fortune Street. While it is by no means a comprehensive guide on every possible issue that could come up during the process, it should serve well as a primer to the process. This guide covers the following topics:
+* Pulling a model from the internet
+* Sizing it appropriately and converting it to the correct format for Fortune Street
+* Using BrawlCrate and NTCompress to import it to the ISO
+* Creating and configuring custom music for your stage
+
+This guide does not cover these topics:
+* Ripping models from other games
+* Environment animation
+* Installing the various required programs.
+
+Getting Set Up: Required Programs 
 =========================
-
-**What you need:\
--Current version of Blender** *(for editing 3D models)*:
+**-Current version of Blender** *(for editing 3D models)*:
 <https://www.blender.org/download/>
 
 **-Autodesk FBX Converter** (for converting from .fbx to .dae):
@@ -48,28 +61,7 @@ of extracting and replacing files, not needed if you already have a
 method of doing this that you are familiar with)*:
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
 
-**A foreword:**\
-I am illustrating this process using a simple model that is already
-largely put together for brevity's sake. It should, however, be a
-sufficiently complex example so I can point out the most obvious and
-annoying pitfalls in porting an environment. But, I can't show you every
-single possible pitfall in one go: porting your own environment is a
-process of trial-and-error, so you're going to need to try it in-game a
-lot before it's the way you'd like it.
-
-**What this guide covers:**\
--Pulling a model from the internet\
--Sizing it appropriately and converting it to the correct format for
-Fortune Street\
--Using BrawlCrate and NTCompress to import it to the ISO\
--Creating and configuring custom music for your stage
-
-**What this guide does not cover:**\
--Ripping models from other games\
--Environment animation\
--Installing the various required programs.
-
-Chapter 1: Blender
+Blender
 ==================
 
 Start by **decompressing the environment file** (`GameCube - Super`
@@ -347,7 +339,7 @@ to BrawlCrate. Textures first. We'll handle this in the next section.*
 *\
 *
 
-Chapter 2: BrawlCrate
+BrawlCrate
 =====================
 
 In BrawlCrate, **create a new BRRES file** by choosing **File \> New \>
@@ -505,7 +497,7 @@ what this is actually doing, aren't they?*
 ![](media/image38.png){width="6.5in" height="0.9159722222222222in"}*\
 Now we have a bg003_EN.cmpres file to swap into an ISO!*
 
-Chapter 3: Editing the Fortune Street ISO
+Editing the Fortune Street ISO
 =========================================
 
 There are two main goals of this section: **to replace one of the
@@ -628,7 +620,7 @@ materials that need it, save the .brres file, compress back to .cmpres,
 transfer the file into the bg\\langEN folder, compress an ISO from it,
 and test it.
 
-Chapter 4: Music
+Music
 ================
 
 ![](media/image48.png){width="6.448816710411198in"
@@ -745,7 +737,7 @@ expect it to.
 From here, you're ready to compress your ISO back up, load it into
 Dolphin, and test it out!
 
-Chapter 5: Where to go from here
+Where to Go from Here
 ================================
 
 If you need help with anything, feel free to reach out! The best place
