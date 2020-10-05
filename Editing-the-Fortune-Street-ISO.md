@@ -93,7 +93,7 @@ Next Steps
 
 If you'd like to learn how to create new 3D environments for the game, continue forward with our guide, [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments).
 
-If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music).
+If you'd like to learn how to create new custom music for the game, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music).
 
 Where to Go from Here
 =====================
@@ -105,16 +105,6 @@ can help with the various aspects of mod-making.
 **Nikkums' House** *(where the most active FS modding-related discussion
 is taking place)*:\
 <https://discord.gg/DE9Hn7T>
-
-**Brawl Knowledge Compendium** *(for help with BrawlCrate)*:\
-<https://discord.gg/s7c8763>
-
-**Custom Brawl Modding** *(for help with all non-Fortune-Street-specific
-aspects of the modding process)*:\
-<https://discord.gg/GbxJhbv>
-
-**OpenVFX: The Blender Hub** *(for help with Blender)*:\
-<https://discord.gg/blender>
 
 **For the latest Fortune Street modding tools:**\
 <https://github.com/FortuneStreetModding>
