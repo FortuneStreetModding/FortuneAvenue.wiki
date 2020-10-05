@@ -102,9 +102,9 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 Next Steps
 ==========
 
-If you'd like to learn how to create new 3D environments for the game, continue forward with our guide, [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments).
+If you'd like to learn how to create new 3D environments for the game, continue forward with our guide, [How to Create Custom 3D Environments](How-to-Create-Custom-3D-Environments).
 
-If you'd like to learn how to create new custom music for the game, continue forward with our guide, [How to Create Custom Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music).
+If you'd like to learn how to create new custom music for the game, continue forward with our guide, [How to Create Custom Music](How-to-Create-Custom-Music).
 
 Where to Go from Here
 =====================
