@@ -124,3 +124,37 @@ expect it to.
 
 From here, you're ready to compress your ISO back up, load it into
 Dolphin, and test it out!
+
+Next Steps
+==========
+
+If you need help getting into the ISO and editing or adding files to it, continue forward with our guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO).
+
+If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments).
+
+Where to Go from Here
+=====================
+
+If you need help with anything, feel free to reach out! The best place
+to reach out is on Discord: there are several active communities which
+can help with the various aspects of mod-making.
+
+**Nikkums' House** *(where the most active FS modding-related discussion
+is taking place)*:\
+<https://discord.gg/DE9Hn7T>
+
+**Brawl Knowledge Compendium** *(for help with BrawlCrate)*:\
+<https://discord.gg/s7c8763>
+
+**Custom Brawl Modding** *(for help with all non-Fortune-Street-specific
+aspects of the modding process)*:\
+<https://discord.gg/GbxJhbv>
+
+**OpenVFX: The Blender Hub** *(for help with Blender)*:\
+<https://discord.gg/blender>
+
+**For the latest Fortune Street modding tools:**\
+<https://github.com/FortuneStreetModding>
+
+**Additional Fortune Street discussion:**\
+<https://gamefaqs.gamespot.com/boards/632973-fortune-street>
