@@ -36,10 +36,6 @@ files from the .brres files)*:\
 into .cmpres and vice versa)*:\
 <https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts>
 
-**-A text editor** *(to edit the .scene files)*. You can use whatever
-you want, but I prefer Notepad++:\
-<https://notepad-plus-plus.org/downloads/>
-
 **-The helper files.** These include the **Castle Ground model** from
 Peach's Castle that you can use as a size-guide in Blender, default
 **Intro and Switch camera files** that work out of the box and can also
