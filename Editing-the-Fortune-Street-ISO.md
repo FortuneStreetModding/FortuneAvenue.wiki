@@ -5,7 +5,7 @@
 **The helper files:**<br> 
 <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
 
-**Notepad++:** (or any text editor)<br>
+**Notepad++:** (or any text editor for editing .scene files)<br>
 <https://notepad-plus-plus.org/downloads/>
 
 ### Instructions:
