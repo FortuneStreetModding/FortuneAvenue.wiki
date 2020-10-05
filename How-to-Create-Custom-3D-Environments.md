@@ -44,30 +44,24 @@ This guide does not cover these topics:
 
 Getting Set Up: Required Programs 
 =========================
-**-Current version of Blender** *(for editing 3D models)*:\
+**Blender** *(for editing 3D models)*:\
 <https://www.blender.org/download/>
 
-**-Autodesk FBX Converter** (for converting from .fbx to .dae):\
+**Autodesk FBX Converter** (for converting from .fbx to .dae):\
 <https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives>
 
-**-Current version of BrawlCrate** *(to import, extract, and replace
+**BrawlCrate** *(to import, extract, and replace
 files from the .brres files)*:\
 <https://github.com/soopercool101/BrawlCrate/releases>
 
-**-NTCompress.exe** *(Windows only, this is used to turn .brres files
+**NTCompress.exe** *(Windows only, this is used to turn .brres files
 into .cmpres and vice versa)*:\
 <https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts>
 
-**-The helper files.** These include the **Castle Ground model** from
-Peach's Castle that you can use as a size-guide in Blender, default
-**Intro and Switch camera files** that work out of the box and can also
-be edited in BrawlCrate, and a **thin/template .scene file** that you
-can use to build up an entirely new scene, which is preconfigured to
-work with the aforementioned camera files:\
+**The helper files.** These include the **Castle Ground model** from Peach's Castle that you can use as a size-guide in Blender, default **Intro and Switch camera files** that work out of the box and can also be edited in BrawlCrate, and a **thin/template .scene file** that you can use to build up an entirely new scene, which is preconfigured to work with the aforementioned camera files:\ 
 <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
 
-**-An environment rip of some sort.** (*For the purposes of this guide,
-I will be using Paradise Street from Super Monkey Ball 2):*\
+**An environment rip of some sort.** (*For the purposes of this guide, I will be using Paradise Street from Super Monkey Ball 2):*\
 <https://www.models-resource.com/gamecube/supermonkeyball2/model/33080/>
 
 Blender
