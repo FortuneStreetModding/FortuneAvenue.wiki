@@ -1,12 +1,12 @@
 **Table of Contents**
 
-0. [About This Guide](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#about-this-guide)
-1. [Getting Set Up: Required Programs](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#getting-set-up-required-programs)
-1. [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-1. [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#brawlcrate)
-1. [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#editing-the-fortune-street-iso)
-1. [Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#music)
-1. [Where to go from here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#where-to-go-from-here)
+* [About This Guide](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#about-this-guide)
+* [Getting Set Up: Required Programs](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#getting-set-up-required-programs)
+* [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
+* [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#brawlcrate)
+* [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#editing-the-fortune-street-iso)
+* [Music](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#music)
+* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#where-to-go-from-here)
 
 About This Guide 
 ================
@@ -23,22 +23,22 @@ This guide does not cover these topics:
 
 Getting Set Up: Required Programs 
 =========================
-**-Current version of Blender** *(for editing 3D models)*:
+**-Current version of Blender** *(for editing 3D models)*:\
 <https://www.blender.org/download/>
 
-**-Autodesk FBX Converter** (for converting from .fbx to .dae):
+**-Autodesk FBX Converter** (for converting from .fbx to .dae):\
 <https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives>
 
 **-Current version of BrawlCrate** *(to import, extract, and replace
-files from the .brres files)*:
+files from the .brres files)*:\
 <https://github.com/soopercool101/BrawlCrate/releases>
 
 **-NTCompress.exe** *(Windows only, this is used to turn .brres files
-into .cmpres and vice versa)*:
+into .cmpres and vice versa)*:\
 <https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts>
 
 **-A text editor** *(to edit the .scene files)*. You can use whatever
-you want, but I prefer Notepad++:
+you want, but I prefer Notepad++:\
 <https://notepad-plus-plus.org/downloads/>
 
 **-The helper files.** These include the **Castle Ground model** from
@@ -50,15 +50,15 @@ work with the aforementioned camera files:\
 <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
 
 **-An environment rip of some sort.** (*For the purposes of this guide,
-I will be using Paradise Street from Super Monkey Ball 2):*
+I will be using Paradise Street from Super Monkey Ball 2):*\
 <https://www.models-resource.com/gamecube/supermonkeyball2/model/33080/>
 
-\-**Audacity** (for music editing):
+\-**Audacity** (for music editing):\
 <https://www.audacityteam.org/download/>
 
 \-**A soon-to-be-outdated version of CSMM, 0.94** *(for the shown method
 of extracting and replacing files, not needed if you already have a
-method of doing this that you are familiar with)*:
+method of doing this that you are familiar with)*:\
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
 
 Blender
