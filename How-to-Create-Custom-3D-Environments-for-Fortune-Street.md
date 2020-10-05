@@ -75,26 +75,34 @@ top-right. In that pane, right-click the **Camera**, the **Cube**, and
 the **Light** and click **Delete** on each of them so that the scene is
 truly empty.
 
-[[images/image001.png]]
-###### *A very empty scene.*
+<p align="center">
+<img src="../images/image001.png"><br>
+<sub><i>A very empty scene.</i></sub>
+</p>
 
 Next, go to **File \> Import \> Wavefront (.obj)** and select the file
 that came out of the environment box .zip above. It should simply be
 named **Model.obj**.
 
-[[images/image003.png]]
-###### *Looking a bit grey. This is because Blender's viewport doesn't show textures by default.*
+<p align="center">
+<img src="../images/image003.png"><br>
+<sub><i>Looking a bit grey. This is because Blender's viewport doesn't show textures by default.</i></sub>
+</p>
 
 The scene should come in completely gray. This is okay and is only
 because the viewport, by default, shows all objects with solid shading.
 To enable the textures, simply click the **Material Preview button** in
 the upper-right corner of Blender's 3D viewport:
 
-[[images/image004.png]]
-###### *Let there be textures!*
+<p align="center">
+<img src="../images/image004.png"><br>
+<sub><i>Let there be textures!</i></sub>
+</p>
 
-[[images/image006.png]]
-###### *Woah!*
+<p align="center">
+<img src="../images/image006.png"><br>
+<sub><i>Woah!</i></sub>
+</p>
 
 This is great! But...you might have noticed that some of the textures
 look a bit off. There is some black border below the net, as well as
@@ -125,8 +133,10 @@ in the same ballpark. Going dramatically higher is not likely to work in
 my experience. To check, **import the Peach's Castle Grounds file** by
 going to **File \> Import \> Collada (.dae)**.
 
-[[images/image008.png]]
-###### *That's tiny!*
+<p align="center">
+<img src="../images/image008.png"><br>
+<sub><i>That's tiny!</i></sub>
+</p>
 
 Once it imports, it will be selected automatically. It looks like it is
 under the ground here so we can only see the selection outline. We want
@@ -137,16 +147,20 @@ You can do so by using the **Shift key** and **selecting the Armature as
 well as the stuff inside it**, then **right clicking the selection** and
 choosing **Delete**:
 
-[[images/image009.png]]
-###### *Yeet thyself from my collection, ground.*
+<p align="center">
+<img src="../images/image009.png"><br>
+<sub><i>Yeet thyself from my collection, ground.</i></sub>
+</p>
 
 **Click back into the viewport** somewhere to make sure that pane is
 active, then **press the A key** to **select all the Meshes**. On the
 right side of the Viewport, **click the icon that looks like a square
 with brackets around it** to open the **Object Properties pane**.
 
-[[images/image011.png]]
-###### *Object Properties!*
+<p align="center">
+<img src="../images/image011.png"><br>
+<sub><i>Object Properties!</i></sub>
+</p>
 
 From here, we can scale things down. However, in order to do so, you
 need to use the **Alt** key. Just typing a number and pressing enter
@@ -158,8 +172,10 @@ Z** to undo works.
 
 **Import the Castle Grounds** again as you did above and observe.
 
-[[images/image012.png]]
-###### *Better!*
+<p align="center">
+<img src="../images/image012.png"><br>
+<sub><i>Better!</i></sub>
+</p>
 
 This is in the right direction and I feel good about starting here at
 least. One thing though, I'd like to rotate the environment so that the
@@ -168,8 +184,10 @@ in-game is going to face the direction of that path. I've drawn the
 arrows on the next image to illustrate the direction of the camera and
 the type of rotation we're going to have to do to get this to line up.
 
-[[images/image014.png]]
-###### *It's really hard to see here, but the path is pointing northeast, the same direction as the arrow near the net.*
+<p align="center">
+<img src="../images/image014.png"><br>
+<sub><i>It's really hard to see here, but the path is pointing northeast, the same direction as the arrow near the net.</i></sub>
+</p>
 
 **Delete the Castle Grounds object** again, **click into the Viewport**,
 and **press A** again to **select all the Meshes** in the scene. To
@@ -185,8 +203,10 @@ axis.
 it is what we expect. I've (poorly) traced the outline in this next
 screenshot to make it easier to see, but it does look correct.
 
-[[images/image016.png]]
-###### *Woo!*
+<p align="center">
+<img src="../images/image016.png"><br>
+<sub><i>Woo!</i></sub>
+</p>
 
 It's a little far back though. Let's move it slightly forward by moving
 the environment the opposite direction of the Monkey Café. **Delete the
@@ -198,15 +218,19 @@ that direction. **Click the green arrow** and **drag away from the
 Café**. Do your best to estimate an amount that will allow that road to
 overlap the net approximately halfway.
 
-[[images/image018.png]]
-###### *Grab the green arrow and drag it.*
+<p align="center">
+<img src="../images/image018.png"><br>
+<sub><i>Grab the green arrow and drag it.</i></sub>
+</p>
 
 I ended up going about **-2.5m** on the **Location Y** axis, if it helps
 to know that. **Import the Castle Ground** file again and see where we
 are. *(Outlined here again for ease of viewing)*
 
-[[images/image019.png]]
-###### *This is close!*
+<p align="center">
+<img src="../images/image019.png"><br>
+<sub><i>This is close!</i></sub>
+</p>
 
 *(Editor's Note: Although I had correctly aimed for the middle of the
 road, in-game it looked like I had gone too far, the camera was sitting
@@ -221,9 +245,11 @@ Mode**, then press **Ctrl + A** to bring up the **Apply** **menu** and
 choose **All Transforms**. The values in the **Object Properties pane**
 should **return to their default values** mentioned above.
 
-[[images/image021.png]]
-[[images/image023.png]]
-###### *Back to defaults!*
+<p align="center">
+<img src="../images/image021.png"><br>
+<img src="../images/image023.png"><br>
+<sub><i>Back to defaults!</i></sub>
+</p>
 
 Now that this has been done, we're ready to begin the process of saving
 and exporting the file.
@@ -231,15 +257,19 @@ and exporting the file.
 First, **pack the textures into the .blend file** so they don't get
 lost. Go to **File \> External Data \> Pack All into .blend**.
 
-[[images/image024.png]]
+<p align="center">
+<img src="../images/image024.png"><br>
+</p>
 
 At the bottom of the window, you should see a prompt telling you the
 files have been packed. This embeds them into the .blend file so it
 doesn't rely on any external paths. This makes the file portable,
 shareable, and easier to deal with in general.
 
-[[images/image026.png]]
-###### *The dark deed you have requested is done.*
+<p align="center">
+<img src="../images/image025.png"><br>
+<sub><i>The dark deed you have requested is done.</i></sub>
+</p>
 
 Next, we want to **separate everything by its material**. This is
 because BrawlCrate reads textures on a per-object basis. So rather than
@@ -248,7 +278,9 @@ texture to be a separate item. In the image below, the first three would
 work fine since the objects only have one Material, but the last one
 would not as it is one Object with five materials.
 
-[[images/image027.png]]
+<p align="center">
+<img src="../images/image027.png"><br>
+</p>
 
 Luckily, Blender has a button for this. Use the drop-down menu in the
 top-left of the 3D Viewport to **switch to Edit Mode**, then under the
@@ -256,19 +288,25 @@ top-left of the 3D Viewport to **switch to Edit Mode**, then under the
 but when it completes you should see a lot of objects in the Collection
 pane. This is exactly what we want.
 
-[[images/image028.png]]
-###### *Split by Material is a little unwieldy, but it's going to make things work a lot better in BrawlCrate.*
+<p align="center">
+<img src="../images/image028.png"><br>
+<sub><i>Split by Material is a little unwieldy, but it's going to make things work a lot better in BrawlCrate.</i></sub>
+</p>
 
 Looking at the Mesh though...there's something here that isn't right. If
 we compare what we see in Blender with what it looks like in its actual
 game, Super Monkey Ball 2, you'll see that there is a lot of untextured
 white mesh here.
 
-[[images/image031.png]]
-###### *What we see in Blender*
+<p align="center">
+<img src="../images/image031.png"><br>
+<sub><i>What we see in Blender</i></sub>
+</p>
 
-[[images/image032.png]]
-###### *What it looks like in-game. Notice this should be dark and semi-transparent.*
+<p align="center">
+<img src="../images/image032.png"><br>
+<sub><i>What it looks like in-game. Notice this should be dark and semi-transparent.</i></sub>
+</p>
 
 It is possible to make this look correct but doing so is outside the
 scope of this guide. At this point, I recommend that we delete this part
@@ -284,8 +322,10 @@ click it more than once until it has a yellow outline. Once it is
 selected, **right-click it in the Scene Collection pane** and choose
 **Delete**. This is good enough for now.
 
-[[images/image034.png]]
-###### *It's fiiiiine. Right, guys?*
+<p align="center">
+<img src="../images/image034.png"><br>
+<sub><i>It's fiiiiine. Right, guys?</i></sub>
+</p>
 
 From here, we're ready to save and export. **Save the .blend file**
 somewhere you will know where to find it by using **File \> Save**, then
@@ -297,15 +337,19 @@ just to the right of that menu to enable embedding of textures. Next,
 **uncheck Add Leaf Bones**. Name the file and save it somewhere you will
 be able to find it.
 
-[[images/image036.png]]
-###### *Do all these things before you export!*
+<p align="center">
+<img src="../images/image036.png"><br>
+<sub><i>Do all these things before you export!</i></sub>
+</p>
 
 Now, open **Autodesk FBX Converter** and **add the .fbx file** you just
 exported as a **Source file**. Change the **Destination Format** to
 **DAE Collada**, then click **Convert**.
 
-[[images/image038.png]]
-###### *This is a lot of arrows, but it should show Converted in the end.*
+<p align="center">
+<img src="../images/image038.png"><br>
+<sub><i>This is a lot of arrows, but it should show Converted in the end.</i></sub>
+</p>
 
 Once this has been done, a **.dae file with the same filename** should
 appear in the same directory as the source .fbx file. A **folder with
@@ -313,9 +357,10 @@ the same name but with a .fbm suffix** should also appear, containing
 the scene's 82 texture files. These are ready to **import to
 BrawlCrate**.
 
-[[images/image040.png]]
-###### *The .dae file and the textures inside the .fbm folder can be imported
-to BrawlCrate. Textures first. We'll handle this in the next section.*
+<p align="center">
+<img src="../images/image040.png"><br>
+<sub><i>The .dae file and the textures inside the .fbm folder can be imported to BrawlCrate. Textures first. We'll handle this in the next section.</i></sub>
+</p>
 
 BrawlCrate
 =====================
