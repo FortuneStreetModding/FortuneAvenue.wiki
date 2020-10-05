@@ -1,7 +1,7 @@
 = Chapter 0: Getting Set Up  =
 
 '''What you need:<br />
--Current version of Blender''' ''(for editing 3D models)'': https://www.blender.org/download/
+-'''Current version of Blender''' ''(for editing 3D models)'': https://www.blender.org/download/
 
 '''-Autodesk FBX Converter''' (for converting from .fbx to .dae): https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives
 
