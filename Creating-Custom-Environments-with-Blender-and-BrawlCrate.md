@@ -32,8 +32,7 @@
 * [Editing the .scene file](#editing-the-scene-file)
 * [Next Steps](#next-steps)
 
-About This Guide 
-================
+## About This Guide 
 This guide covers, in basic detail, the process for importing 3D environments and skyboxes to Fortune Street. While it is by no means a comprehensive guide on every possible issue that could come up during the process, it should serve well as a primer to the process. This guide covers the following topics:
 * Pulling a model from the internet
 * Sizing it appropriately and converting it to the correct format for Fortune Street
@@ -45,8 +44,7 @@ This guide does not cover these topics:
 * Environment animation
 * Installing the various required programs.
 
-Getting Set Up: Required Programs 
-=========================
+## Getting Set Up: Required Programs 
 **Blender** *(for editing 3D models)*:\
 <https://www.blender.org/download/>
 
@@ -67,9 +65,7 @@ into .cmpres and vice versa)*:\
 **An environment rip of some sort.** (*For the purposes of this guide, I will be using Paradise Street from Super Monkey Ball 2):*\
 <https://www.models-resource.com/gamecube/supermonkeyball2/model/33080/>
 
-Blender
-==================
-
+## Blender
 ### Creating a new scene
 Start by **decompressing the environment file** (`GameCube - Super Monkey Ball 2 - Paradise Street.zip`) to its own directory somewhere. 84 files will come out: an **.obj model**, a **.mtl file**, and 82 **.png texture files**. Once that is done, open **Blender**. If you get the splash screen, choose **General** under the *New File* column. If the splash screen does not show, go to **File \> New \> General**. Once you've done this, take a look at the **Collection pane** in the top-right. In that pane, right-click the **Camera**, the **Cube**, and the **Light** and click **Delete** on each of them so that the scene is truly empty.
 
@@ -262,8 +258,7 @@ Once this has been done, a **.dae file with the same filename** should appear in
 <sub><i>The .dae file and the textures inside the .fbm folder can be imported to BrawlCrate. Textures first. We'll handle this in the next section.</i></sub>
 </p>
 
-BrawlCrate
-=====================
+## BrawlCrate
 ### Creating a new BRRES file
 In BrawlCrate, **create a new BRRES file** by choosing **File > New > Archives > BRRES Resource Pack**.
 
@@ -435,9 +430,7 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 </p>
 
 
-Next Steps
-==========
-
+## Next Steps
 If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO).
 
 If you would like to add custom music to your new environment, continue forward with our guide, [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate).
