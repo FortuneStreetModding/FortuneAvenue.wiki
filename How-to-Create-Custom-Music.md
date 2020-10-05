@@ -7,6 +7,7 @@
    * [Exporting the track as WAV](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#exporting-the-file-as-wav)
    * [Creating the .brstm file in BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#creating-the-brstm-file-in-brawlcrate)
    * [Setting the loop keyframes](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#setting-the-loop-keyframes)
+   * [Saving the .brstm file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#saving-the-brstm-file)
    * [Editing Itast.brsar](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#editing-itastbrsar)
 * [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#next-steps)
 * [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#where-to-go-from-here)
