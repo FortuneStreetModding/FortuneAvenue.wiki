@@ -27,7 +27,7 @@
 * [NTCompress](#ntcompress)
    * [Compressing the .brres file into .cmpres](#compressing-the-brres-file-into-cmpres)
 * [Next Steps](#next-steps)
-* [Where to go from here](#where-to-go-from-here)
+* [Where to Go from Here](#where-to-go-from-here)
 
 About This Guide 
 ================
@@ -392,7 +392,7 @@ If you need help getting this shiny new .cmpres file into the ISO and editing th
 
 If you would like to add custom music to your new environment, continue forward with our guide, [How to Create Custom Music](How-to-Create-Custom-Music).
 
-Where to go from here
+Where to Go from Here
 =====================
 
 If you need help with anything, feel free to reach out! The best place
