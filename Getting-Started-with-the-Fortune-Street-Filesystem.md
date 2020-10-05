@@ -4,7 +4,7 @@
    * [Extracting the Fortune Street ISO](#extracting-the-fortune-street-iso)
    * [Important Folders in the Filesystem and What They Do](#important-folders-in-the-filesystem-and-what-they-do)
    * [How to Edit Various Aspects of the Game](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/_new#how-to-edit-various-aspects-of-the-game)
-   * [Environment, Scene, and Music File Chart](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Getting-Started-with-the-Fortune-Street-Filesystem/_edit#environment-scene-and-music-file-chart)
+   * [Environment, Scene, and Music File Chart](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Getting-Started-with-the-Fortune-Street-Filesystem#environment-scene-and-music-file-chart)
 * [Next Steps](#next-steps)
 
 Getting Started
