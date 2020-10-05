@@ -1,13 +1,15 @@
 ### Table of Contents
 
-* [What You Need](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#what-you-need)
-* [Instructions](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#instructions)
-   * [Extracting CSMM](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#extracting-csmm)
-   * [Editing the batch file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-batch-file)
-   * [Moving the .cmpres file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#moving-the-cmpres-file)
-   * [Editing the .scene file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#editing-the-scene-file)
-* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#next-steps)
-* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO#where-to-go-from-here)
+* [What You Need](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#what-you-need)
+* [Instructions](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#instructions)
+   * [Creating a new track](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#creating-a-new-track)
+   * [Normalizing the track to 0.0 dB](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#normalizing-the-track-to-00-db)
+   * [Exporting the track as WAV](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#exporting-the-file-as-wav)
+   * [Creating the .brstm file in BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#creating-the-brstm-file-in-brawlcrate)
+   * [Setting the loop keyframes](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#setting-the-loop-keyframes)
+   * [Editing Itast.brsar](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#editing-itastbrsar)
+* [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#next-steps)
+* [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-Music#where-to-go-from-here)
 
 ### What You Need:
 **Audacity:**<br>
@@ -138,13 +140,6 @@ is taking place)*:\
 
 **Brawl Knowledge Compendium** *(for help with BrawlCrate)*:\
 <https://discord.gg/s7c8763>
-
-**Custom Brawl Modding** *(for help with all non-Fortune-Street-specific
-aspects of the modding process)*:\
-<https://discord.gg/GbxJhbv>
-
-**OpenVFX: The Blender Hub** *(for help with Blender)*:\
-<https://discord.gg/blender>
 
 **For the latest Fortune Street modding tools:**\
 <https://github.com/FortuneStreetModding>
