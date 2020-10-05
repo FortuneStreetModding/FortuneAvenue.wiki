@@ -75,9 +75,9 @@ top-right. In that pane, right-click the **Camera**, the **Cube**, and
 the **Light** and click **Delete** on each of them so that the scene is
 truly empty.
 
-<p align="center">![](media/image1.png){width="2.5107666229221346in"
+![](media/image1.png){width="2.5107666229221346in"
 height="3.2921259842519683in"}\
-*A very empty scene.*</p>
+###### *A very empty scene.*
 
 Next, go to **File \> Import \> Wavefront (.obj)** and select the file
 that came out of the environment box .zip above. It should simply be
@@ -85,8 +85,7 @@ named **Model.obj**.
 
 ![](media/image2.png){width="5.763640638670166in"
 height="3.1145833333333335in"}\
-*Looking a bit grey. This is because Blender's viewport doesn't show
-textures by default.*
+###### *Looking a bit grey. This is because Blender's viewport doesn't show textures by default.*
 
 The scene should come in completely gray. This is okay and is only
 because the viewport, by default, shows all objects with solid shading.
@@ -95,10 +94,10 @@ the upper-right corner of Blender's 3D viewport:
 
 ![](media/image3.png){width="6.0737642169728785in"
 height="1.0730664916885388in"}\
-*Let there be textures!*
+###### *Let there be textures!*
 
 ![](media/image4.png){width="6.5in" height="3.553472222222222in"}\
-*Woah!*
+###### *Woah!*
 
 This is great! But...you might have noticed that some of the textures
 look a bit off. There is some black border below the net, as well as
@@ -130,7 +129,7 @@ my experience. To check, **import the Peach's Castle Grounds file** by
 going to **File \> Import \> Collada (.dae)**.
 
 ![](media/image5.png){width="6.5in" height="3.5194444444444444in"}\
-*That's tiny!*
+###### *That's tiny!*
 
 Once it imports, it will be selected automatically. It looks like it is
 under the ground here so we can only see the selection outline. We want
@@ -143,7 +142,7 @@ choosing **Delete**:
 
 ![](media/image6.png){width="2.649294619422572in"
 height="2.3541666666666665in"}\
-*Yeet thyself from my collection, ground.*
+###### *Yeet thyself from my collection, ground.*
 
 **Click back into the viewport** somewhere to make sure that pane is
 active, then **press the A key** to **select all the Meshes**. On the
@@ -152,7 +151,7 @@ with brackets around it** to open the **Object Properties pane**.
 
 ![](media/image7.png){width="3.4588156167979003in"
 height="3.3754713473315836in"}\
-*Object Properties!*
+###### *Object Properties!*
 
 From here, we can scale things down. However, in order to do so, you
 need to use the **Alt** key. Just typing a number and pressing enter
@@ -166,7 +165,7 @@ Z** to undo works.
 
 ![](media/image8.png){width="3.852468285214348in"
 height="3.2083333333333335in"}\
-*Better!*
+###### *Better!*
 
 This is in the right direction and I feel good about starting here at
 least. One thing though, I'd like to rotate the environment so that the
@@ -176,7 +175,7 @@ arrows on the next image to illustrate the direction of the camera and
 the type of rotation we're going to have to do to get this to line up.
 
 ![](media/image9.png){width="6.5in" height="3.553472222222222in"}\
-*It's really hard to see here, but the path is pointing northeast, the
+###### *It's really hard to see here, but the path is pointing northeast, the
 same direction as the arrow near the net.*
 
 **Delete the Castle Grounds object** again, **click into the Viewport**,
@@ -195,7 +194,7 @@ screenshot to make it easier to see, but it does look correct.
 
 ![](media/image10.png){width="4.079977034120735in"
 height="2.2291666666666665in"}\
-*Woo!*
+###### *Woo!*
 
 It's a little far back though. Let's move it slightly forward by moving
 the environment the opposite direction of the Monkey Café. **Delete the
@@ -208,14 +207,14 @@ Café**. Do your best to estimate an amount that will allow that road to
 overlap the net approximately halfway.
 
 ![](media/image11.png){width="6.5in" height="4.065972222222222in"}\
-*Grab the green arrow and drag it.*
+###### *Grab the green arrow and drag it.*
 
 I ended up going about **-2.5m** on the **Location Y** axis, if it helps
 to know that. **Import the Castle Ground** file again and see where we
 are. *(Outlined here again for ease of viewing)*
 
 ![](media/image12.png){width="5.1797517497812775in" height="2.59375in"}\
-*This is close!*
+###### *This is close!*
 
 *(Editor's Note: Although I had correctly aimed for the middle of the
 road, in-game it looked like I had gone too far, the camera was sitting
@@ -233,7 +232,7 @@ should **return to their default values** mentioned above.
 ![](media/image13.png){width="4.03125in"
 height="3.652582020997375in"}![](media/image14.png){width="3.427561242344707in"
 height="3.3129625984251967in"}\
-*Back to defaults!*
+###### *Back to defaults!*
 
 Now that this has been done, we're ready to begin the process of saving
 and exporting the file.
@@ -251,7 +250,7 @@ shareable, and easier to deal with in general.
 
 ![](media/image16.png){width="4.548830927384077in"
 height="1.4791666666666667in"}\
-*The dark deed you have requested is done.*
+###### *The dark deed you have requested is done.*
 
 Next, we want to **separate everything by its material**. This is
 because BrawlCrate reads textures on a per-object basis. So rather than
@@ -271,7 +270,7 @@ pane. This is exactly what we want.
 
 ![](media/image18.png){width="0.9166666666666666in"
 height="3.3222845581802276in"}\
-*Split by Material is a little unwieldy, but it's going to make things
+###### *Split by Material is a little unwieldy, but it's going to make things
 work a lot better in BrawlCrate.*
 
 Looking at the Mesh though...there's something here that isn't right. If
@@ -280,11 +279,11 @@ game, Super Monkey Ball 2, you'll see that there is a lot of untextured
 white mesh here.
 
 ![](media/image19.png){width="6.5in" height="4.435416666666667in"}\
-*What we see in Blender*
+###### *What we see in Blender*
 
 ![](media/image20.png){width="4.191025809273841in"
-height="3.3541666666666665in"}*\
-What it looks like in-game. Notice this should be dark and
+height="3.3541666666666665in"}\
+###### *What it looks like in-game. Notice this should be dark and
 semi-transparent.*
 
 It is possible to make this look correct but doing so is outside the
@@ -301,8 +300,8 @@ click it more than once until it has a yellow outline. Once it is
 selected, **right-click it in the Scene Collection pane** and choose
 **Delete**. This is good enough for now.
 
-![](media/image21.png){width="6.5in" height="3.5444444444444443in"}*\
-It's fiiiiine. Right, guys?*
+![](media/image21.png){width="6.5in" height="3.5444444444444443in"}\
+###### *It's fiiiiine. Right, guys?*
 
 From here, we're ready to save and export. **Save the .blend file**
 somewhere you will know where to find it by using **File \> Save**, then
@@ -316,14 +315,14 @@ be able to find it.
 
 ![](media/image22.png){width="3.5416666666666665in"
 height="8.31307961504812in"}\
-*Do all these things before you export!*
+###### *Do all these things before you export!*
 
 Now, open **Autodesk FBX Converter** and **add the .fbx file** you just
 exported as a **Source file**. Change the **Destination Format** to
 **DAE Collada**, then click **Convert**.
 
 ![](media/image23.png){width="6.5in" height="4.716666666666667in"}\
-*This is a lot of arrows, but it should show Converted in the end.*
+###### *This is a lot of arrows, but it should show Converted in the end.*
 
 Once this has been done, a **.dae file with the same filename** should
 appear in the same directory as the source .fbx file. A **folder with
@@ -333,11 +332,8 @@ BrawlCrate**.
 
 ![](media/image24.png){width="6.42798009623797in"
 height="1.0730664916885388in"}\
-*The .dae file and the textures inside the .fbm folder can be imported
+###### *The .dae file and the textures inside the .fbm folder can be imported
 to BrawlCrate. Textures first. We'll handle this in the next section.*
-
-*\
-*
 
 BrawlCrate
 =====================
@@ -346,7 +342,7 @@ In BrawlCrate, **create a new BRRES file** by choosing **File \> New \>
 Archives \> BRRES Resource Pack**.
 
 ![](media/image25.png){width="6.5in" height="2.620833333333333in"}\
-*New file ahoy!*
+###### *New file ahoy!*
 
 Once done, a **NewBRRESNode** should appear in the list on the left
 side. To add textures to it, **right-click that node**, then go to
@@ -354,8 +350,7 @@ side. To add textures to it, **right-click that node**, then go to
 
 ![](media/image26.png){width="5.552858705161855in"
 height="4.323520341207349in"}\
-*Import the textures before the model so they apply correctly. No clue
-if it works the other way around or not actually!*
+###### *Import the textures before the model so they apply correctly. No clue if it works the other way around or not actually!*
 
 Go to the .fbm folder that was created earlier and **select all 82
 textures**. Unfortunately, this part gets tedious and there is no way
@@ -364,8 +359,7 @@ and click **Okay**.
 
 ![](media/image27.png){width="5.886237970253719in"
 height="5.511185476815398in"}\
-*You need to do this n times where n is the number of textures you
-have.*
+###### *You need to do this n times where n is the number of textures you have.*
 
 Once that is complete, go ahead and save the file. Click **File \>
 Save** and place it somewhere. Next, it's time to import the model.
@@ -373,8 +367,8 @@ Save** and place it somewhere. Next, it's time to import the model.
 select **the .dae file** we exported from Autodesk FBX Converter.
 
 ![](media/image28.png){width="3.9007578740157482in"
-height="1.5833333333333333in"}*\
-Now, import the model.*
+height="1.5833333333333333in"}\
+###### *Now, import the model.*
 
 On import, make sure the **model** **Version is 11**. That one is [100%
 required]{.ul} as it affects the way the model is saved. I believe that
@@ -382,10 +376,8 @@ most of the other settings are optional, but here are the settings I use
 if you would like to match them. Click **Okay** when you're ready.
 
 ![](media/image29.png){width="3.938050087489064in"
-height="6.355053587051619in"}*\
-My settings. As this process is further optimized, it may come out later
-that some other settings are more optimal, but for now I at least know
-that these work.*
+height="6.355053587051619in"}\
+###### *My settings. As this process is further optimized, it may come out later that some other settings are more optimal, but for now I at least know that these work.*
 
 You should now see the model appear both in the list, and in the preview
 panel in the bottom right. This is good! We now need to change some
@@ -403,9 +395,8 @@ so far, **MultiplyBy4** results in a very bright and washed out image.
 Next, scroll down and under **cTEV Alpha Output**, change **Selection
 C** to **Zero** and **Selection D** to **TextureAlpha**.
 
-![](media/image30.png){width="6.5in" height="1.4034722222222222in"}*\
-**bTEV Color Output** Scale \> MultiplyBy2, and **cTEV Alpha Output** C
-\> Zero and D \> TextureAlpha.*
+![](media/image30.png){width="6.5in" height="1.4034722222222222in"}\
+###### ***bTEV Color Output** Scale \> MultiplyBy2, and **cTEV Alpha Output** C\> Zero and D \> TextureAlpha.*
 
 Now, we have another bit of tedium ahead of us. We haven't yet dealt
 with the transparency issue we mentioned earlier, so there are still
@@ -417,8 +408,8 @@ this guide. You can see a detailed explanation of the controls by
 clicking the arrow at the top of the Advanced Model Editor window, then
 choosing the View menu \> Help.)*
 
-![](media/image31.png){width="6.5in" height="2.502083333333333in"}*\
-Ewww, no. Fix it!*
+![](media/image31.png){width="6.5in" height="2.502083333333333in"}\
+###### *Ewww, no. Fix it!*
 
 The transparency issue is, unfortunately, fixed on a texture-by-texture
 basis. It's not actually dealt with on the texture files themselves, but
@@ -447,9 +438,7 @@ mostly-correct-looking scene!
 
 ![](media/image33.png){width="6.116311242344707in"
 height="3.1770833333333335in"}\
-*Holy carp! It looks a little dark, but it often does versus the actual
-game. We need to see it in-game to know if we should bump its MultiplyBy
-value to 4 or not.*
+###### *Holy carp! It looks a little dark, but it often does versus the actual game. We need to see it in-game to know if we should bump its MultiplyBy value to 4 or not.*
 
 Now that it looks okay, let's **add the Intro and Switch camera files**.
 You can do this by **right-clicking the main node**, then choosing
@@ -461,13 +450,7 @@ height="4.365192475940508in"}
 
 ![](media/image35.png){width="2.9479166666666665in"
 height="3.092037401574803in"}\
-*Notice that I named my file bg003_EN.brres. This is not required yet --
-bg003_EN.brres is the file that contains Peach's Castle's background for
-the US version, Fortune Street. The country code will vary for other
-versions of this game. Boom Street's English language version, if I am
-not mistaken, uses \_UK. Your version may use a different code depending
-on your Wii System Language. For Fortune Street, however, it is always
-\_EN.*
+###### *Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses \_UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always \_EN.*
 
 Finally, **save the BRRES file** by going to **File \> Save**. Now, we
 need to get it **compressed into a .cmpres file** that we can then
@@ -479,8 +462,8 @@ An easy way to do this in Windows 10 is to **hold Shift**, then
 files, then choose **Open PowerShell window here** in the context menu.
 
 ![](media/image36.png){width="4.87253937007874in"
-height="3.7604166666666665in"}*\
-I really like this shortcut a lot. Who knew that modding Fortune Street
+height="3.7604166666666665in"}\
+###### *I really like this shortcut a lot. Who knew that modding Fortune Street
 would turn you into a Windows power user? (Note: Command Prompt works
 just as well in this case. The commands we use will be the same.)*
 
@@ -494,8 +477,8 @@ It's a little bit trolly to make this not copy-pastable, but that truly
 wasn't my intention. I think the arrows are helpful in understanding
 what this is actually doing, aren't they?*
 
-![](media/image38.png){width="6.5in" height="0.9159722222222222in"}*\
-Now we have a bg003_EN.cmpres file to swap into an ISO!*
+![](media/image38.png){width="6.5in" height="0.9159722222222222in"}\
+###### *Now we have a bg003_EN.cmpres file to swap into an ISO!*
 
 Editing the Fortune Street ISO
 =========================================
@@ -623,11 +606,28 @@ and test it.
 Music
 ================
 
-![](media/image48.png){width="6.448816710411198in"
-height="4.7194083552056in"}*\
-The music files that correspond with each map. If you would like to
-follow along with the above environment in the Colossus slot, you should
-replace 31_BGM_MAP_MAJINZOU.brstm.*
+| BG or Scene Number| Associated Map Name| Environment Swaps Work?| Associated Music Filename  |
+|:-----------------:|:------------------:|:----------------------:|:--------------------------:|
+|        001        | Yoshi's Island     |           No           | 20_BGM_MAP_YOSHI.brstm     |
+|        002        | Mario Circuit      |           Yes          | 21_BGM_MAP_CIRCUIT.brstm   |
+|        003        | Peach's Castle     |           Yes          | 22_BGM_MAP_PEACH.brstm     |
+|        004        | Mario Stadium      |           Yes          | 23_BGM_MAP_STADIUM.brstm   |
+|        005        | Delfino Plaza      |           Yes          | 24_BGM_MAP_DOLPIC.brstm    |
+|        006        | Super Mario Bros.  |           Yes          | 25_BGM_MAP_SMB.brstm       |
+|        007        | Bowser's Castle    |           Yes          | 26_BGM_MAP_KOOPA.brstm     |
+|        008        | Starship Mario     |           Yes          | 27_BGM_MAP_STARSHIP.brstm  |
+|        009        | Good Egg Galaxy    |           Yes          | 28_BGM_MAP_EGG.brstm       |
+|        101        | Castle Trodain     |           Yes          | 29_BGM_MAP_TRODAIN.brstm   |
+|        102        | Ghost Ship         |           Yes          | 30_BGM_MAP_GHOSTSHIP.brstm |
+|        103        | Colossus           |           Yes          | 31_BGM_MAP_MAJINZOU.brstm  |
+|        104        | Mt. Magmageddon    |           No           | 32_BGM_MAP_SINOKAZAN.brstm |
+|        105        | Slimenia           |           Yes          | 33_BGM_MAP_SLABACCA.brstm  |
+|        106        | Robbin Hood Ruins  |           Yes          | 34_BGM_MAP_KANDATA.brstm   |
+|        107        | Alefgard           |           Yes          | 35_BGM_MAP_ALEFGARD.brstm  |
+|        108        | Alltrades Abbey    |           Yes          | 36_BGM_MAP_DHAMA.brstm     |
+|        109        | The Observatory    |           Yes          | 37_BGM_MAP_ANGEL.brstm     |
+
+###### *The music files that correspond with each map. If you would like to follow along with the above environment in the Colossus slot, you should replace 31_BGM_MAP_MAJINZOU.brstm.*
 
 Now we move onto music, a surprisingly important aspect for making
 custom environments feel truly new. All the .brstm files in this section
