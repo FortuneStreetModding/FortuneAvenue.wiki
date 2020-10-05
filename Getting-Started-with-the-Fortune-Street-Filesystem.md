@@ -39,7 +39,7 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 | UI                | A program called [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) can open the .arc files in the game folder and edit the .brlyt UI files within. |
 
 ### Environment, Scene, and Music File Chart
-In the chart below, the **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
+In the chart below, the **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street. For Boom Street, the language code used depends on your Wii's System Language setting, and English uses the `/files/bg/langUK/` folder. Itadaki Street Wii uses the parent folder `/files/bg/` with no language suffix attached.\
 The **Scene numbers** correspond with the files located in `/files/scene/`\
 The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
