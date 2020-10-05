@@ -127,7 +127,7 @@ Next Steps
 
 If you need help getting into the ISO and editing or adding files to it, continue forward with our guide, [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO).
 
-If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [Creating Custom Environments with Blender and BrawlCrate](How-to-Create-Custom-3D-Environments).
+If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate).
 
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
