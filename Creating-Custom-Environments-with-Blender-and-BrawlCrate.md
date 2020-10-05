@@ -26,7 +26,7 @@
    * [Importing the default Intro and Switch camera animations](#importing-the-default-intro-and-switch-camera-animations)
 * [NTCompress](#ntcompress)
    * [Compressing the .brres file into .cmpres](#compressing-the-brres-file-into-cmpres)
-* [Moving the files into place](#moving-the-files-into-place)
+* [Adding the Files to the Fortune Street ISO](#adding-the-files-to-the-fortune-street-iso)
    * [Moving the .cmpres file](#moving-the-cmpres-file)
    * [Moving the .scene file](#moving-the-scene-file)
 * [Editing the .scene file](#editing-the-scene-file)
@@ -382,6 +382,7 @@ into bg003_EN.cmpres**. The command to do this is as follows:
 <sub><i>Now we have a bg003_EN.cmpres file to swap into an ISO!</i></sub>
 </p>
 
+### Adding the Files to the Fortune Street ISO
 #### Moving the .cmpres file
 Our goals from here are to **swap in our environment**, then **edit the corresponding scene file to properly reference the new file**. This is
 simple to do. Take your .cmpres file and **name it bg103_EN.cmpres**, then **copy it to \\\_working_directory\\DATA\\files\\bg\\langEN**.
