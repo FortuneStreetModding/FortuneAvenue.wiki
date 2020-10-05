@@ -1,6 +1,7 @@
 ### Table of Contents
 
 * [What You Need](#what-you-need)
+* [Before We Begin](#before-we-begin)
 * [Instructions](#instructions)
    * [Extracting CSMM](#extracting-csmm)
    * [Editing the batch file](#editing-the-batch-file)
@@ -17,13 +18,9 @@
 **Notepad++:** (or any text editor for editing .scene files)<br>
 <https://notepad-plus-plus.org/downloads/>
 
+### Before We Begin
+If you already know how to replace files on disc, you can skip this page, even if your method is different than the one outlined. Any method of file-swapping is valid if it works. Other known valid methods of swapping files into Wii discs include using [Wiimms ISO Tools](https://wit.wiimm.de/) directly or using a program called [WiiScrubber](https://wiidatabase.de/downloads/pc-tools/wiiscrubber/).
 ### Instructions:
-There are two main goals of this section: **to replace one of the default environment files with a new .cmpres file**, and **to edit the
-corresponding .scene file to reference the new model**. If you already know how to replace files on disc, you can skip this page, even if your
-method is different than the one outlined. Any method of file-swapping is valid if it works, and I am only showing off CSMM for this because it
-is the method that I am most familiar with, given that I wrote the program. It is the method I personally use, but other valid methods of
-swapping files into Wii discs include using WIT directly or using a program called WiiScrubber.
-
 #### Extracting CSMM
 For CSMM, unzip the file linked at the top of this document and navigate to the **Windows** folder. Find the `\_windowspatchscript_compileDisc.bat` file and **right-click it**, then choose **Edit**. This should open it in Notepad.
 
