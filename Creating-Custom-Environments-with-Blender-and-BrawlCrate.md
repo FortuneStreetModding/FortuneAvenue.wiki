@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 
 * [About This Guide](#about-this-guide)
 * [Getting Set Up: Required Programs](#getting-set-up-required-programs)
