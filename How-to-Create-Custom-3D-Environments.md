@@ -268,99 +268,71 @@ Once this has been done, a **.dae file with the same filename** should appear in
 
 BrawlCrate
 =====================
-
-In BrawlCrate, **create a new BRRES file** by choosing **File \> New \>
-Archives \> BRRES Resource Pack**.
+#### Creating a new BRRES file
+In BrawlCrate, **create a new BRRES file** by choosing **File > New > Archives > BRRES Resource Pack**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image041.png"><br>
 <sub><i>New file ahoy!</i></sub>
 </p>
 
-Once done, a **NewBRRESNode** should appear in the list on the left
-side. To add textures to it, **right-click that node**, then go to
-**Import \> Textures**.
+#### Importing textures to the BRRES file
+Once done, a **NewBRRESNode** should appear in the list on the left side. To add textures to it, **right-click that node**, then go to **Import > Textures**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image043.png"><br>
 <sub><i>Import the textures before the model so they apply correctly. No clue if it works the other way around or not actually!</i></sub>
 </p>
 
-Go to the .fbm folder that was created earlier and **select all 82
-textures**. Unfortunately, this part gets tedious and there is no way
-around it. For each of the 82 textures, **change the Format to CMPR**
-and click **Okay**.
+Go to the .fbm folder that was created earlier and **select all 82 textures**. Unfortunately, this part gets tedious and there is no way around it. For each of the 82 textures, **change the Format to CMPR** and click **Okay**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image044.png"><br>
 <sub><i>You need to do this n times where n is the number of textures you have.</i></sub>
 </p>
 
-Once that is complete, go ahead and save the file. Click **File \>
-Save** and place it somewhere. Next, it's time to import the model.
-**Right-click the main node**, then click **Import \> Models**. Find and
-select **the .dae file** we exported from Autodesk FBX Converter.
+Once that is complete, go ahead and save the file. Click **File > Save** and place it somewhere. Next, it's time to import the model. 
+
+#### Importing models to the BRRES file
+**Right-click the main node**, then click **Import > Models**. Find and select **the .dae file** we exported from Autodesk FBX Converter.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image045.png"><br>
 <sub><i>Now, import the model.</i></sub>
 </p>
 
-On import, make sure the **model** **Version is 11**. That one is [100%
-required]{.ul} as it affects the way the model is saved. I believe that
-most of the other settings are optional, but here are the settings I use
-if you would like to match them. Click **Okay** when you're ready.
+On import, make sure the **model** **Version is 11**. That one is 100% required as it affects the way the model is saved. I believe that most of the other settings are optional, but here are the settings I use if you would like to match them. Click **Okay** when you're ready.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image047.png"><br>
 <sub><i>My settings. As this process is further optimized, it may come out later that some other settings are more optimal, but for now I at least know that these work.</i></sub>
 </p>
 
-You should now see the model appear both in the list, and in the preview
-panel in the bottom right. This is good! We now need to change some
-settings in its default shader to be compatible with Fortune Street.
-**Click the + sign** to the left of the model, then **expand Shaders \>
-Shader 0 \> Stage0**. Select **Stage0**.
+You should now see the model appear both in the list and in the preview panel in the bottom right. This is good! We now need to change some settings in its default shader to be compatible with Fortune Street. 
 
-In the upper-right corner, you should see a list of options. Some of
-these options exist under multiple headers, so be careful to choose the
-correct ones. Under **bTEV Color Output**, change **Scale** from
-**MultiplyBy4** to **MultiplyBy2**. We may need to bump this down to
-**MultiplyBy1** in some cases, but in almost all cases that I have seen
-so far, **MultiplyBy4** results in a very bright and washed out image.
+#### Shader settings
+**Click the + sign** to the left of the model, then **expand Shaders \> Shader 0 \> Stage0**. Select **Stage0**.
 
-Next, scroll down and under **cTEV Alpha Output**, change **Selection
-C** to **Zero** and **Selection D** to **TextureAlpha**.
+In the upper-right corner, you should see a list of options. Some of these options exist under multiple headers, so be careful to choose the correct ones. Under **bTEV Color Output**, change **Scale** from **MultiplyBy4** to **MultiplyBy2**. We may need to bump this down to **MultiplyBy1** in some cases, but in almost all cases that I have seen so far, **MultiplyBy4** results in a very bright and washed out image.
+
+Next, scroll down and under **cTEV Alpha Output**, change **Selection C** to **Zero** and **Selection D** to **TextureAlpha**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image048.png"><br>
 <sub><i>bTEV Color Output Scale \> MultiplyBy2, and cTEV Alpha Output C \> Zero and D \> TextureAlpha.</i></sub>
 </p>
 
-Now, we have another bit of tedium ahead of us. We haven't yet dealt
-with the transparency issue we mentioned earlier, so there are still
-black borders around everything that should be partially transparent.
-*(You can see this by right-clicking the model and choosing Preview,
-though the controls to navigate the viewport are different than
-Blender's are and explaining them fully here is outside the scope of
-this guide. You can see a detailed explanation of the controls by
-clicking the arrow at the top of the Advanced Model Editor window, then
-choosing the View menu \> Help.)*
+#### Material settings for fully- or partially-transparent textures
+Now, we have another bit of tedium ahead of us. We haven't yet dealt with the transparency issue we mentioned earlier, so there are still black borders around everything that should be partially transparent. *(You can see this by right-clicking the model and choosing Preview, though the controls to navigate the viewport are different than Blender's are and explaining them fully here is outside the scope of this guide. You can see a detailed explanation of the controls by clicking the arrow at the top of the Advanced Model Editor window, then choosing the View menu \> Help.)*
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image050.png"><br>
 <sub><i>Ewww, no. Fix it!</i></sub>
 </p>
 
-The transparency issue is, unfortunately, fixed on a texture-by-texture
-basis. It's not actually dealt with on the texture files themselves, but
-rather on the model's materials. The model should contain a material for
-each texture, and it is on these materials that you can configure the
-**Alpha Function**.
+The transparency issue is, unfortunately, fixed on a texture-by-texture basis. It's not actually dealt with on the texture files themselves, but rather on the model's materials. The model should contain a material for each texture, and it is on these materials that you can configure the **Alpha Function**.
 
-It goes like this: for each material that looks like it should be
-partially or fully transparent, **change the following Alpha Function
-properties**:
+It goes like this: for each material that looks like it should be partially or fully transparent, **change the following Alpha Function properties**:
 
 **Ref0:** 128\
 **Comp0:** GreaterOrEqual\
@@ -372,18 +344,15 @@ properties**:
 <sub><i>You can tell transparency is involved when this checkerboard pattern shows up. Though, sometimes transparency can also be represented by purely black pixels or purely white ones. Regardless, don't edit any of these settings if no parts of it are transparent! You'll get weird results if you do.</i></sub>
 </p>
 
-Now, when you right-click the model and choose Preview, you should see a
-mostly-correct-looking scene!
+Now, when you right-click the model and choose Preview, you should see a mostly-correct-looking scene!
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image054.png"><br>
 <sub><i>Holy carp! It looks a little dark, but it often does versus the actual game. We need to see it in-game to know if we should bump its MultiplyBy value to 4 or not.</i></sub>
 </p>
 
-Now that it looks okay, let's **add the Intro and Switch camera files**.
-You can do this by **right-clicking the main node**, then choosing
-**Import > Scene Settings**, then choosing **the .scn0 files in the
-Helper Files zip** linked at the top of this document.
+#### Importing the default Intro and Switch camera animations
+Now that it looks okay, let's **add the Intro and Switch camera files**. You can do this by **right-clicking the main node**, then choosing **Import > Scene Settings**, then choosing **the .scn0 files in the Helper Files zip** linked at the top of this document.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image056.png"><br>
@@ -391,22 +360,17 @@ Helper Files zip** linked at the top of this document.
 <sub><i>Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses _UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always _EN.</i></sub>
 </p>
 
-Finally, **save the BRRES file** by going to **File \> Save**. Now, we
-need to get it **compressed into a .cmpres file** that we can then
-**swap into a Fortune Street ISO**. We use **NTCompress.exe** for this.
-**Copy the ntcompress.exe file** to the same directory as the .brres
-file you just saved, and **open a PowerShell window to that directory**.
-An easy way to do this in Windows 10 is to **hold Shift**, then
-**right-click in the empty space** next to the .brres and ntcompress.exe
-files, then choose **Open PowerShell window here** in the context menu.
+Finally, **save the BRRES file** by going to **File > Save**. 
+
+#### Compressing the .brres file into .cmpres
+Now, we need to get it **compressed into a .cmpres file** that we can then **swap into a Fortune Street ISO**. We use **NTCompress.exe** for this. **Copy the ntcompress.exe file** to the same directory as the .brres file you just saved, and **open a PowerShell window to that directory**. An easy way to do this in Windows 10 is to **hold Shift**, then **right-click in the empty space** next to the .brres and ntcompress.exe files, then choose **Open PowerShell window here** in the context menu.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image059.png"><br>
 <sub><i>I really like this shortcut a lot. Who knew that modding Fortune Street would turn you into a Windows power user? (Note: Command Prompt works just as well in this case. The commands we use will be the same.)</i></sub>
 </p>
 
-Once you have a PowerShell window open, you need to **type a command
-to** **invoke ntcompress.exe** and tell it to **compress bg003_EN.brres
+Once you have a PowerShell window open, you need to **type a command to invoke ntcompress.exe** and tell it to **compress bg003_EN.brres
 into bg003_EN.cmpres**. The command to do this is as follows:
 
 `.\ntcompress.exe -l bg003_EN.brres -o bg003_EN.cmpres`
