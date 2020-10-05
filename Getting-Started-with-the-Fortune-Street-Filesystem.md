@@ -42,26 +42,26 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 
 ### Environment, Scene, and Music File Chart
 
-| BG or Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
-|:-----------------:|:------------------:|:-------------------------:|:--------------------------:|
-|        001        | Yoshi's Island     |            No             | 20_BGM_MAP_YOSHI.brstm     |
-|        002        | Mario Circuit      |            Yes            | 21_BGM_MAP_CIRCUIT.brstm   |
-|        003        | Peach's Castle     |            Yes            | 22_BGM_MAP_PEACH.brstm     |
-|        004        | Mario Stadium      |            Yes            | 23_BGM_MAP_STADIUM.brstm   |
-|        005        | Delfino Plaza      |            Yes            | 24_BGM_MAP_DOLPIC.brstm    |
-|        006        | Super Mario Bros.  |            Yes            | 25_BGM_MAP_SMB.brstm       |
-|        007        | Bowser's Castle    |            Yes            | 26_BGM_MAP_KOOPA.brstm     |
-|        008        | Starship Mario     |            Yes            | 27_BGM_MAP_STARSHIP.brstm  |
-|        009        | Good Egg Galaxy    |            Yes            | 28_BGM_MAP_EGG.brstm       |
-|        101        | Castle Trodain     |            Yes            | 29_BGM_MAP_TRODAIN.brstm   |
-|        102        | Ghost Ship         |            Yes            | 30_BGM_MAP_GHOSTSHIP.brstm |
-|        103        | Colossus           |            Yes            | 31_BGM_MAP_MAJINZOU.brstm  |
-|        104        | Mt. Magmageddon    |            No             | 32_BGM_MAP_SINOKAZAN.brstm |
-|        105        | Slimenia           |            Yes            | 33_BGM_MAP_SLABACCA.brstm  |
-|        106        | Robbin Hood Ruins  |            Yes            | 34_BGM_MAP_KANDATA.brstm   |
-|        107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
-|        108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
-|        109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
+| BG and Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
+|:------------------:|:------------------:|:-------------------------:|:--------------------------:|
+|         001        | Yoshi's Island     |            No             | 20_BGM_MAP_YOSHI.brstm     |
+|         002        | Mario Circuit      |            Yes            | 21_BGM_MAP_CIRCUIT.brstm   |
+|         003        | Peach's Castle     |            Yes            | 22_BGM_MAP_PEACH.brstm     |
+|         004        | Mario Stadium      |            Yes            | 23_BGM_MAP_STADIUM.brstm   |
+|         005        | Delfino Plaza      |            Yes            | 24_BGM_MAP_DOLPIC.brstm    |
+|         006        | Super Mario Bros.  |            Yes            | 25_BGM_MAP_SMB.brstm       |
+|         007        | Bowser's Castle    |            Yes            | 26_BGM_MAP_KOOPA.brstm     |
+|         008        | Starship Mario     |            Yes            | 27_BGM_MAP_STARSHIP.brstm  |
+|         009        | Good Egg Galaxy    |            Yes            | 28_BGM_MAP_EGG.brstm       |
+|         101        | Castle Trodain     |            Yes            | 29_BGM_MAP_TRODAIN.brstm   |
+|         102        | Ghost Ship         |            Yes            | 30_BGM_MAP_GHOSTSHIP.brstm |
+|         103        | Colossus           |            Yes            | 31_BGM_MAP_MAJINZOU.brstm  |
+|         104        | Mt. Magmageddon    |            No             | 32_BGM_MAP_SINOKAZAN.brstm |
+|         105        | Slimenia           |            Yes            | 33_BGM_MAP_SLABACCA.brstm  |
+|         106        | Robbin Hood Ruins  |            Yes            | 34_BGM_MAP_KANDATA.brstm   |
+|         107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
+|         108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
+|         109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
 
 The **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
 The **Scene numbers** correspond with the files located in `/files/scene/`\
