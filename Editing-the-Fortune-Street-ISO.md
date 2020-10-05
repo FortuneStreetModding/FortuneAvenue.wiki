@@ -7,7 +7,6 @@
    * [Moving the .cmpres file](#moving-the-cmpres-file)
    * [Editing the .scene file](#editing-the-scene-file)
 * [Next Steps](#next-steps)
-* [Where to Go from Here](#where-to-go-from-here)
 
 ### What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
@@ -106,12 +105,7 @@ If you'd like to learn how to create new 3D environments for the game, continue 
 
 If you'd like to learn how to create new custom music for the game, continue forward with our guide, [How to Create Custom Music](How-to-Create-Custom-Music).
 
-Where to Go from Here
-=====================
-
-If you need help with anything, feel free to reach out! The best place
-to reach out is on Discord: there are several active communities which
-can help with the various aspects of mod-making.
+If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
 **Nikkums' House** *(where the most active FS modding-related discussion
 is taking place)*:\
