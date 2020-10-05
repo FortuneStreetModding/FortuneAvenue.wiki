@@ -26,6 +26,10 @@
    * [Importing the default Intro and Switch camera animations](#importing-the-default-intro-and-switch-camera-animations)
 * [NTCompress](#ntcompress)
    * [Compressing the .brres file into .cmpres](#compressing-the-brres-file-into-cmpres)
+* [Moving the files into place](#moving-the-files-into-place)
+   * [Moving the .cmpres file](#moving-the-cmpres-file)
+   * [Moving the .scene file](#moving-the-scene-file)
+* [Editing the .scene file](#editing-the-scene-file)
 * [Next Steps](#next-steps)
 
 About This Guide 
