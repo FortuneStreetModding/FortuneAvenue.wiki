@@ -1,5 +1,6 @@
 ### What You Need:
 **A soon-to-be-outdated version of CSMM, 0.94** <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
+**-The helper files.** The part we need for this section is the barebones/template .scene file: <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
 
 ### Instructions:
 There are two main goals of this section: **to replace one of the default environment files with a new .cmpres file**, and **to edit the
