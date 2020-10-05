@@ -64,8 +64,7 @@ method of doing this that you are familiar with)*:\
 Blender
 ==================
 
-Start by **decompressing the environment file** (`GameCube - Super`
-`Monkey Ball 2 - Paradise Street.zip`) to its own directory somewhere. 84
+Start by **decompressing the environment file** (`GameCube - Super Monkey Ball 2 - Paradise Street.zip`) to its own directory somewhere. 84
 files will come out: an **.obj model**, a **.mtl file**, and 82 **.png
 texture files**. Once that is done, open **Blender**. If you get the
 splash screen, choose **General** under the *New File* column. If the
