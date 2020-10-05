@@ -368,43 +368,49 @@ BrawlCrate
 In BrawlCrate, **create a new BRRES file** by choosing **File \> New \>
 Archives \> BRRES Resource Pack**.
 
-![](media/image25.png){width="6.5in" height="2.620833333333333in"}\
-###### *New file ahoy!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image041.png"><br>
+<sub><i>New file ahoy!</i></sub>
+</p>
 
 Once done, a **NewBRRESNode** should appear in the list on the left
 side. To add textures to it, **right-click that node**, then go to
 **Import \> Textures**.
 
-![](media/image26.png){width="5.552858705161855in"
-height="4.323520341207349in"}\
-###### *Import the textures before the model so they apply correctly. No clue if it works the other way around or not actually!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image043.png"><br>
+<sub><i>Import the textures before the model so they apply correctly. No clue if it works the other way around or not actually!</i></sub>
+</p>
 
 Go to the .fbm folder that was created earlier and **select all 82
 textures**. Unfortunately, this part gets tedious and there is no way
 around it. For each of the 82 textures, **change the Format to CMPR**
 and click **Okay**.
 
-![](media/image27.png){width="5.886237970253719in"
-height="5.511185476815398in"}\
-###### *You need to do this n times where n is the number of textures you have.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image044.png"><br>
+<sub><i>You need to do this n times where n is the number of textures you have.</i></sub>
+</p>
 
 Once that is complete, go ahead and save the file. Click **File \>
 Save** and place it somewhere. Next, it's time to import the model.
 **Right-click the main node**, then click **Import \> Models**. Find and
 select **the .dae file** we exported from Autodesk FBX Converter.
 
-![](media/image28.png){width="3.9007578740157482in"
-height="1.5833333333333333in"}\
-###### *Now, import the model.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image045.png"><br>
+<sub><i>Now, import the model.</i></sub>
+</p>
 
 On import, make sure the **model** **Version is 11**. That one is [100%
 required]{.ul} as it affects the way the model is saved. I believe that
 most of the other settings are optional, but here are the settings I use
 if you would like to match them. Click **Okay** when you're ready.
 
-![](media/image29.png){width="3.938050087489064in"
-height="6.355053587051619in"}\
-###### *My settings. As this process is further optimized, it may come out later that some other settings are more optimal, but for now I at least know that these work.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image047.png"><br>
+<sub><i>My settings. As this process is further optimized, it may come out later that some other settings are more optimal, but for now I at least know that these work.</i></sub>
+</p>
 
 You should now see the model appear both in the list, and in the preview
 panel in the bottom right. This is good! We now need to change some
@@ -422,8 +428,10 @@ so far, **MultiplyBy4** results in a very bright and washed out image.
 Next, scroll down and under **cTEV Alpha Output**, change **Selection
 C** to **Zero** and **Selection D** to **TextureAlpha**.
 
-![](media/image30.png){width="6.5in" height="1.4034722222222222in"}\
-###### ***bTEV Color Output** Scale \> MultiplyBy2, and **cTEV Alpha Output** C\> Zero and D \> TextureAlpha.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image048.png"><br>
+<sub><i>bTEV Color Output Scale \> MultiplyBy2, and cTEV Alpha Output C \> Zero and D \> TextureAlpha.</i></sub>
+</p>
 
 Now, we have another bit of tedium ahead of us. We haven't yet dealt
 with the transparency issue we mentioned earlier, so there are still
@@ -435,8 +443,10 @@ this guide. You can see a detailed explanation of the controls by
 clicking the arrow at the top of the Advanced Model Editor window, then
 choosing the View menu \> Help.)*
 
-![](media/image31.png){width="6.5in" height="2.502083333333333in"}\
-###### *Ewww, no. Fix it!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image050.png"><br>
+<sub><i>Ewww, no. Fix it!</i></sub>
+</p>
 
 The transparency issue is, unfortunately, fixed on a texture-by-texture
 basis. It's not actually dealt with on the texture files themselves, but
@@ -453,31 +463,29 @@ properties**:
 **Ref1:** 255\
 **Comp1:** LessOrEqual
 
-![](media/image32.png){width="6.5in" height="4.329861111111111in"}\
-*You can tell transparency is involved when this checkerboard pattern
-shows up. Though, sometimes transparency can also be represented by
-purely black pixels or purely white ones. Regardless, don't edit any of
-these settings if no parts of it are transparent! You'll get weird
-results if you do.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image052.png"><br>
+<sub><i>You can tell transparency is involved when this checkerboard pattern shows up. Though, sometimes transparency can also be represented by purely black pixels or purely white ones. Regardless, don't edit any of these settings if no parts of it are transparent! You'll get weird results if you do.</i></sub>
+</p>
 
 Now, when you right-click the model and choose Preview, you should see a
 mostly-correct-looking scene!
 
-![](media/image33.png){width="6.116311242344707in"
-height="3.1770833333333335in"}\
-###### *Holy carp! It looks a little dark, but it often does versus the actual game. We need to see it in-game to know if we should bump its MultiplyBy value to 4 or not.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image054.png"><br>
+<sub><i>Holy carp! It looks a little dark, but it often does versus the actual game. We need to see it in-game to know if we should bump its MultiplyBy value to 4 or not.</i></sub>
+</p>
 
 Now that it looks okay, let's **add the Intro and Switch camera files**.
 You can do this by **right-clicking the main node**, then choosing
 **Import \> Scene Settings**, then choosing **the .scn0 files in the
 Helper Files zip** linked at the top of this document.
 
-![](media/image34.png){width="5.677876202974629in"
-height="4.365192475940508in"}
-
-![](media/image35.png){width="2.9479166666666665in"
-height="3.092037401574803in"}\
-###### *Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses \_UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always \_EN.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image056.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image057.png"><br>
+<sub><i>Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses \_UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always \_EN.</i></sub>
+</p>
 
 Finally, **save the BRRES file** by going to **File \> Save**. Now, we
 need to get it **compressed into a .cmpres file** that we can then
@@ -488,24 +496,26 @@ An easy way to do this in Windows 10 is to **hold Shift**, then
 **right-click in the empty space** next to the .brres and ntcompress.exe
 files, then choose **Open PowerShell window here** in the context menu.
 
-![](media/image36.png){width="4.87253937007874in"
-height="3.7604166666666665in"}\
-###### *I really like this shortcut a lot. Who knew that modding Fortune Street
-would turn you into a Windows power user? (Note: Command Prompt works
-just as well in this case. The commands we use will be the same.)*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image059.png"><br>
+<sub><i>I really like this shortcut a lot. Who knew that modding Fortune Street would turn you into a Windows power user? (Note: Command Prompt works just as well in this case. The commands we use will be the same.)</i></sub>
+</p>
 
 Once you have a PowerShell window open, you need to **type a command
 to** **invoke ntcompress.exe** and tell it to **compress bg003_EN.brres
 into bg003_EN.cmpres**. The command to do this is as follows:
 
-![](media/image37.png){width="6.458333333333333in"
-height="1.4166666666666667in"}*\
-It's a little bit trolly to make this not copy-pastable, but that truly
-wasn't my intention. I think the arrows are helpful in understanding
-what this is actually doing, aren't they?*
+`.\ntcompress.exe -l bg003_EN.brres -o bg003_EN.cmpres`
 
-![](media/image38.png){width="6.5in" height="0.9159722222222222in"}\
-###### *Now we have a bg003_EN.cmpres file to swap into an ISO!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image061.png"><br>
+<sub><i>I think the arrows are helpful in understanding what this is actually doing, aren't they?</i></sub>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image062.png"><br>
+<sub><i>Now we have a bg003_EN.cmpres file to swap into an ISO!</i></sub>
+</p>
 
 Editing the Fortune Street ISO
 =========================================
