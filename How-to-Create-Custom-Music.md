@@ -51,23 +51,29 @@ When you're ready, go to **File \> Export \> Export as WAV**. Save the
 file somewhere and **click OK** on the metadata screen -- that doesn't
 matter for our purposes here one way or the other.
 
-#### Creating the .brstm file in Brawlcrate
 Now, **open BrawlCrate**.
 
+#### Creating the .brstm file in Brawlcrate
 **Create a new .brstm file** by going to **File \> New \> BRSTM Audio Stream**.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image084.png"><br>
 </p>
 
-This option will open an **Open File dialog**. Find the **.WAV file** you just exported and **open it**. On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: [try to set the start and end keyframes to the same beat on either side]{.ul}. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
+This option will open an **Open File dialog**. Find the **.WAV file** you just exported and **open it**. 
+
+#### Setting the loop keyframes
+On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: [try to set the start and end keyframes to the same beat on either side]{.ul}. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image085.png"><br>
 </p>
 
-#### Setting the loop keyframes
-If you would like to take a moment and figure this out on your own, feel free! Otherwise, continue forward: for this theme, the values of **0 for Start** and **2043166 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. From here, **click File \> Save** to **save the .brstm file** somewhere.
+If you would like to take a moment and figure this out on your own, feel free! Otherwise, continue forward: for this theme, the values of **0 for Start** and **2043166 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. 
+
+#### Saving the .brstm file
+
+From here, **click File \> Save** to **save the .brstm file** somewhere.
 
 | BG or Scene Number| Associated Map Name| Environment Swaps Work?| Associated Music Filename  |
 |:-----------------:|:------------------:|:----------------------:|:--------------------------:|
@@ -90,9 +96,7 @@ If you would like to take a moment and figure this out on your own, feel free! O
 |        108        | Alltrades Abbey    |           Yes          | 36_BGM_MAP_DHAMA.brstm     |
 |        109        | The Observatory    |           Yes          | 37_BGM_MAP_ANGEL.brstm     |
 
-Per the chart above, for the Colossus map slot, name this file
-**31_BGM_MAP_MAJINZOU.brstm** and copy it to **files\\sound\\stream**.
-When prompted, replace the existing file.
+Per the chart above, for the Colossus map slot, name this file **31_BGM_MAP_MAJINZOU.brstm** and copy it to **files\\sound\\stream**. When prompted, replace the existing file.
 
 #### Editing Itast.brsar
 When you're done replacing all your music files *(we did the map BGM
