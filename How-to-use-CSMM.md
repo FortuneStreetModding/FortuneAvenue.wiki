@@ -1,9 +1,7 @@
-# How to use CSMM
-
 First of all, you need to open the Custom Street Map Manager under Tools -> Open CSMM.
 ![CSMM_Open.png](https://user-images.githubusercontent.com/4169014/95120181-71ea7880-074d-11eb-95ed-79b688b024fe.png)
 
-## CSMM Main UI
+# CSMM Main UI
 
 When CSMM starts up, it is best to first open your Boom Street wbfs or iso file by clicking on "Set Input WBFS/ISO".
 
@@ -13,7 +11,7 @@ In the center you see the table of all standard maps of Boom Street. The first 1
 
 Editting the values in the UI is not possible. If you want to modify a map you need to export the corresponding md file first (md = map descriptor). Then you edit the exported md file and import it back using Import md. 
 
-## Map Descriptor
+# Map Descriptor
 
 The map descriptor md file defines the data that is to be written into the WBFS/ISO file. It is also a markdown file at the same time and as such can easily be viewed within github. Check the map templates to see how such a markdown file is structured:
 - [Template Map Good Egg Galaxy](https://github.com/FortuneStreetModding/CommunityMaps/tree/master/TemplateMap_Colony)
@@ -25,6 +23,6 @@ The structure is as follows:
 - If the heading contains the keywords Properties, Configuration or Localization then the table contained in that section is parsed as a key value map
 - If the heading contains the keywords Background, Background Music or Venture Card then the table contained in that section is parsed as true/false list with the the string :o: denoting a true entry.
 
-## Cache
+# Cache
 
 When opening an input WBFS/ISO file, CSMM will extract its contents and you can see a new folder residing in the same directory as Fortune Avenue. The name of the folder will be the same as the WBFS/ISO you selected. This cache will be kept and reused by CSMM for the case that the same WBFS/ISO will be patched again. 
