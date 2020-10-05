@@ -134,7 +134,7 @@ my experience. To check, **import the Peach's Castle Grounds file** by
 going to **File \> Import \> Collada (.dae)**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image009.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image008.png"><br>
 <sub><i>That's tiny!</i></sub>
 </p>
 
