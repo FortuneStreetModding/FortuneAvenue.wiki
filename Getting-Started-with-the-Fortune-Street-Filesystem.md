@@ -65,7 +65,7 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 
 The **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street, and potentially other language codes for Boom Street.\
 The **Scene numbers** correspond with the files located in `/files/scene/`\
-The **Music Filename** corresponds with files found in `/files/sound/stream`
+The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
 Next Steps
 ==========
