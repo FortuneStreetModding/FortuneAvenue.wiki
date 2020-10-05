@@ -438,8 +438,8 @@ properties**:
 ![](media/image32.png){width="6.5in" height="4.329861111111111in"}\
 *You can tell transparency is involved when this checkerboard pattern
 shows up. Though, sometimes transparency can also be represented by
-purely black pixels or purely white ones. Regardless, d[on't edit any of
-these settings if no parts of it are transparent!]{.ul} You'll get weird
+purely black pixels or purely white ones. Regardless, don't edit any of
+these settings if no parts of it are transparent! You'll get weird
 results if you do.*
 
 Now, when you right-click the model and choose Preview, you should see a
@@ -448,7 +448,7 @@ mostly-correct-looking scene!
 ![](media/image33.png){width="6.116311242344707in"
 height="3.1770833333333335in"}\
 *Holy carp! It looks a little dark, but it often does versus the actual
-game. We need to see it in game to know if we should bump its MultiplyBy
+game. We need to see it in-game to know if we should bump its MultiplyBy
 value to 4 or not.*
 
 Now that it looks okay, let's **add the Intro and Switch camera files**.
