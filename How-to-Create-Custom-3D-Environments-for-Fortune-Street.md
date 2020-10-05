@@ -533,13 +533,13 @@ program called WiiScrubber.
 
 For CSMM, unzip the file linked at the top of this document and navigate
 to the **Windows** folder. Find the
-**\_windowspatchscript_compileDisc.bat** file and **right-click it**,
+`\_windowspatchscript_compileDisc.bat` file and **right-click it**,
 then choose **Edit**. This should open it in Notepad.
 
-![](media/image39.png){width="6.5in" height="1.3340277777777778in"}*\
-This line is responsible for removing the extracted files after the disc
-recompiles. We want to remove this, so those files stay and become
-reusable.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image064.png"><br>
+<sub><i>This line is responsible for removing the extracted files after the disc recompiles. We want to remove this, so those files stay and become reusable.</i></sub>
+</p>
 
 **Remove the third line** starting with \@RD, then **save the file. Open
 CustomStreetManager.exe** and **click Set Input WBFS/ISO**. Find your
@@ -556,9 +556,10 @@ so! [Each time you click Go in CSMM when the \_working_directory folder
 exists, it simply skips extraction and compresses the files that already
 exist in that folder.]{.ul} Handy!
 
-![](media/image40.png){width="6.5in" height="2.3930555555555557in"}\
-*Your .cmpres file will now replace one of the environment files in
-\\\_working_directory\\DATA\\files\\bg\\langEN*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image066.png"><br>
+<sub><i>Your .cmpres file will now replace one of the environment files in \_working_directory\DATA\files\bg\langEN</i></sub>
+</p>
 
 Our goals from here are to **swap in our environment**, then **edit the
 corresponding scene file to properly reference the new file**. This is
@@ -567,10 +568,10 @@ then **copy it to** **\\\_working_directory\\DATA\\files\\bg\\langEN**.
 You will be asked if you want to replace an existing file. Click **Yes**
 on that prompt.
 
-![](media/image41.png){width="4.802083333333333in"
-height="3.6505238407699037in"}*\
-Your new file should be in the folder now, and you can tell because its
-Date Modified timestamp won't match the other files.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image068.png"><br>
+<sub><i>Your new file should be in the folder now, and you can tell because its Date Modified timestamp won't match the other files.</i></sub>
+</p>
 
 Let's move onto the .scene file. Go up a couple directories to the
 **files** folder, then navigate to the **scene** folder. What we want to
@@ -581,26 +582,28 @@ in on *bg103_EN.cmpres*, let's **replace bg103.scene**. Take the helper
 .scene file, **name it bg103.scene**, then **replace the file by the
 same name in \\\_working_directory\\DATA\\files\\scene\\**.
 
-![](media/image42.png){width="6.375890201224847in"
-height="1.6043908573928258in"}*\
-Make sure to replace the same number of both bg and scene!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image070.png"><br>
+<sub><i>Make sure to replace the same number of both bg and scene!</i></sub>
+</p>
 
 Now we need to edit that .scene file to properly reference the model (or
 models) that we imported to the .brres file inside that .cmpres file. If
 you're using Notepad++, **right-click the bg103.scene file** and
 **choose Edit With Notepad++.**
 
-![](media/image43.png){width="4.1047397200349955in"
-height="4.573555336832896in"}*\
-If you prefer another text editor, just open the file in that program.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image071.png"><br>
+<sub><i>If you prefer another text editor, just open the file in that program.</i></sub>
+</p>
 
 Inside the .scene file, we only need to update one part. Scroll down to
 the entry for **yourfirstmodel.rmdl**:
 
-![](media/image44.png){width="5.323659230096238in"
-height="3.3754713473315836in"}*\
-The first mention is a label, so it's the filename entry we're after.
-Edit both though to keep things clear.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image072.png"><br>
+<sub><i>The first mention is a label, so it's the filename entry we're after. Edit both though to keep things clear.</i></sub>
+</p>
 
 We need to edit the **Filename attribute** of this entry to **match the
 name of the 3D model(s) in our .brres file**. Luckily for us, everything
@@ -608,8 +611,10 @@ we imported to the .brres file counts as one "model." *(You will need to
 separate out any models that you want to animate, but animation in
 BrawlCrate is beyond the scope of this guide.)*
 
-![](media/image45.png){width="6.5in" height="2.1055555555555556in"}*\
-Just name it like you see it in BrawlCrate!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image073.png"><br>
+<sub><i>Just name it like you see it in BrawlCrate!</i></sub>
+</p>
 
 **Save the bg103.scene file**. From here, we're ready to test it out!
 **Go back up four directories** to the csmm0.94 folder and open the
@@ -622,12 +627,12 @@ process is complete, **click Close** and **exit CSMM**.
 
 **Now it is time to test it in Dolphin!!**
 
-![](media/image46.png){width="3.6145833333333335in"
-height="0.8531321084864392in"}*\
-Click Open, find your ISO, load into the Colossus map, and see if it
-works!* ![](media/image47.png){width="5.276641513560805in"
-height="3.03125in"}*\
-If you see this, nicely done!*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image075.png"><br>
+<sub><i>Click Open, find your ISO, load into the Colossus map, and see if it works!</i></sub><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image077.png"><br>
+<sub><i>If you see this, nicely done!</i></sub>
+</p>
 
 Though it isn't perfect, you now have the tools you need to go back and
 fix this up the way you'd like, or you can start anew from here with a
@@ -696,10 +701,10 @@ Audacity**. Press **Ctrl + A** to select the entirety of the waveform,
 then go to **Effect -\> Normalize** and set **Normalize peak amplitude
 to 0.0 dB**, then click **OK**.
 
-![](media/image49.png){width="4.4375in" height="3.602150043744532in"}
-
-![](media/image50.png){width="4.427701224846894in"
-height="1.8648436132983377in"}
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image080.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image082.png">
+</p>
 
 We're normalized to 0, and we're going to go with this, but if you find
 that the music is too loud or too quiet, you can **Amplify** it in
@@ -710,10 +715,10 @@ volume of music by 1db**. At that point, you can click OK then go to
 volume in-game that you are satisfied with. Alternatively, you can
 **type -1** into the box to **decrease its volume by 1dB at a time**.
 
-![](media/image51.png){width="4.354774715660542in"
-height="2.1878051181102363in"}*\
-This isn't necessary in our case but a good thing to know how to do. You
-can also go negative here if the music is too loud.*
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image083.png"><br>
+<sub><i>This isn't necessary in our case but a good thing to know how to do. You can also go negative here if the music is too loud.</i></sub>
+</p>
 
 When you're ready, go to **File \> Export \> Export as WAV**. Save the
 file somewhere and **click OK** on the metadata screen -- that doesn't
@@ -724,8 +729,9 @@ Now, **open BrawlCrate**.
 **Create a new .brstm file** by going to **File \> New \> BRSTM Audio
 Stream**.
 
-![](media/image52.png){width="4.417283464566929in"
-height="2.8337292213473315in"}
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image084.png"><br>
+</p>
 
 This option will open an **Open File dialog**. Find the **.WAV file**
 you just exported and **open it**. On this screen, our objective will be
@@ -736,7 +742,9 @@ Once they are lined up well enough, the loop will be ready to save and
 load into Fortune Street. The below is an overview of the BrawlCrate
 music window:
 
-![](media/image53.png){width="6.5in" height="3.842361111111111in"}
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image085.png"><br>
+</p>
 
 If you would like to take a moment and figure this out on your own, feel
 free! Otherwise, continue forward: for this theme, the values of **0 for
@@ -764,7 +772,9 @@ example, **scroll down and expand the BGM folder**. Inside that folder,
 increase the volume by 1 to 81**. Go to **File \> Save**, then **close
 out of BrawlCrate**.
 
-![](media/image54.png){width="6.2758628608923885in" height="1.75in"}
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image087.png"><br>
+</p>
 
 This is done because doing so after replacing sound files, for whatever
 reason, fixes an issue where the music just stops after one loop and the
