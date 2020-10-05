@@ -126,9 +126,9 @@ Dolphin, and test it out!
 Next Steps
 ==========
 
-If you need help getting into the ISO and editing or adding files to it, continue forward with our guide, [Editing the Fortune Street ISO](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Editing-the-Fortune-Street-ISO).
+If you need help getting into the ISO and editing or adding files to it, continue forward with our guide, [Editing the Fortune Street ISO](Editing-the-Fortune-Street-ISO).
 
-If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments).
+If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [How to Create Custom 3D Environments](How-to-Create-Custom-3D-Environments).
 
 Where to Go from Here
 =====================
