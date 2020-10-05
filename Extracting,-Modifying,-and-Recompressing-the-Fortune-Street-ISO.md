@@ -48,8 +48,7 @@ From here, you can swap whichever files in you would like.
 ### Recompressing the ISO
 Once you've copied your files into their appropriate directories, you're ready to recompress the ISO and test it out in Dolphin. Go back to the **Windows** folder and **open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. **This ISO can be anything because it is basically ignored when the \_working_directory folder exists.** Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**. The resultant ISO is ready for testing.
 
-Next Steps
-==========
+## Next Steps
 
 If you'd like to learn how to create new 3D environments for the game, continue forward with our guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate).
 
