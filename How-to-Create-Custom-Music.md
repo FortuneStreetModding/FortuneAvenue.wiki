@@ -10,7 +10,6 @@
    * [Saving the .brstm file](#saving-the-brstm-file)
    * [Editing Itast.brsar](#editing-itastbrsar)
 * [Next Steps](#next-steps)
-* [Where to Go from Here](#where-to-go-from-here)
 
 ### What You Need:
 **Audacity:**<br>
@@ -130,12 +129,7 @@ If you need help getting into the ISO and editing or adding files to it, continu
 
 If you would like to learn how to create new custom environments to compliment your new music, continue forward with our guide, [How to Create Custom 3D Environments](How-to-Create-Custom-3D-Environments).
 
-Where to Go from Here
-=====================
-
-If you need help with anything, feel free to reach out! The best place
-to reach out is on Discord: there are several active communities which
-can help with the various aspects of mod-making.
+If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
 **Nikkums' House** *(where the most active FS modding-related discussion
 is taking place)*:\
