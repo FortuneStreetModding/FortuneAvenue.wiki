@@ -17,17 +17,13 @@
    * [Saving the .blend file and exporting the model to .fbx](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#saving-the-blend-file-and-exporting-the-model-to-fbx)
    * [Converting the .fbx file to .dae](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#converting-the-fbx-file-to-dae)
 * [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#brawlcrate)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
-   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
+   * [Creating a new BRRES file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#creating-a-new-brres-file)
+   * [Importing textures to the BRRES file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-textures-to-the-brres-file)
+   * [Importing models to the BRRES file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-models-to-the-brres-file)
+   * [Configuring shader settings](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#configuring-shader-settings)
+   * [Configuring material settings for fully- or partially-transparent textures](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#configuring-material-settings-for-fully--or-partially-transparent-textures)
+   * [Importing the default Intro and Switch camera animations](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-default-intro-and-switch-camera-animations)
+   * [Compressing the .brres file into .cmpres](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#compressing-the-brres-file-into-cmpres)
 * [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#next-steps)
 * [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#where-to-go-from-here)
 
@@ -310,7 +306,7 @@ On import, make sure the **model** **Version is 11**. That one is 100% required 
 
 You should now see the model appear both in the list and in the preview panel in the bottom right. This is good! We now need to change some settings in its default shader to be compatible with Fortune Street. 
 
-#### Shader settings
+#### Configuring shader settings
 **Click the + sign** to the left of the model, then **expand Shaders \> Shader 0 \> Stage0**. Select **Stage0**.
 
 In the upper-right corner, you should see a list of options. Some of these options exist under multiple headers, so be careful to choose the correct ones. Under **bTEV Color Output**, change **Scale** from **MultiplyBy4** to **MultiplyBy2**. We may need to bump this down to **MultiplyBy1** in some cases, but in almost all cases that I have seen so far, **MultiplyBy4** results in a very bright and washed out image.
@@ -322,7 +318,7 @@ Next, scroll down and under **cTEV Alpha Output**, change **Selection C** to **Z
 <sub><i>bTEV Color Output Scale \> MultiplyBy2, and cTEV Alpha Output C \> Zero and D \> TextureAlpha.</i></sub>
 </p>
 
-#### Material settings for fully- or partially-transparent textures
+#### Configuring material settings for fully- or partially-transparent textures
 Now, we have another bit of tedium ahead of us. We haven't yet dealt with the transparency issue we mentioned earlier, so there are still black borders around everything that should be partially transparent. *(You can see this by right-clicking the model and choosing Preview, though the controls to navigate the viewport are different than Blender's are and explaining them fully here is outside the scope of this guide. You can see a detailed explanation of the controls by clicking the arrow at the top of the Advanced Model Editor window, then choosing the View menu \> Help.)*
 
 <p align="center">
