@@ -468,13 +468,13 @@ mostly-correct-looking scene!
 
 Now that it looks okay, let's **add the Intro and Switch camera files**.
 You can do this by **right-clicking the main node**, then choosing
-**Import \> Scene Settings**, then choosing **the .scn0 files in the
+**Import > Scene Settings**, then choosing **the .scn0 files in the
 Helper Files zip** linked at the top of this document.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image056.png"><br>
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image057.png"><br>
-<sub><i>Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses \_UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always \_EN.</i></sub>
+<sub><i>Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses _UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always _EN.</i></sub>
 </p>
 
 Finally, **save the BRRES file** by going to **File \> Save**. Now, we
