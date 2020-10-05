@@ -401,7 +401,7 @@ Let's move onto the .scene file. Go up a couple directories to the **files** fol
 <sub><i>Make sure to replace the same number of both bg and scene!</i></sub>
 </p>
 
-#### Editing the .scene file
+### Editing the .scene file
 Now we need to edit that .scene file to properly reference the model (or models) that we imported to the .brres file inside that .cmpres file. If you're using Notepad++, **right-click the bg103.scene file** and **choose Edit With Notepad++.**
 
 <p align="center">
