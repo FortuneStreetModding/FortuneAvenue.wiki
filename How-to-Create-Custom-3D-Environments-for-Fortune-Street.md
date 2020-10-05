@@ -64,8 +64,8 @@ Fortune Street\
 Chapter 1: Blender
 ==================
 
-Start by **decompressing the environment file** *(GameCube - Super
-Monkey Ball 2 - Paradise Street.zip)* to its own directory somewhere. 84
+Start by **decompressing the environment file** (`GameCube - Super`
+`Monkey Ball 2 - Paradise Street.zip`) to its own directory somewhere. 84
 files will come out: an **.obj model**, a **.mtl file**, and 82 **.png
 texture files**. Once that is done, open **Blender**. If you get the
 splash screen, choose **General** under the *New File* column. If the
@@ -75,9 +75,9 @@ top-right. In that pane, right-click the **Camera**, the **Cube**, and
 the **Light** and click **Delete** on each of them so that the scene is
 truly empty.
 
-![](media/image1.png){width="2.5107666229221346in"
+<p align="center">![](media/image1.png){width="2.5107666229221346in"
 height="3.2921259842519683in"}\
-*A very empty scene.*
+*A very empty scene.*</p>
 
 Next, go to **File \> Import \> Wavefront (.obj)** and select the file
 that came out of the environment box .zip above. It should simply be
@@ -410,7 +410,7 @@ C** to **Zero** and **Selection D** to **TextureAlpha**.
 Now, we have another bit of tedium ahead of us. We haven't yet dealt
 with the transparency issue we mentioned earlier, so there are still
 black borders around everything that should be partially transparent.
-*(You can see this by right clicking the model and choosing Preview,
+*(You can see this by right-clicking the model and choosing Preview,
 though the controls to navigate the viewport are different than
 Blender's are and explaining them fully here is outside the scope of
 this guide. You can see a detailed explanation of the controls by
@@ -430,10 +430,10 @@ It goes like this: for each material that looks like it should be
 partially or fully transparent, **change the following Alpha Function
 properties**:
 
-**Ref0:** *128*\
-**Comp0:** *GreaterOrEqual*\
-**Ref1:** *255*\
-**Comp1:** *LessOrEqual*
+**Ref0:** 128\
+**Comp0:** GreaterOrEqual\
+**Ref1:** 255\
+**Comp1:** LessOrEqual
 
 ![](media/image32.png){width="6.5in" height="4.329861111111111in"}\
 *You can tell transparency is involved when this checkerboard pattern
