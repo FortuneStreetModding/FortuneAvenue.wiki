@@ -37,7 +37,6 @@ This guide covers, in basic detail, the process for importing 3D environments an
 * Pulling a model from the internet
 * Sizing it appropriately and converting it to the correct format for Fortune Street
 * Using BrawlCrate and NTCompress to import it to the ISO
-* Creating and configuring custom music for your stage
 
 This guide does not cover these topics:
 * Ripping models from other games
