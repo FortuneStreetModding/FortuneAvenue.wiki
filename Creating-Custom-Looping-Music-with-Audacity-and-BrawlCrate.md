@@ -27,10 +27,10 @@ Custom music is a surprisingly important aspect for making custom environments f
 
 These three themes are global, meaning if you swap in multiple maps, you can still only have one of each theme. But...if you're only putting one environment into your ISO, these themes can really add a lot to the experience. The method for editing each file is the same, you only need to find multiple themes if you want to swap all of them.
 
-#### Creating a new track
+### Creating a new track
 So let's finally create a theme for the new environment box we made in [How to Create Custom 3D Environments](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments)! We'll use the Monkey Tennis 2: Normal Court 2 theme so it fits the environment. You can find a short game rip of this track (and a ton of other music, it is an excellent source for this!) on Kingdom Hearts Insider: [Super Monkey Ball 2: Normal Court 2](https://downloads.khinsider.com/game-soundtracks/album/super-monkey-ball-2/Monkey%2520Tennis%2520-%2520Normal%2520Court%25202.mp3)
 
-#### Normalizing the track to 0.0 dB
+### Normalizing the track to 0.0 dB
 **Download the MP3 file above** and save it somewhere, then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 
 <p align="center">
@@ -38,7 +38,7 @@ So let's finally create a theme for the new environment box we made in [How to C
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image082.png">
 </p>
 
-#### Amplifying the track
+### Amplifying the track
 We're normalized to 0, and we're going to go with this, but if you find that the music is too loud or too quiet, you can **Amplify** it in either direction by choosing **Effect > Amplify**. On this screen, if you **type 1** into the **Amplification box** it will **increase the volume of music by 1db**. At that point, you can click OK then go to **Effect > Repeat Amplify** to **add 1dB at a time** until it is a volume in-game that you are satisfied with. Alternatively, you can **type -1** into the box to **decrease its volume by 1dB at a time**.
 
 <p align="center">
@@ -46,12 +46,12 @@ We're normalized to 0, and we're going to go with this, but if you find that the
 <sub><i>This isn't necessary in our case but a good thing to know how to do. You can also go negative here if the music is too loud.</i></sub>
 </p>
 
-#### Exporting the file as WAV
+### Exporting the file as WAV
 When you're ready, go to **File > Export > Export as WAV**. Save the file somewhere and **click OK** on the metadata screen -- that doesn't matter for our purposes here one way or the other.
 
 Now, **open BrawlCrate**.
 
-#### Creating the .brstm file in Brawlcrate
+### Creating the .brstm file in Brawlcrate
 **Create a new .brstm file** by going to **File > New > BRSTM Audio Stream**.
 
 <p align="center">
@@ -60,7 +60,7 @@ Now, **open BrawlCrate**.
 
 This option will open an **Open File dialog**. Find the **.WAV file** you just exported and **open it**. 
 
-#### Setting the loop keyframes
+### Setting the loop keyframes
 On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 <p align="center">
@@ -69,7 +69,7 @@ On this screen, our objective will be to configure a seamless loop that will pla
 
 If you would like to take a moment and figure this out on your own, feel free! Otherwise, continue forward: for this theme, the values of **0 for Start** and **2043166 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. 
 
-#### Saving the .brstm file
+### Saving the .brstm file
 
 From here, **click File > Save** to **save the .brstm file** somewhere.
 
@@ -96,7 +96,7 @@ From here, **click File > Save** to **save the .brstm file** somewhere.
 
 Per the chart above, for the Colossus map slot, name this file **31_BGM_MAP_MAJINZOU.brstm** and copy it to **files\\sound\\stream**. When prompted, replace the existing file.
 
-#### Editing Itast.brsar
+### Editing Itast.brsar
 When you're done replacing all your music files *(we did the map BGM
 here, but you can also do the aforementioned Chance Card, Stockbroker,
 and Auction music too),* we have one more fix to apply. **Go up a
