@@ -3,13 +3,19 @@
 * [About This Guide](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#about-this-guide)
 * [Getting Set Up: Required Programs](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#getting-set-up-required-programs)
 * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
-   * [Blender](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#blender)
+   * [Creating a new scene](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#creating-a-new-scene)
+   * [Importing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#importing-the-model)
+   * [Enabling textures in the 3D viewport](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#enabling-textures-in-the-3d-viewport)
+   * [Overview of viewport controls](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#overview-of-viewport-controls)
+   * [Using the Peach's Castle Ground model to gauge the imported model's size](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#using-the-peachs-castle-ground-model-to-gauge-the-imported-models-size)
+   * [Resizing the model](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#resizing-the-model)
+   * [Rotating the environment](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#rotating-the-environment)
+   * [Moving the environment](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#moving-the-environment)
+   * [Packing external files into the .blend file](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#packing-external-files-into-the-blend-file)
+   * [Separating the model into objects by material](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#separating-the-model-into-objects-by-material)
+   * [Removing a mesh we don't want to deal with (lol)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#removing-a-mesh-we-dont-want-to-deal-with-lol)
+   * [Saving the .blend file and exporting the model to .fbx](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#saving-the-blend-file-and-exporting-the-model-to-fbx)
+   * [Converting the .fbx file to .dae](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments#converting-the-fbx-file-to-dae)
 * [BrawlCrate](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#brawlcrate)
 * [Next Steps](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#next-steps)
 * [Where to Go from Here](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/How-to-Create-Custom-3D-Environments-for-Fortune-Street#where-to-go-from-here)
@@ -99,7 +105,7 @@ Moving onward! If you are using a standard three-button mouse and are running Wi
 **Move the camera forward and backward**: Ctrl + click and hold the scroll wheel down and drag the mouse around.\
 **Camera zoom**: Scroll wheel up and down.
 
-#### Using the Peach's Castle Ground model to gauge the model's size
+#### Using the Peach's Castle Ground model to gauge the imported model's size
 The first thing we need to do once we have the environment loaded is to see how it compares to the size Fortune Street is expecting. In most cases, Fortune Street will want an environment box that is **much smaller** than the one we are importing. As such, we need to measure this and scale down to match what the game expects. Enter the *Peach's Castle Ground model*: it is okay to go larger than this but try and be in the same ballpark. Going dramatically higher is not likely to work in my experience. To check, **import the Peach's Castle Grounds file** by going to **File > Import > Collada (.dae)**.
 
 <p align="center">
@@ -131,7 +137,7 @@ From here, we can scale things down. However, in order to do so, you need to use
 <sub><i>Better!</i></sub>
 </p>
 
-### Rotating the environment
+#### Rotating the environment
 This is in the right direction and I feel good about starting here at least. One thing though, I'd like to rotate the environment so that the player is facing the Monkey Café as it is in the actual game. The camera in-game is going to face the direction of that path. I've drawn the arrows on the next image to illustrate the direction of the camera and the type of rotation we're going to have to do to get this to line up.
 
 <p align="center">
