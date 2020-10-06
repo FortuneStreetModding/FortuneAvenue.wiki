@@ -29,7 +29,8 @@
 * [Adding the Files to the Fortune Street ISO](#adding-the-files-to-the-fortune-street-iso)
    * [Moving the .cmpres file](#moving-the-cmpres-file)
    * [Moving the .scene file](#moving-the-scene-file)
-* [Editing the .scene file](#editing-the-scene-file)
+   * [Editing the .scene file](#editing-the-scene-file)
+* [Conclusion](#conclusion)
 * [Next Steps](#next-steps)
 
 ## About This Guide 
@@ -395,7 +396,7 @@ Let's move onto the .scene file. Go up a couple directories to the **files** fol
 <sub><i>Make sure to replace the same number of both bg and scene!</i></sub>
 </p>
 
-## Editing the .scene file
+### Editing the .scene file
 Now we need to edit that .scene file to properly reference the model (or models) that we imported to the .brres file inside that .cmpres file. If you're using Notepad++, **right-click the bg103.scene file** and **choose Edit With Notepad++.**
 
 <p align="center">
@@ -428,6 +429,8 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 <sub><i>If you see your custom environment, nicely done!</i></sub>
 </p>
 
+## Conclusion
+Though it isn’t perfect, you now have the tools you need to go back and fix this up the way you’d like, or you can start anew from here with a new model. For example, if you’d like to move the camera back a bit to focus more on the tennis court, you could move the environment the opposite way we did earlier in Blender, re-export to FBX, use FBX Converter to convert it to .dae, reimport the .dae file to BrawlCrate, fix the Shader settings, add the Alpha Function settings to all materials that need it, save the .brres file, compress back to .cmpres, transfer the file into the bg\langEN folder, compress an ISO from it, and test it.
 
 ## Next Steps
 If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO).
