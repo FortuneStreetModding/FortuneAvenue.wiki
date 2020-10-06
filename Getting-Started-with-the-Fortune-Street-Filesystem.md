@@ -3,8 +3,13 @@
 * [Getting Started](#getting-started)
    * [Extracting the Fortune Street ISO](#extracting-the-fortune-street-iso)
    * [Important Folders in the Filesystem and What They Do](#important-folders-in-the-filesystem-and-what-they-do)
-   * [How to Edit Various Aspects of the Game](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/_new#how-to-edit-various-aspects-of-the-game)
-   * [Environment, Scene, and Music File Chart](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Getting-Started-with-the-Fortune-Street-Filesystem#environment-scene-and-music-file-chart)
+   * [How to Edit Various Aspects of the Game](#how-to-edit-various-aspects-of-the-game)
+   * [Environment, Scene, and Music File Chart](#environment-scene-and-music-file-chart)
+* [Language Charts](#language-charts)
+   * [Boom Street](#boom-street)
+   * [Boom Street: Unsupported Language Behavior](#boom-street-unsupported-language-behavior)
+   * [Fortune Street](#fortune-street)
+   * [Itadaki Street Wii](#itadaki-street-wii)
 * [Next Steps](#next-steps)
 
 ## Getting Started
@@ -63,6 +68,38 @@ The **Music Filename** corresponds with files found in `/files/sound/stream/`
 |         107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
 |         108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
 |         109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
+
+## Language Charts
+
+These charts are helpful when replacing environments in the `bg` folder, or replacing board objects in the `game` folder. Both folders utilize a similar language structure. For example, if you are using a Boom Street ISO and your System Language is set to Italian, you would need to copy your new environment box to `bg/langIT`, whereas if your language is English and you are using a Fortune Street ISO, you would need to move those same assets to `bg/langEN`. 
+
+The filename of those objects will also need to be altered to match the language folder it is being placed in. The Filename Suffix for each language and game version has been listed in the tables below, along with examples of such filenames.
+
+### Boom Street
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+|:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
+|      English       |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
+|      French        |       langFR        |       _FR       |       bg003_FR.cmpres        |      game_board_FR.arc       |                     |
+|      German        |       langDE        |       _DE       |       bg003_DE.cmpres        |      game_board_DE.arc       |                     |
+|      Italian       |       langIT        |       _IT       |       bg003_IT.cmpres        |      game_board_IT.arc       |                     |
+|      Spanish       |       langES        |       _ES       |       bg003_ES.cmpres        |      game_board_ES.arc       |                     |
+
+### Boom Street: Unsupported Language Behavior
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+|:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
+|       Dutch        |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
+| Simplified Chinese |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
+|Traditional Chinese |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
+
+### Fortune Street
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+|:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
+|        ANY         |       langEN        |       _EN       |       bg003_EN.cmpres        |      game_board_EN.arc       |                     |
+
+### Itadaki Street Wii
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes       |
+|:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:------------|
+|        ANY*        |     root folder     |       None      |        bg003.cmpres          |        game_board.arc        | *Unverified |
 
 ## Next Steps
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
