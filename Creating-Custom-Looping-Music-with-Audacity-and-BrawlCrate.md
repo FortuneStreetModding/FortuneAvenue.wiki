@@ -34,15 +34,15 @@ So let's finally create a theme for the environment box we made in our other gui
 **Download the MP3 file above** and save it somewhere, then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image080.png"><br>
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image082.png">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image080.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image082.png">
 </p>
 
 ### Amplifying the track
 We're normalized to 0, and we're going to go with this, but if you find that the music is too loud or too quiet, you can **Amplify** it in either direction by choosing **Effect > Amplify**. On this screen, if you **type 1** into the **Amplification box** it will **increase the volume of music by 1db**. At that point, you can click OK then go to **Effect > Repeat Amplify** to **add 1dB at a time** until it is a volume in-game that you are satisfied with. Alternatively, you can **type -1** into the box to **decrease its volume by 1dB at a time**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image083.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image083.png"><br>
 <sub><i>This isn't necessary in our case but a good thing to know how to do. You can also go negative here if the music is too loud.</i></sub>
 </p>
 
@@ -55,7 +55,7 @@ Now, **open BrawlCrate**.
 **Create a new .brstm file** by going to **File > New > BRSTM Audio Stream**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image084.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image084.png"><br>
 </p>
 
 This option will open an **Open File dialog**. Find the **.WAV file** you just exported and **open it**. 
@@ -64,7 +64,7 @@ This option will open an **Open File dialog**. Find the **.WAV file** you just e
 On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image085.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png"><br>
 </p>
 
 If you would like to take a moment and figure this out on your own, feel free! Otherwise, continue forward: for this theme, the values of **0 for Start** and **2043166 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. 
@@ -111,7 +111,7 @@ increase the volume by 1 to 81**. Go to **File \> Save**, then **close
 out of BrawlCrate**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image087.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image087.png"><br>
 </p>
 
 This is done because doing so after replacing sound files, for whatever
