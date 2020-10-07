@@ -6,7 +6,7 @@
    * [Explanation of Global Map Values](#explanation-of-global-map-values)
    * [Map Limitations](#map-limitations)
    * [Districts](#districts)
-   * [The Property Pane](#the-property-pane)
+   * [The Information Pane](#the-information-pane)
    * [Vacant Plots](#vacant-plots)
    * [Other Event Spaces](#other-event-spaces)
    * [Backstreets](#backstreets)
@@ -59,7 +59,7 @@ The Bank tile will automatically appear as Square ID 0. (The number in the upper
    <td><b>Initial Cash</b> is the amount of Ready Cash each player begins the game with. It can be set to any value between 0 and 65,000.</td>
 </tr>
 <tr>
-   <td>HONK</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
    <td><b>Target Amount</b> is the Net Worth required to win the game on this map by default.</td>
 </tr>
 <tr>
@@ -71,7 +71,7 @@ The Bank tile will automatically appear as Square ID 0. (The number in the upper
    <td><b>Salary Increment</b> is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.</td>
 </tr>
 <tr>
-   <td>HONK</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
    <td><b>Maximum Dice Roll</b> is the highest number that players can roll on your map. This number can be any whole number less than 9. (Note: the number *can* be 9, but this setting is known to crash the game.)</td>
 </tr>
 </table>
@@ -118,7 +118,7 @@ Additionally, each square must not be linked with more than four other direction
    </tr>
 </table>
 
-### The Property Pane
+### The Information Pane
 <table>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
