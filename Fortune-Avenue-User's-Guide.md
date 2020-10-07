@@ -18,7 +18,7 @@
    * [Add Square](#add-square)
    * [Example Workflow](#example-workflow)
 * [Waypoints](#waypoints)
-* [Funny Tricks](#funny-tricks)
+* [Advanced Pathing](#advanced-pathing)
 * [Next Steps](#next-steps)
 
 ## Introduction
@@ -359,7 +359,7 @@ It is easiest to leave the Bank on its default space of (0,0). However, there is
 ### Add Square
 <table>
    <tr>
-      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
+      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
       <td>The Add Square button will add a square at location (0,0). This will overlap if your Bank is still at its default location of (0,0), so it is up to you to move it using the Position (X, Y) boxes.</td>
    </tr>
 </table>
@@ -416,98 +416,45 @@ When you click on Add Square, the new square is placed at (0,0). The next availa
 Repeat this process for all the squares you would like on your map. When you've got a map built, you're ready to give it [Waypoints](#waypoints).
 
 ## Waypoints
+You've now put together a map. Great job! But something is still missing: Waypoints.
 
-(Figure 6. A Map Newly Created)
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--058.jpg">
 
+Waypoints are the pathing system of the game. Autopathing is a feature in Fortune Avenue, but it is not good enough for the most complex maps.
 
-You have now a fully created map! Good job! But
-something is missing, the Waypoints.
+The following are working Waypoints. Notice that the Bank square is highlighted, given the white border around its edges.
 
-They act here as the path you can use.
-Autopath is good but won’t be enough if you wish to do
-more complex maps (you can check on part IV how to make more complex maps).
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--059.jpg">
 
-The Waypoints are working that way.
+The Bank here has an ID of 0. Its waypoints are configured such that players entering from square 1 are able to exit toward square 3 and vice versa. Both Waypoint entries are needed for two-way travel, and it follows that one-way streets can be created by omitting one of those Waypoint entries. This Waypoint system needs to be applied to every square on the entire map.
 
-The space you did select appears highlighted.
+For each Entry Square ID, try to enter the Destination Square IDs in sequential order, from lowest to highest. This is because 255 here represents a deactivated path. 
 
-Bank in the figure 6 has an ID of 0 and if you observe
-waypoints on figure 7 it works that way. Coming from
-space 1 you reach space 3, or coming from space 3 you
-reach space 1.
+Waypoints are not needed between two [Backstreets](#backstreets) since these squares are teleport squares, not pathing ones, and are governed instead by the Destination Square ID field. 
 
+## Advanced Pathing
+### Angular Maps
+To make a map look more angular like this one, you will need your positioning to be a little less...gridlike. To achieve this, exploit a subtle rule: as long as one of the parameters is 64 over from the last one (either X or Y, it does not matter), the other direction doesn't have to be -- it can be between 0 and 64 to create more angular looking maps like this one:<br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--060.jpg"><br>
 
-(Figure 7. Waypoints of Square ID 0)
+### One-Way Streets
+In addition to allowing back-and-forth travel, you can also create **One-Way-Streets**! You can do this by implementing only _one_ of the usual Waypoints (as opposed to both of them).<br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--060.jpg"><br>
+When you implement One-Way Streets, you can do far more complex maps!
 
-It works that way
-**_WAYPOINT 1_**
-Entry Square ID = 1 (Where you come from to reach 0)
+## Conclusion
+Now you have all the tools you need to make your own custom Fortune Street maps!!
 
-Destination Square ID = 3 (Where you go if you come
-from 1 by space 0)
+## Next Steps
+If you would like to learn how to create custom 3D environments, continue forward with our guide, [Creating Custom Environments with Blender and BrawlCrate](#Creating-Custom-Environments-with-Blender-and-BrawlCrate)!
 
+If you would like to learn how to create custom music to pair with your new map, continue forward with our guide, [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)!
 
-There your character on Space 0 can go to space 3
+If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
-If you wish both ways to be possible to use, then
-implement a second way point.
+**Nikkums' House** *(where the most active FS modding-related discussion
+is taking place)*:\
+<https://discord.gg/DE9Hn7T>
 
-#### WAYPOINT 2
-
-Entry Square ID = 3 (Coming from 3 reaching 0)
-
-Destination Square ID = 1 (Going from 0 to reach 1)
-
-There your character on Space 0 can reach space 1,
-meaning there with those 2 waypoints, you can now or
-go one side, or another.
-
-There you need to apply this system to every space.
-
-Try to apply always Entry Square ID lowest to highest
-number each.
-
-**255** here means Path deactivated.
-
-It can be a bit tricky but if this can help, use this schema.
-
-A(Former Space) → B(Current Space) → (Future Space) C
-Entry Square ID Square ID Destination Square ID
-
-For pathing you don’t need to link _EXIT Alley Way Door._
-Waypoint is not needed between two _Backstreets_ since it’s
-_Destination Square ID_ which rules the teleport, not Waypoints.
-
-
-Also for Waypoint of a _Alley Way Door ENTRANCE_ , think that
-Destination Square ID is the one of _Alley Way Door EXIT_!
-And, that the Entry Square ID of _Alley Way Door EXIT_ is all the
-_ENTRANCE Alley Way Door_ with Destination Square the
-Adjacent one with as District / Destination Square ID the
-District to which it is linked.
-
-
-**_IV – FUNNY TRICKS_**
-
-You like funny tricks? You wish to realize funny map like
-
-This?
-
-
-Or...
-
-This?
-
-Great, then you’re in the right place!
-
-For the first one, you can play easily on the Positioning of your
-Squares.
-
-Instead of 64, you can change it, as long as one of the
-parameters is 64 away (X or Y) the other one can be between 0
-and 64, to create more angular maps like the first one!
-
-Also, you can always make the map a ONE WAY instead of
-going BACK and FORTH... By implementing only one
-Waypoint, forcing your character to only go Forth all the time
-making complex map like the second one!
+**Additional Fortune Street discussion:**\
+<https://gamefaqs.gamespot.com/boards/632973-fortune-street>
