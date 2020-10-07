@@ -121,15 +121,15 @@ Additionally, each square must not be linked with more than four other direction
 ### Information Tab
 <table>
    <tr>
-      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
+      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
       <td>To set the District of the Shop or Vacant Plot, enter a number between 0 and 11 into the District / Destination Square ID field.</td>
    </tr>
    <tr>
-      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--011.png"></td>
+      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--011.png"></td>
       <td>The property then can be configured via the Shop Model dropdown. Click on (empty) and select something in the scrolling list. Doing so will automatically fill the Initial Value, Initial Shop Payment Price, and Yield fields.</td>
    </tr>
    <tr>
-      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--024.png"></td>
+      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--024.png"></td>
       <td>Though the fields are filled automatically, both the Initial Value and the Initial Shop Payment Price fields can be modified independently from here.</td>
    </tr>
 </table>
