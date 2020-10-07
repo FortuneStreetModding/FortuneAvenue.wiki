@@ -55,23 +55,23 @@ The **Bank** square will automatically appear as Square ID 0. _(The number in th
 ### Explanation of Global Map Values
 <table>
 <tr>
-   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--009.png"></td>
+   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--009.png"></td>
    <td><b>Initial Cash</b> is the amount of Ready Cash each player begins the game with. It can be set to any value between 0 and 65,000.</td>
 </tr>
 <tr>
-   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
+   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
    <td><b>Target Amount</b> is the Net Worth required to win the game on this map by default.</td>
 </tr>
 <tr>
-   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
+   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
    <td><b>Base Salary</b> is the minimum amount your character will receive for bringing all Suits to the bank.</td>
 </tr>
 <tr>
-   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
+   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
    <td><b>Salary Increment</b> is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.</td>
 </tr>
 <tr>
-   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
+   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
    <td><b>Maximum Dice Roll</b> is the highest number that players can roll on your map. This number can be any whole number less than 9. (Note: the number *can* be 9, but this setting is known to crash the game.)</td>
 </tr>
 </table>
@@ -138,7 +138,7 @@ Additionally, each square must not be linked with more than four other direction
 <table>
    <tr>
       <td width = 100em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--025.jpg"></td>
-      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it set to **(empty)**.</td>
+      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it set to <b>(empty)</b>.</td>
    </tr>
 </table>
 
