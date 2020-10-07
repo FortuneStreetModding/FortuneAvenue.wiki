@@ -17,7 +17,7 @@
    * [Table of 64](#table-of-64)
    * [Add Square](#add-square)
    * [Example Workflow](#example-workflow)
-* [Waypoints](#iii-waypoints)
+* [Waypoints](#waypoints)
 * [Funny Tricks](#funny-tricks)
 * [Next Steps](#next-steps)
 
