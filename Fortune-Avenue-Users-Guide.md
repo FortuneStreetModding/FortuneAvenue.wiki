@@ -429,7 +429,7 @@ You've now put together a map. Great job! But something is still missing: **Wayp
 
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--059.jpg">
 
-The Bank here has an ID of 0. Its Waypoints are configured such that players entering from Square 1 are able to exit toward Square 3 and vice versa. Both Waypoint entries are needed for two-way travel, and it follows that one-way streets can be created by omitting one of those Waypoint entries. This Waypoint system needs to be applied to every square on the entire map.
+The Bank here has an ID of 0. Its Waypoints are configured such that players entering from Square 1 are able to exit toward Square 3 and vice versa. **Both Waypoint entries are needed for two-way travel**, and it follows that **one-way streets can be created by omitting one of those Waypoint entries**. This Waypoint system needs to be applied to every square on the entire map.
 
 For each Entry Square ID, try to enter the Destination Square IDs in sequential order, from lowest to highest. This is because **255 represents a deactivated path**. 
 
