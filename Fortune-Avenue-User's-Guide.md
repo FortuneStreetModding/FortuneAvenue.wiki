@@ -276,49 +276,75 @@ The Entrance square requires that the Square ID of the Exit is set in its Destin
 ## Position
 
 When you create a new map, your Bank is located on coordinate (0,0), where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
-
 <table>
    <tr>
-      <td></td>
-<td></td>
-<td></td>
-<td></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--050.png"></td>
+      <td><b>X</b> represents <b>Longitude</b>, or <b>Horizontal</b> movement.<br><b>Y</b> represents <b>Latitude</b>, or <b>Vertical</b> movement.</td>
    </tr>
 </table>
 
-Your BANK when you create a new map is always
-located on the map with COORDINATE
-
-X, 0 and Y, 0
-
-```
-X is LONGITUDE
-Y is LATITUDE
-```
-**_Each space has a distance of 64X64 (63 or less explained in IV)_**
-
-To spare you time to always have a side screen open with
-table of 64 here is one done fast. All you’ll need is here
-
-#### 64 X 1 = 64 64 X 11 = 704
-
-#### 64 X 2 = 128 64 X 12 = 768
-
-#### 64 X 3 = 192 64 X 13 = 832
-
-#### 64 X 4 = 256 64 X 14 = 896
-
-#### 64 X 5 = 320 64 X 15 = 960
-
-#### 64 X 6 = 384 64 X 16 = 1024
-
-#### 64 X 7 = 448 64 X 17 = 1088
-
-#### 64 X 8 = 512 64 X 18 = 1152
-
-#### 64 X 9 = 576 64 X 19 = 1216
-
-#### 64 X 10 = 640 64 X 20 = 1280
+<table>
+   <tr>
+      <td>64 X 1 = <br><b>64</b></td>
+      <td>64 X 2 = <br><b>128</b></td>
+      <td>64 X 3 = <br><b>192</b></td>
+      <td>64 X 4 = <br><b>256</b></td>
+      <td>64 X 5 = <br><b>320</b></td>
+      <td>64 X 6 = <br><b>384</b></td>
+      <td>64 X 7 = <br><b>448</b></td>
+      <td>64 X 8 = <br><b>512</b></td>
+      <td>64 X 9 = <br><b>576</b></td>
+      <td>64 X 10 = <br><b>640</b></td>
+   </tr>
+   <tr>
+      <td>64 X 11 = <br><b>704</b></td>
+      <td>64 X 12 = <br><b>768</b></td>
+      <td>64 X 13 = <br><b>832</b></td>
+      <td>64 X 14 = <br><b>896</b></td>
+      <td>64 X 15 = <br><b>960</b></td>
+      <td>64 X 16 = <br><b>1024</b></td>
+      <td>64 X 17 = <br><b>1088</b></td>
+      <td>64 X 18 = <br><b>1152</b></td>
+      <td>64 X 19 = <br><b>1216</b></td>
+      <td>64 X 20 = <br><b>1280</b></td>
+   </tr>
+   <tr>
+      <td>64 X 21 = <br><b>1344</b></td>
+      <td>64 X 22 = <br><b>1408</b></td>
+      <td>64 X 23 = <br><b>1472</b></td>
+      <td>64 X 24 = <br><b>1536</b></td>
+      <td>64 X 25 = <br><b>1600</b></td>
+      <td>64 X 26 = <br><b>1664</b></td>
+      <td>64 X 27 = <br><b>1728</b></td>
+      <td>64 X 28 = <br><b>1792</b></td>
+      <td>64 X 29 = <br><b>1856</b></td>
+      <td>64 X 30 = <br><b>1920</b></td>
+   </tr>
+   <tr>
+      <td>64 X 31 = <br><b>1984</b></td>
+      <td>64 X 32 = <br><b>2048</b></td>
+      <td>64 X 33 = <br><b>2112</b></td>
+      <td>64 X 34 = <br><b>2176</b></td>
+      <td>64 X 35 = <br><b>2240</b></td>
+      <td>64 X 36 = <br><b>2304</b></td>
+      <td>64 X 37 = <br><b>2368</b></td>
+      <td>64 X 38 = <br><b>2432</b></td>
+      <td>64 X 39 = <br><b>2496</b></td>
+      <td>64 X 40 = <br><b>2560</b></td>
+   </tr>
+   <tr>
+      <td>64 X 41 = <br><b>2624</b></td>
+      <td>64 X 42 = <br><b>2688</b></td>
+      <td>64 X 43 = <br><b>2752</b></td>
+      <td>64 X 44 = <br><b>2816</b></td>
+      <td>64 X 45 = <br><b>2880</b></td>
+      <td>64 X 46 = <br><b>2944</b></td>
+      <td>64 X 47 = <br><b>3008</b></td>
+      <td>64 X 48 = <br><b>3072</b></td>
+      <td>64 X 49 = <br><b>3136</b></td>
+      <td>64 X 50 = <br><b>3200</b></td>
+   </tr>
+</table>
 
 
 Those are Basic Coordinates for spaces. Here with the
