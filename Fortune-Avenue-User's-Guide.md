@@ -167,7 +167,7 @@ When a player walks over these tiles, they are granted the suit shown. In additi
    </tr>
 </table>
 
-### Other Event Squares
+### Other Event Spaces
 The below spaces require specific settings when being added to your board. These settings are:
 
 <table>
@@ -275,8 +275,16 @@ The Entrance square requires that the Square ID of the Exit is set in its Destin
 
 ## Position
 
-This part is a bit more mathematical but, I promise I will
-try not to get you lost in a math hell.
+When you create a new map, your Bank is located on coordinate (0,0), where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
+
+<table>
+   <tr>
+      <td></td>
+<td></td>
+<td></td>
+<td></td>
+   </tr>
+</table>
 
 Your BANK when you create a new map is always
 located on the map with COORDINATE
