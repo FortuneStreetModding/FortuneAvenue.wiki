@@ -419,7 +419,7 @@ When you click on **Add Square**, the new square is placed at (0,0). The next av
 Repeat this process for all the squares you would like on your map. When you've got a map built, you're ready to give it [Waypoints](#waypoints).
 
 ## Waypoints
-You've now put together a map. Great job! But something is still missing: Waypoints.
+You've now put together a map. Great job! But something is still missing: **Waypoints**.
 
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--058.jpg">
 
