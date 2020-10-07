@@ -363,7 +363,7 @@ It is easiest to leave the Bank on its default space of (0,0). However, there is
 <table>
    <tr>
       <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
-      <td>The Add Square button will add a square at location (0,0). This will overlap if your Bank is still at its default location of (0,0), so it is up to you to move it using the Position (X, Y) boxes.</td>
+      <td>The <b>Add Square</b> button will add a square at location (0,0). This will overlap if your Bank is still at its default location of (0,0), so it is up to you to move it using the Position (X, Y) boxes.</td>
    </tr>
 </table>
 
