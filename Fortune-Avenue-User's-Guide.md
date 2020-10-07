@@ -13,6 +13,10 @@
    * [One Way Alley Doors](#one-way-alley-doors)
    * [Lifts](#lifts)
 * [Position](#position)
+   * [Origin Point](#origin-point)
+   * [Table of 64](#table-of-64)
+   * [Add Square](#add-square)
+   * [Example Workflow](#example-workflow)
 * [Waypoints](#iii-waypoints)
 * [Funny Tricks](#funny-tricks)
 * [Next Steps](#next-steps)
@@ -276,7 +280,7 @@ The Entrance square requires that the Square ID of the Exit is set in its Destin
 **Lifts** are not fully understood and are outside the scope of this guide until more is learned about their implementation.
 
 ## Position
-### Origin point
+### Origin Point
 When you create a new map, your Bank is located on coordinate (0,0), the **origin point**. This point is a vector, where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
 
 ### The Table of 64
