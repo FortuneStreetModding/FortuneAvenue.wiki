@@ -6,7 +6,7 @@
    * [Explanation of Global Map Values](#explanation-of-global-map-values)
    * [Map Limitations](#map-limitations)
    * [Districts](#districts)
-   * [The Information Pane](#the-information-pane)
+   * [The Information Tab](#the-information-tab)
    * [Vacant Plots](#vacant-plots)
    * [Other Event Spaces](#other-event-spaces)
    * [Backstreets](#backstreets)
@@ -118,7 +118,7 @@ Additionally, each square must not be linked with more than four other direction
    </tr>
 </table>
 
-### The Information Pane
+### The Information Tab
 <table>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
@@ -409,7 +409,7 @@ When you click on **Add Square**, the new square is placed at (0,0). The next av
 
 <table>
    <tr>
-      <td>4. Fill out the other fields in [the Information pane](#the-information-pane). This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
+      <td>4. Fill out the other fields in <a href="#the-information-tab">the Information tab</a>. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
    </tr>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg"></td>
