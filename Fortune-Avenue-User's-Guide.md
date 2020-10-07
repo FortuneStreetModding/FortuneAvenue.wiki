@@ -8,8 +8,11 @@
    * [Districts](#districts)
    * [The Property Pane](#the-property-pane)
    * [Vacant Plots](#vacant-plots)
-   * [Event Spaces](#event-spaces)
-* [Tile Positioning](#ii-position)
+   * [Other Event Spaces](#other-event-spaces)
+   * [Backstreets](#backstreets)
+   * [One Way Alley Doors](#one-way-alley-doors)
+   * [Lifts](#lifts)
+* [Position](#position)
 * [Waypoints](#iii-waypoints)
 * [Funny Tricks](#funny-tricks)
 * [Next Steps](#next-steps)
@@ -126,12 +129,12 @@ Each map must have:
 <table>
    <tr>
       <td width = 100em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--025.jpg"></td>
-      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it as (empty), set the District / Destination Square ID to 255, and set the Initial Value & Initial Shop Payment Price values to 65535.</td>
+      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it set to (empty).</td>
    </tr>
 </table>
 
 ### Suits
-When a player walks over these tiles, they obtain the associated suit. When a player lands on these tiles, they are allowed to choose a chance card.
+When a player walks over these squares, they obtain the associated suit. When a player lands on these squares, they are allowed to choose a chance card.
 <table>
    <tr>
       <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--027.jpg"></td>
@@ -148,7 +151,7 @@ When a player walks over these tiles, they obtain the associated suit. When a pl
 </table>
 
 ### Change of Suits
-When a player walks over these tiles, they are granted the suit shown. In addition, however, the suit shown changes to the next shape in order. The shapes change in the order shown, from left to right: Spade becomes Heart, Heart becomes Diamond, Diamond becomes Club, and Club becomes Spade again.
+When a player walks over these tiles, they are granted the suit shown. In addition, however, the suit shown changes to the next shape in order. The shapes change in the order shown, from left to right: Spade becomes Heart, Heart becomes Diamond, Diamond becomes Club, and Club becomes Spade again. Just like the usual Suit square, a player is allowed to choose a chance card when they land on this space.
 <table>
    <tr>
       <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--031.jpg"></td>
@@ -164,7 +167,19 @@ When a player walks over these tiles, they are granted the suit shown. In additi
    </tr>
 </table>
 
-### Other Event Tiles
+### Other Event Squares
+The below spaces require specific settings when being added to your board. These settings are:
+
+<table>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--042.png"></td>
+      <td><b>District / Destination Square ID</b>: 255<br><br>
+          <b>Shop Model</b>: (empty)<br><br>
+          <b>Initial Value</b>: 65535<br><br>
+          <b>Initial Shop Payment Price</b>: 65535<br><br>
+      </td>
+   </tr>
+</table>
 
 <table>
    <tr>
@@ -179,6 +194,11 @@ When a player walks over these tiles, they are granted the suit shown. In additi
       <td width = 200em, align=center>Boon</td>
       <td width = 200em, align=center>Boom</td>
    </tr>
+</table>
+
+The **Venture** square allows a player to choose a Chance Card upon landing. The **Take-A-Break** square closes your shops until next turn. Players who land on the **Boon** square obtain a dividend of 25% on all other players' sells until the next turn, and the **Boom** square is similar, but the dividend is 50%.
+
+<table>
    <tr>
       <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--038.jpg"></td>
       <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--039.jpg"></td>
@@ -193,149 +213,67 @@ When a player walks over these tiles, they are granted the suit shown. In additi
    </tr>
 </table>
 
-Next space to think about are event spaces. Here is a full list of them :
+When a player lands on the **Stockbroker** square, they are allowed to buy stocks. When a player lands on the **Roll Again** square, they are granted another dice roll and are allowed to move again. The **Arcade** square, upon a player landing on it, allows the player to play one of three mini-games to win money, and the **Cannon** square sends you to the square of an opponent of your choice.
 
-- _Venture_
-(Triggers Chance Cards)
-- _Suit : Spade_
-(Obtain Spade Suit)
-- _Suit : Heart_
-(Obtain Heart Suit)
-- _Suit : Diamond_
-(Obtain Diamond Suit)
-- _Suit : Club_
-(Obtain Club Suit)
-- _Change Of Suit : Spade_
-(Obtain Spade Suit, Spade becomes Heart)
+### Backstreets
+<table>
+   <tr>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--043.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--044.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--046.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--045.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--047.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center><b>A</b></td>
+      <td width = 200em, align=center><b>B</b></td>
+      <td width = 200em, align=center><b>C</b></td>
+      <td width = 200em, align=center><b>D</b></td>
+      <td width = 200em, align=center><b>E</b></td>
+   </tr>
+</table>
 
+**Backstreets** are very useful in spicing up your maps. Five of them are available: **A**, **B**, **C**, **D**, and **E**. These squares are teleporters that take you to any space you specify, other than another Backstreet. (Doing this will crash your game!)
 
-- _Change Of Suit : Heart_
+To specify where the character is teleported, fill the District / Destination Square ID field with the Square ID of the space you're aiming for.
 
-(Obtain Heart Suit, Heart becomes Diamond)
+### One Way Alley Door
 
-- _Change Of Suit : Diamond_
+<table>
+   <tr>
+      <td width = 200em, align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--048.jpg"></td>
+      <td width = 200em, align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--049.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align = center>Entrance<br><i>(A, B, C, D)</i></td>
+      <td width = 200em, align = center>Exit</td>
+   </tr>
+</table>
 
-(Obtain Diamond Suit, Diamond becomes Club)
+The (A, B, C, D) designation means that you can have up to four One Way Door Entrances in your map, and up to as many Exits as you have Entrances. (Fewer Exits than Entrances does work as long as that additional Entrance still leads to an Exit.)
 
-- _Change Of Suit : Club_
+The Entrance square requires that the Square ID of the Exit is set in its Destination Square ID / District field to function. The Exit, in turn, **requires the District to which it is linked to be set in its Destination Square ID / District field**.
 
-(Obtain Club Suit, Club becomes Spade)
+<table>
+   <tr>
+      <td width = 200em, align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--048.jpg"></td>
+      <td width = 200em, align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--049.jpg"></td>
+   </tr>
+   <tr>
+      <td width=200em, align=center>District: 4<br>Square ID: 32</td>
+      <td width=200em, align=center>District: 6<br>Square ID: 56</td>
+   </tr>
+   <tr>
+      <td width=200em, align=center>Destination Square ID / District field: 56</td>
+      <td width=200em, align=center>Destination Square ID / District field: 6</td>
+   </tr>
+</table>
 
-- _Take-A-Break_
+### Lifts
 
-(Close your shop for a day)
+**Lifts** are not fully understood and are outside the scope of this guide until more is learned about their implementation.
 
-- _Boon_
-
-(Obtain a dividend of 25% on every sells)
-
-- _Boom_
-
-(Obtain a dividend of 50% on every sells)
-
-- _Stockbrocker_
-
-(You may buy Stocks)
-
-- _Roll On_
-
-(Roll again)
-
-- _Arcade_
-
-(Play one of the mini games to win money)
-
-- _Cannon_
-(You’re sent to the square of an opponent)
-
-
-```
-All of these space needs :
-```
-```
-An (Empty) Shop Model
-```
-```
-District / Destination Square ID
-of 255
-```
-```
-Initial Value & Initial Shop
-Payment Price of 65535
-```
-**_BACKSTREETS_**
-
-#### A B C D E
-
-Next pretty useful space to spice up your maps are the
-**_Backstreets_** _,_ five of them are available, **A B C D E** , they are the
-teleporters that bring you from a space A to a space B
-
-To decide where the Backstreet teleports your character, fill
-the _District /_ **_Destination Square ID_** with the **SQUARE ID** you
-aim for.
-
-Your map won't freeze if your **Square ID** Destination is not an
-another Backstreet, it can be any sort of space as long as it is in
-the game.
-
-
-#### ONE WAY ALLEY DOOR
-
-#### ONE WAY ALLEY DOOR ONE WAY ALLEY DOOR
-
-#### A B C D
-
-Here their function is slightly different.
-One Way Alley Door (Letter) is where you ENTER
-One Way Alley Door is where you EXIT.
-
-The **_Entrance_** should always have the Square ID of the
-EXIT.
-
-The **_EXIT_** requires the **_District_** to which it is linked.
-(e.g : Street 4 Square 32 entrance, Street 6 Square 56 Exit)
-(ENTRANCE) (Destination Square ID / District = **56** )
-(EXIT) (Destination Square ID / District = **6** )
-
-Despite that, you can have multiple times an Entrance
-Door leading to an exit. The only limitation for an **_EXIT_**
-is that it can welcome **FOUR** doors at the same time.
-
-
-I don't know how works the Switch | Lift / Magmalice Start | Magmalice |
-Lift End | Unknown 0XE2 as I did not do any map implementing them yet.
-
-(But for sure in a future update I will define how they work and how to
-implement them)
-The only thing I know for each of those squares is
-
-Switch is present in the map Angel.frb which is the map where portion of
-map moves each time you step on the switch
-
-Lift/Magmalice Start is where the lift start in the board with Volcano once
-Magmalice switch was pushed. (Golems moving the character from point A
-to point B)
-
-Magmalice is the triggering of map modification in the volcano map.
-
-Lift End is surely where the Lift/Magmalice Start is supposed to stop and
-force player to leave on a square adjacent to it.
-
-Unknown 0XE2 if I read well is a Chance Card Trigger using specific line
-Destination Square ID / District as the number for the card to trigger...
-
-I will return back on those after checking them as all I tell there is only a
-hypothesis, explaining the small written size, as it is only useful if you are
-interested to give me a hint on those before I do find myself the answer for
-each of those case.
-
-I did investigate a few No Looping / Vertical (Super Mario Galaxy) /
-Vertical + Horizontal (Glitchy), if you’re interested in those, look at IV, if
-you don’t wish your map to scroll, then ignore it.
-
-
-#### II – POSITION
+## Position
 
 This part is a bit more mathematical but, I promise I will
 try not to get you lost in a math hell.
