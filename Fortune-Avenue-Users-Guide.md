@@ -411,7 +411,7 @@ Since squares are 64x64, this table is a helpful reference tool for positioning 
 
 <table>
    <tr>
-      <td>4. Fill out the other fields in <a href="#the-information-tab">the Information tab</a>. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
+      <td>4. Fill out the other fields in the <a href="#information-tab">Information tab</a>. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
    </tr>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg"></td>
