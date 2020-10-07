@@ -19,6 +19,9 @@
    * [Example Workflow](#example-workflow)
 * [Waypoints](#waypoints)
 * [Advanced Pathing](#advanced-pathing)
+   * [Angular Maps](#angular-maps)
+   * [One-Way Streets](#one-way-streets)
+* [Conclusion](#conclusion)
 * [Next Steps](#next-steps)
 
 ## Introduction
