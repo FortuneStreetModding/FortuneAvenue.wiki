@@ -433,8 +433,6 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 Though it isn’t perfect, you now have the tools you need to go back and fix this up the way you’d like, or you can start anew from here with a new model. For example, if you’d like to move the camera back a bit to focus more on the tennis court, you could move the environment the opposite way we did earlier in Blender, re-export to FBX, use FBX Converter to convert it to .dae, reimport the .dae file to BrawlCrate, fix the Shader settings, add the Alpha Function settings to all materials that need it, save the .brres file, compress back to .cmpres, transfer the file into the bg\langEN folder, compress an ISO from it, and test it.
 
 ## Next Steps
-If you need help getting this shiny new .cmpres file into the ISO and editing the .scene file to reference it, continue forward with our guide, [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO).
-
 If you would like to add custom music to your new environment, continue forward with our guide, [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate).
 
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
