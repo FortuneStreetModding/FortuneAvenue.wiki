@@ -409,7 +409,7 @@ When you click on **Add Square**, the new square is placed at (0,0). The next av
 
 <table>
    <tr>
-      <td>4. Fill out the other fields in the Information panel. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
+      <td>4. Fill out the other fields in [the Information pane](#the-information-pane). This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
    </tr>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg"></td>
