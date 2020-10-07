@@ -1,17 +1,23 @@
 ## Table of Contents
 
 * [Introduction](#introduction)
-* [Making a Map](#making-a-map)
-   * [The Basics](#i-basics)
-   * [Tile Positioning](#ii-position)
-   * [Waypoints](#iii-waypoints)
-   * [Funny Tricks](#funny-tricks)
+* [The Basics](#the-basics)
+   * [Required Tiles](#required-tiles)
+   * [Explanation of Global Map Values](#explanation-of-global-map-values)
+   * [Map Limitations](#map-limitations)
+   * [Districts](#districts)
+   * [The Property Pane](#the-property-pane)
+   * [Vacant Plots](#vacant-plots)
+   * [Event Spaces](#event-spaces)
+* [Tile Positioning](#ii-position)
+* [Waypoints](#iii-waypoints)
+* [Funny Tricks](#funny-tricks)
 * [Next Steps](#next-steps)
 
 ## Introduction
 This guide was originally written by @TigerHelper on the GameFAQs forum. We have converted this document to Wiki format, and in the process, it was rewritten for clarity. If something is unclear and you would like to refer to the original document, you can find the original upload here, on [Google Drive](https://drive.google.com/file/d/1Vmd0CPar7lAUAWDIMNAJNdf28069aE16/view?usp=sharing).
 
-## Making a Map
+## The Basics
 ### Required Tiles 
 To get a map to work, you will always need at least one of each of the following:
 
@@ -68,40 +74,126 @@ Each map must have:
 * Fewer than 12 districts
 * No fewer than 3, and no greater than 6, properties or vacant plots per district.
 
-### Properties
+### Districts
+<table>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--012.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--013.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--014.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--015.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--016.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--017.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--018.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--019.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--020.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--021.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--022.jpg"></td>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--023.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center><b>A</b></td>
+      <td width = 200em, align=center><b>B</b></td>
+      <td width = 200em, align=center><b>C</b></td>
+      <td width = 200em, align=center><b>D</b></td>
+      <td width = 200em, align=center><b>E</b></td>
+      <td width = 200em, align=center><b>F</b></td>
+      <td width = 200em, align=center><b>G</b></td>
+      <td width = 200em, align=center><b>H</b></td>
+      <td width = 200em, align=center><b>I</b></td>
+      <td width = 200em, align=center><b>J</b></td>
+      <td width = 200em, align=center><b>K</b></td>
+      <td width = 200em, align=center><b>L</b></td>
+   </tr>
+</table>
 
-### A B C D E F G H I J K L
+### The Property Pane
+<table>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
+      <td>To set the District of the Shop or Vacant Plot, enter a number between 0 and 11 into the District / Destination Square ID field.</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--011.png"></td>
+      <td>The property then can be configured via the Shop Model dropdown. Click on (empty) and select something in the scrolling list. Doing so will automatically fill the Initial Value, Initial Shop Payment Price, and Yield fields.</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--024.png"></td>
+      <td>Though the fields are filled automatically, both the Initial Value and the Initial Shop Payment Price fields can be modified independently from here.</td>
+   </tr>
+</table>
 
-To link a Property or a
-Vacant Shop to a District,
-enter in the line _District /
-Destination Square ID_ a number between 0 and 11
+### Vacant Plots
+<table>
+   <tr>
+      <td width = 100em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--025.jpg"></td>
+      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it as (empty), set the District / Destination Square ID to 255, and set the Initial Value & Initial Shop Payment Price values to 65535.</td>
+   </tr>
+</table>
 
-```
-Property then can be
-configured, by using a
-Shop Model , you click
-on (empty) and select
-something in the
-scrolling list. It will
-automatically define the
-Initial Value and Initial
-Shop Payment Price , the
-same for the Yield.
-```
+### Suits
+When a player walks over these tiles, they obtain the associated suit. When a player lands on these tiles, they are allowed to choose a chance card.
+<table>
+   <tr>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--027.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--028.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--029.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--030.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center>Suit: Spade</td>
+      <td width = 200em, align=center>Suit: Heart</td>
+      <td width = 200em, align=center>Suit: Diamond</td>
+      <td width = 200em, align=center>Suit: Club</td>
+   </tr>
+</table>
 
-Apparently, both _Initial Value_ and _Initial
-Shop Payment Price_ can be modified... I
-did not check yet what happens if you
-do any modification in there, but for your first map, don't think so
-far yet, and try to stay concise if you wish to make it work.
+### Change of Suits
+When a player walks over these tiles, they are granted the suit shown. In addition, however, the suit shown changes to the next shape in order. The shapes change in the order shown, from left to right: Spade becomes Heart, Heart becomes Diamond, Diamond becomes Club, and Club becomes Spade again.
+<table>
+   <tr>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--031.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--032.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--033.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--034.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center>Change of Suit: Spade</td>
+      <td width = 200em, align=center>Change of Suit: Heart</td>
+      <td width = 200em, align=center>Change of Suit: Diamond</td>
+      <td width = 200em, align=center>Change of Suit: Club</td>
+   </tr>
+</table>
 
-**_VACANT PLOTS_**
-For _Vacant Plots_ , you don't need to select a _Shop
-Model_ , leave it as it is, _(empty)_
+### Other Event Tiles
 
-**_EVENT SQUARES_** Next space to think about are event
-spaces. Here is a full list of them :
+<table>
+   <tr>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--026.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--035.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--036.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--037.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center>Venture</td>
+      <td width = 200em, align=center>Take-A-Break</td>
+      <td width = 200em, align=center>Boon</td>
+      <td width = 200em, align=center>Boom</td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--038.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--039.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--040.jpg"></td>
+      <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--041.jpg"></td>
+   </tr>
+   <tr>
+      <td width = 200em, align=center>Stockbroker</td>
+      <td width = 200em, align=center>Roll Again</td>
+      <td width = 200em, align=center>Arcade</td>
+      <td width = 200em, align=center>Cannon</td>
+   </tr>
+</table>
+
+Next space to think about are event spaces. Here is a full list of them :
 
 - _Venture_
 (Triggers Chance Cards)
