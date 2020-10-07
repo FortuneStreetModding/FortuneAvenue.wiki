@@ -77,6 +77,8 @@ Each map must have:
 * Fewer than 12 districts
 * No fewer than 3, and no greater than 6, properties or vacant plots per district.
 
+Additionally, each square must not be linked with more than four other directions, or [Waypoints](#waypoints) will crash.
+
 ### Districts
 <table>
    <tr>
@@ -274,8 +276,10 @@ The Entrance square requires that the Square ID of the Exit is set in its Destin
 **Lifts** are not fully understood and are outside the scope of this guide until more is learned about their implementation.
 
 ## Position
+### Origin point
+When you create a new map, your Bank is located on coordinate (0,0), the **origin point**. This point is a vector, where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
 
-When you create a new map, your Bank is located on coordinate (0,0), where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
+### The Table of 64
 <table>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--050.png"></td>
@@ -346,59 +350,44 @@ When you create a new map, your Bank is located on coordinate (0,0), where the f
    </tr>
 </table>
 
+It is easiest to leave the Bank on its default space of (0,0). However, there is no limitation for this, you are free to move the Bank as you see fit, though moving it will often cause more calculation to be needed in the long run.
 
-Those are Basic Coordinates for spaces. Here with the
-number you will set, X can move or on the RIGHT (+) or
-the LEFT (-). The same is to apply to Y, DOWN (+) and
-UP (-)
+### Add Square
+<table>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
+      <td>The Add Square button will add a square at location (0,0). This will overlap if your Bank is still at its default location of (0,0), so it is up to you to move it using the Position (X, Y) boxes.</td>
+   </tr>
+</table>
 
-For the beginners, don’t hesitate to keep the BANK on
-position [X,0 Y,0] , it will avoid you some boring
-calculation by 64 all the time and work as an easy
-reminder of where your map starts.
+<table>
+   <tr>
+      <td align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--053.jpg"></td>
+   </tr>
+   <tr>
+      <td align = center><i><sub>The Add Square / Bank overlap...</sub></i></td>
+   </tr>
+</table>
 
+When you click on Add Square, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#limitations).
 
-_Add Square_ will add a SQUARE on
-location [X,0 Y,0], then it is up to you to move it using X
-and Y. (See Figure 1.)
+### Example Workflow
 
-(Figure 1. Add Square)
+1. Let's begin with a blank map, having only a Bank:
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--054.jpg">
 
-If you click on Add Square, the new one will be
-positioned on X,0 and Y,0 under the next available ID for
-the square, in this case ID 35, now you can move it
-wherever you want next to an another square, but with
-some **_Limitations_** once again
+2. Add a square. This square will be given Square ID 1.
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--055.png">
 
-- Keep in mind the rule of 64
-- No more than Four Ways should a square be
-    linked to, or Waypoints will crash **(Explained in III and IV)**
-- **85 SQUARES + will get game to freeze!**
-- **District above number 11 won’t work.**
-- **3 to 6 Properties/Vacant Plot MAX. per Districts**
+3. Move the square by giving it coordinates.
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--056.jpg">
 
+4. Fill out the other fields in the Information panel. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg">
 
-**Basic Example. Let’s take a blank map...
-(Figure 2. / 3. / 4. / 5.)**
+Repeat this process for all the squares you would like on your map. When you've got a map built, you're ready to give it [Waypoints](#waypoints).
 
-**2. Blank map only having Bank**
-
-
-**3. Add A Square (SQUARE ID 1)
-4. Give Coordinates to this Square (X,64 Y,0)**
-
-
-**5. Fill up other needed information, here if it is a
-property, such as** **_District_** **and** **_Shop Model (District_** **0** **_=_**
-**A** **_, Shop Model (180g) Bakery_** **(Automatic generated values)** **_Initial
-Value_** **= 180** **_, Initial Shop Payment Price_** **= 29** **_)_**
-
-Now you can repeat the process and place other squares
-as to form a map. Next once you have your map, you
-have to give it Waypoints.
-
-
-#### III – WAYPOINTS
+## Waypoints
 
 (Figure 6. A Map Newly Created)
 
