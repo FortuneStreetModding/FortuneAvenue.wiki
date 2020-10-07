@@ -13,23 +13,23 @@ This guide was originally written by @TigerHelper on the GameFAQs forum. We have
 
 ## Making a Map
 ### Required Tiles 
-To get a map to work, you will always need at least one of the following:
+To get a map to work, you will always need at least one of each of the following:
 
 <table>
 <tr>
-   <td>Image goes here.</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--000.jpg"></td>
    <td>A Bank tile</td>
 </tr>
 <tr>
-   <td>Image goes here.</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--001.jpg"></td>
    <td>A Take-A-Break tile</td>
 </tr>
 <tr>
-   <td>Image goes here.</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--002.jpg"></td>
    <td>An Arcade tile</td>
 </tr>
 <tr>
-   <td>Image goes here.</td>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--003.jpg"></td>
    <td>A Boon tile</td>
 </tr>
 </table>
@@ -37,11 +37,28 @@ To get a map to work, you will always need at least one of the following:
 The Bank tile will automatically appear as Square ID 0. (The number in the upper-right corner of the tile is its ID number.) These tiles are required because chance cards depend on them: for example, card 45 will warp you to the Take a Break space if you roll a 1, 3, or a 5, but will warp you to an Arcade tile if you roll a 2, 4, or a 6. Card 125 may warp you to a Boon tile similarly.
 
 ### Explanation of Global Map Values
-**Base Salary** is the minimum amount your character will receive for bringing all Suits to the bank. 
-
-**Salary Increment** is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.
-
-**Initial Cash** is the amount of Ready Cash each player begins the game with. It can be set to any value between 0 and 65,000.
+<table>
+<tr>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--009.png"></td>
+   <td><b>Initial Cash</b> is the amount of Ready Cash each player begins the game with. It can be set to any value between 0 and 65,000.</td>
+</tr>
+<tr>
+   <td>HONK</td>
+   <td><b>Target Amount</b> is the Net Worth required to win the game on this map by default.</td>
+</tr>
+<tr>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
+   <td><b>Base Salary</b> is the minimum amount your character will receive for bringing all Suits to the bank.</td>
+</tr>
+<tr>
+   <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
+   <td><b>Salary Increment</b> is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.</td>
+</tr>
+<tr>
+   <td>HONK</td>
+   <td><b>Maximum Dice Roll</b> is the highest number that players can roll on your map. This number can be any whole number less than 9. (Note: the number *can* be 9, but this setting is known to crash the game.)</td>
+</tr>
+</table>
 
 ### Map Limitations
 **Limitations** are important to keep in mind as going over these limits can cause the game to freeze.
