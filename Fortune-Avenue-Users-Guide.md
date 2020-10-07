@@ -50,7 +50,7 @@ To get a map to work, you will always need at least one of each of the following
 </tr>
 </table>
 
-The Bank tile will automatically appear as Square ID 0. (The number in the upper-right corner of the tile is its ID number.) These tiles are required because chance cards depend on them: for example, card 45 will warp you to the Take a Break space if you roll a 1, 3, or a 5, but will warp you to an Arcade tile if you roll a 2, 4, or a 6. Card 125 may warp you to a Boon tile similarly.
+The **Bank** square will automatically appear as Square ID 0. (The number in the upper-right corner of the tile is its ID number.) These squares are required because chance cards depend on them: for example, card 45 will warp you to the **Take a Break** space if you roll a 1, 3, or a 5, but will warp you to an **Arcade** square if you roll a 2, 4, or a 6. Similarly, Card 125 may warp you to a **Boon** square, depending on your dice roll.
 
 ### Explanation of Global Map Values
 <table>
