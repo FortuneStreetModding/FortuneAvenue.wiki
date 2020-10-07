@@ -55,23 +55,23 @@ The **Bank** square will automatically appear as Square ID 0. _(The number in th
 ### Explanation of Global Map Values
 <table>
 <tr>
-   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--009.png"></td>
+   <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--009.png"></td>
    <td><b>Initial Cash</b> is the amount of Ready Cash each player begins the game with. It can be set to any value between 0 and 65,000.</td>
 </tr>
 <tr>
-   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
+   <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
    <td><b>Target Amount</b> is the Net Worth required to win the game on this map by default.</td>
 </tr>
 <tr>
-   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
+   <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
    <td><b>Base Salary</b> is the minimum amount your character will receive for bringing all Suits to the bank.</td>
 </tr>
 <tr>
-   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
+   <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
    <td><b>Salary Increment</b> is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.</td>
 </tr>
-<tr>
-   <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
+<td>
+   <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
    <td><b>Maximum Dice Roll</b> is the highest number that players can roll on your map. This number can be any whole number less than 9. (Note: the number *can* be 9, but this setting is known to crash the game.)</td>
 </tr>
 </table>
@@ -121,15 +121,15 @@ Additionally, each square must not be linked with more than four other direction
 ### Information Tab
 <table>
    <tr>
-      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
+      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--010.png"></td>
       <td>To set the District of the Shop or Vacant Plot, enter a number between 0 and 11 into the District / Destination Square ID field.</td>
    </tr>
    <tr>
-      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--011.png"></td>
+      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--011.png"></td>
       <td>The property then can be configured via the Shop Model dropdown. Click on (empty) and select something in the scrolling list. Doing so will automatically fill the Initial Value, Initial Shop Payment Price, and Yield fields.</td>
    </tr>
    <tr>
-      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--024.png"></td>
+      <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--024.png"></td>
       <td>Though the fields are filled automatically, both the Initial Value and the Initial Shop Payment Price fields can be modified independently from here.</td>
    </tr>
 </table>
