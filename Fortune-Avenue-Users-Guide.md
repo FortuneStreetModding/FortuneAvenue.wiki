@@ -138,7 +138,7 @@ Additionally, each square must not be linked with more than four other direction
 <table>
    <tr>
       <td width = 100em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--025.jpg"></td>
-      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it set to (empty).</td>
+      <td><b>Vacant Plots</b> do not need a Shop Model entry -- simply leave it set to **(empty)**.</td>
    </tr>
 </table>
 
