@@ -70,7 +70,7 @@ The **Bank** square will automatically appear as Square ID 0. _(The number in th
    <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--008.png"></td>
    <td><b>Salary Increment</b> is the number added to Base Salary for each level reached. For example, if your Base Salary is 500 and your Salary Increment is 200, then Level 1 would be 700, Level 2 would be 900, Level 3 would be 1100, and so on.</td>
 </tr>
-<td>
+<tr>
    <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--062.jpg"></td>
    <td><b>Maximum Dice Roll</b> is the highest number that players can roll on your map. This number can be any whole number less than 9. (Note: the number *can* be 9, but this setting is known to crash the game.)</td>
 </tr>
