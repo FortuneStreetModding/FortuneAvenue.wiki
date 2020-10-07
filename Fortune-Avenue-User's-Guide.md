@@ -373,21 +373,45 @@ It is easiest to leave the Bank on its default space of (0,0). However, there is
    </tr>
 </table>
 
-When you click on Add Square, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#limitations).
+When you click on Add Square, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#map-limitations).
 
 ### Example Workflow
 
-1. Let's begin with a blank map, having only a Bank:
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--054.jpg">
+<table>
+   <tr>
+      <td>1. Let's begin with a blank map, having only a Bank:</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--054.jpg"></td>
+   </tr>
+</table>
 
-2. Add a square. This square will be given Square ID 1.
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--055.png">
+<table>
+   <tr>
+      <td>2. Add a square. This square will be given Square ID 1.</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--055.png"></td>
+   </tr>
+</table>
 
-3. Move the square by giving it coordinates.
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--056.jpg">
+<table>
+   <tr>
+      <td>3. Move the square by giving it coordinates.</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--056.jpg"></td>
+   </tr>
+</table>
 
-4. Fill out the other fields in the Information panel. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg">
+<table>
+   <tr>
+      <td>4. Fill out the other fields in the Information panel. This includes District, Shop Model, Initial Value, and Initial Shop Payment Price.</td>
+   </tr>
+   <tr>
+      <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--057.jpg"></td>
+   </tr>
+</table>
 
 Repeat this process for all the squares you would like on your map. When you've got a map built, you're ready to give it [Waypoints](#waypoints).
 
