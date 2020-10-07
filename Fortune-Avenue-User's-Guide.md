@@ -376,7 +376,7 @@ It is easiest to leave the Bank on its default space of (0,0). However, there is
    </tr>
 </table>
 
-When you click on Add Square, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#map-limitations).
+When you click on **Add Square**, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#map-limitations).
 
 ### Example Workflow
 
