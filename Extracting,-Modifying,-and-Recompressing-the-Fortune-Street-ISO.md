@@ -25,7 +25,7 @@ If you already know how to replace files on disc, you can skip this page, even i
 For CSMM, unzip the file linked at the top of this document and navigate to the **Windows** folder. Find the `\_windowspatchscript_compileDisc.bat` file and **right-click it**, then choose **Edit**. This should open it in Notepad.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image064.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image064.png"><br>
 <sub><i>This line is responsible for removing the extracted files after the disc recompiles. We want to remove this, so those files stay and become reusable.</i></sub>
 </p>
 
@@ -39,7 +39,7 @@ natively, then compress them back into an ISO when you are ready to do so! Each 
 exists, it simply skips extraction and compresses the files that already exist in that folder. Handy!
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/image066.png"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image066.png"><br>
 <sub><i>Your .cmpres file will now replace one of the environment files in \_working_directory\DATA\files\bg\langEN</i></sub>
 </p>
 
