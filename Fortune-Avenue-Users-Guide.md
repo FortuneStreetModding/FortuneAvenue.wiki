@@ -14,8 +14,8 @@
    * [Lifts](#lifts)
 * [Position](#position)
    * [Origin Point](#origin-point)
-   * [Table of 64](#table-of-64)
    * [Add Square](#add-square)
+   * [Table of 64](#table-of-64)
    * [Example Workflow](#example-workflow)
 * [Waypoints](#waypoints)
 * [Advanced Pathing](#advanced-pathing)
@@ -284,15 +284,38 @@ The Entrance square requires that the Square ID of the Exit is set in its Destin
 
 ## Position
 ### Origin Point
-When you create a new map, your Bank is located on coordinate (0,0), the **origin point**. This point is a vector, where the first number represents X and the second number represents Y. Given that each space has a size of 64x64, this means that a table of 64 is all you need to position your tiles.
+When you create a new map, your Bank is located on coordinate (0,0), the **origin point**. This point is a vector, where the first number represents X and the second number represents Y. It is easiest to leave the Bank on its origin point, however, there is no limitation for this. You are free to move the Bank as you see fit, though moving it will often cause more calculation to be needed in the long run.
 
-### The Table of 64
+Given that each space has a size of 64x64, this means that a [Table of 64](#table-of-64) is helpful when positioning your tiles.
+
+### Add Square
+<table>
+   <tr>
+      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
+      <td>The <b>Add Square</b> button will add a square at location (0,0). This will overlap if your Bank is still at its [origin point](#origin-point), so it is up to you to move it using the Position (X, Y) boxes.</td>
+   </tr>
+</table>
+
 <table>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--050.png"></td>
       <td><b>X</b> represents <b>Longitude</b>, or <b>Horizontal</b> movement.<br><b>Y</b> represents <b>Latitude</b>, or <b>Vertical</b> movement.</td>
    </tr>
 </table>
+
+<table>
+   <tr>
+      <td align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--053.jpg"></td>
+   </tr>
+   <tr>
+      <td align = center><i><sub>The Add Square / Bank overlap...</sub></i></td>
+   </tr>
+</table>
+
+When you click on **Add Square**, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#map-limitations).
+
+### Table of 64
+Since squares are 64x64, this table is a helpful reference tool for positioning new squares in a gridlike fashion.
 
 <table>
    <tr>
@@ -356,27 +379,6 @@ When you create a new map, your Bank is located on coordinate (0,0), the **origi
       <td>64 X 50 = <br><b>3200</b></td>
    </tr>
 </table>
-
-It is easiest to leave the Bank on its default space of (0,0). However, there is no limitation for this, you are free to move the Bank as you see fit, though moving it will often cause more calculation to be needed in the long run.
-
-### Add Square
-<table>
-   <tr>
-      <td width = 200em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--052.png"></td>
-      <td>The <b>Add Square</b> button will add a square at location (0,0). This will overlap if your Bank is still at its default location of (0,0), so it is up to you to move it using the Position (X, Y) boxes.</td>
-   </tr>
-</table>
-
-<table>
-   <tr>
-      <td align = center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--053.jpg"></td>
-   </tr>
-   <tr>
-      <td align = center><i><sub>The Add Square / Bank overlap...</sub></i></td>
-   </tr>
-</table>
-
-When you click on **Add Square**, the new square is placed at (0,0). The next available ID is given to it as well. In the above case, it was given an ID of 35. From here, you can move it wherever you would like next to another square, keeping in mind the aforementioned [limitations](#map-limitations).
 
 ### Example Workflow
 
