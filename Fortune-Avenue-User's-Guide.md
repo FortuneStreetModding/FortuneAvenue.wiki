@@ -420,15 +420,13 @@ You've now put together a map. Great job! But something is still missing: Waypoi
 
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--058.jpg">
 
-Waypoints are the pathing system of the game. Autopathing is a feature in Fortune Avenue, but it is not good enough for the most complex maps.
-
-The following are working Waypoints. Notice that the Bank square is highlighted, given the white border around its edges.
+**Waypoints** are the pathing system of the game. Autopathing is a feature in Fortune Avenue, but it is not good enough on its own to support the most complex maps. The following are working Waypoints. Notice that the Bank square is highlighted, given the white border around its edges.
 
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--059.jpg">
 
-The Bank here has an ID of 0. Its waypoints are configured such that players entering from square 1 are able to exit toward square 3 and vice versa. Both Waypoint entries are needed for two-way travel, and it follows that one-way streets can be created by omitting one of those Waypoint entries. This Waypoint system needs to be applied to every square on the entire map.
+The Bank here has an ID of 0. Its Waypoints are configured such that players entering from Square 1 are able to exit toward Square 3 and vice versa. Both Waypoint entries are needed for two-way travel, and it follows that one-way streets can be created by omitting one of those Waypoint entries. This Waypoint system needs to be applied to every square on the entire map.
 
-For each Entry Square ID, try to enter the Destination Square IDs in sequential order, from lowest to highest. This is because 255 here represents a deactivated path. 
+For each Entry Square ID, try to enter the Destination Square IDs in sequential order, from lowest to highest. This is because **255 represents a deactivated path**. 
 
 Waypoints are not needed between two [Backstreets](#backstreets) since these squares are teleport squares, not pathing ones, and are governed instead by the Destination Square ID field. 
 
@@ -439,7 +437,7 @@ To make a map look more angular like this one, you will need your positioning to
 
 ### One-Way Streets
 In addition to allowing back-and-forth travel, you can also create **One-Way-Streets**! You can do this by implementing only _one_ of the usual Waypoints (as opposed to both of them).<br>
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--060.jpg"><br>
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--061.jpg"><br>
 When you implement One-Way Streets, you can do far more complex maps!
 
 ## Conclusion
