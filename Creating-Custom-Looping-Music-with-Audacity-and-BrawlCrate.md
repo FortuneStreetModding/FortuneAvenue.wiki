@@ -19,18 +19,17 @@
 <https://github.com/soopercool101/BrawlCrate/releases>
 
 ## Instructions
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image079.png"><br>
-</p>
-
-Custom music is a surprisingly important aspect for making custom environments feel truly new. All the .brstm files in this section can be found in the **\\files\\sound\\stream** directory. The main file for each environment's BGM can be found in the table above, but there are a few more files you should keep in mind if you really want to alter the feeling of the game:
+Custom music is a surprisingly important aspect for making custom environments feel truly new. All the .brstm files in this section can be found in the **\\files\\sound\\stream** directory. The main file for each environment's BGM can be found in the table below, but there are a few more files you should keep in mind if you really want to alter the feeling of the game:
 
 **12_BGM_CHANCECARD.brstm** -- Chance Card music, heard when choosing a chance card\
 **13_BGM_STOCK.brstm** -- Stockbroker theme, heard when buying stocks\
 **14_BGM_AUCTION.brstm** -- Auction theme, heard while an auction is active.
 
 These three themes are global, meaning if you swap in multiple maps, you can still only have one of each theme. But...if you're only putting one environment into your ISO, these themes can really add a lot to the experience. The method for editing each file is the same, you only need to find multiple themes if you want to swap all of them.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image079.png"><br>
+</p>
 
 ### Creating a new track
 So let's finally create a theme for the environment box we made in our other guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)! We'll use the Monkey Tennis 2: Normal Court 2 theme so it fits the environment. You can find a short game rip of this track (and a ton of other music, it is an excellent source for this!) on Kingdom Hearts Insider: [Super Monkey Ball 2: Normal Court 2](https://downloads.khinsider.com/game-soundtracks/album/super-monkey-ball-2/Monkey%2520Tennis%2520-%2520Normal%2520Court%25202.mp3)
