@@ -160,7 +160,7 @@ When a player walks over these squares, they obtain the associated suit. When a 
 </table>
 
 ### Change of Suits
-When a player walks over these tiles, they are granted the suit shown. In addition, however, the suit shown changes to the next shape in order. The shapes change in the order shown, from left to right: _Spade becomes Heart, Heart becomes Diamond, Diamond becomes Club, and Club becomes Spade again_. Just like the usual Suit square, a player is allowed to choose a chance card when they land on this space.
+When a player walks over these tiles, they are granted the suit shown. In addition, the suit shown changes to the next shape in order. The shapes change in the order shown, from left to right: **Spade becomes Heart**, **Heart becomes Diamond**, **Diamond becomes Club**, and **Club becomes Spade** again. Just like the usual Suit square, a player is allowed to choose a chance card when they land on this space.
 <table>
    <tr>
       <td width = 200em, align=center><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--031.jpg"></td>
