@@ -8,6 +8,8 @@
    * [Districts](#districts)
    * [Information Tab](#information-tab)
    * [Vacant Plots](#vacant-plots)
+   * [Suits](#suits)
+   * [Change of Suits](#change-of-suits)
    * [Other Event Spaces](#other-event-spaces)
    * [Backstreets](#backstreets)
    * [One Way Alley Doors](#one-way-alley-doors)
