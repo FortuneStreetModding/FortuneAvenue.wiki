@@ -27,7 +27,7 @@
 * [Next Steps](#next-steps)
 
 ## Introduction
-This guide was originally written by @TigerHelper on the GameFAQs forum. We have converted this document to Wiki format, and in the process, it was rewritten for clarity. If something is unclear and you would like to refer to the original document, you can find the original upload here, on [Google Drive](https://drive.google.com/file/d/1Vmd0CPar7lAUAWDIMNAJNdf28069aE16/view?usp=sharing).
+This guide was originally written by @TigerHelper on the GameFAQs forum. We have converted this document to Wiki format, and in the process, we have rewritten it for accuracy, clarity, and suitability to the new format. If something is unclear and you would like to refer to the original document, you can find the original upload here, on [Google Drive](https://drive.google.com/file/d/1Vmd0CPar7lAUAWDIMNAJNdf28069aE16/view?usp=sharing).
 
 ## The Basics
 ### Required Tiles 
