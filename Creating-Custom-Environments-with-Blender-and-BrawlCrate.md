@@ -418,7 +418,7 @@ We need to edit the **Filename attribute** of this entry to **match the name of 
 <sub><i>Just name it like you see it in BrawlCrate!</i></sub>
 </p>
 
-**Save the bg103.scene file**. From here, we're ready to test it out! **Go back up four directories** to the csmm0.94 folder and open the **Windows** folder. **Open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. [This ISO can be anything because it is basically ignored when the \_working_directory folder exists.]{.ul} Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**.
+**Save the bg103.scene file**. From here, we're ready to test it out! **Go back up four directories** to the csmm0.94 folder and open the **Windows** folder. **Open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. *This ISO can be anything because it is basically ignored when the \_working_directory folder exists.* Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**.
 
 **Now it is time to test it in Dolphin!!**
 
