@@ -12,9 +12,6 @@
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
 
-**The helper files:**<br> 
-<https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
-
 **Notepad++:** (or any text editor for editing .scene files)<br>
 <https://notepad-plus-plus.org/downloads/>
 
