@@ -12,9 +12,6 @@
 **A soon-to-be-outdated version of CSMM, 0.94:**<br>
 <https://github.com/nikkiwritescode/CustomStreetManager/releases/download/0.94/csmm0.94_lite.zip>
 
-**Notepad++:** (or any text editor for editing .scene files)<br>
-<https://notepad-plus-plus.org/downloads/>
-
 ## Before We Begin
 If you already know how to replace files on disc, you can skip this page, even if your method is different than the one outlined. Any method of file-swapping is valid if it works. Other known valid methods of swapping files into Wii discs include using [Wiimms ISO Tools](https://wit.wiimm.de/) directly or using a program called [WiiScrubber](https://wiidatabase.de/downloads/pc-tools/wiiscrubber/).
 ## Instructions:
