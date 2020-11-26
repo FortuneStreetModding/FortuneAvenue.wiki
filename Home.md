@@ -1,6 +1,6 @@
 ## Welcome to the Fortune Street Modding Wiki! 
 
-We currently have six guides available:
+We currently have seven guides available:
 
 * [Getting Started with the Fortune Street Filesystem](Getting-Started-with-the-Fortune-Street-Filesystem)
 * [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)
@@ -8,5 +8,6 @@ We currently have six guides available:
 * [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO)
 * [Fortune Avenue User Guide](Fortune-Avenue-User-Guide)
 * [CSMM Users Guide (beta)](CSMM-User-Guide)
+* [Assembly Hacking Reference](Assembly-Hacking-Reference)
 
 Many more are planned so stay tuned!
