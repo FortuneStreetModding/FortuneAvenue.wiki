@@ -23,7 +23,6 @@ Some of the virtual addresses do not have a physical address. This means that th
 | Virtual Address |                   Name |                              Description |
 | --------------- | ---------------------- | ---------------------------------------- |
 |      0x8055240c |               Rule Set |         0 = Standard Mode, 1 = Easy Mode |
-| Theme           |                  Mario |                        |
 
 </details>
 
