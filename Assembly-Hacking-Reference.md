@@ -27,6 +27,11 @@ PowerPC Reference
 * Quick Reference: http://class.ece.iastate.edu/arun/CprE281_F05/lab/labw10a/Labw10a_Files/PowerPC%20Assembly%20Quick%20Reference.htm
 * In-Depth: http://math-atlas.sourceforge.net/devel/assembly/ppc_isa.pdf
 
+Useful tools
+* https://github.com/aldelaro5/Dolphin-memory-engine
+* https://github.com/JoshuaMKW/pyiiasmh
+* https://ghidra-sre.org/
+* https://github.com/aldelaro5/ghidra-gekko-broadway-lang
 
 # Global Variables
 
