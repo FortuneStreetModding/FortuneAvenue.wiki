@@ -1,0 +1,67 @@
+# Info
+
+In this page there are some important virtual addresses stored.
+All addresses in this page are Boom Street addresses. If you want to get the corresponding Fortune Street address, here is the entire delta mapping of Boom Street Virtual Address to Fortune Street Virtual Address:
+```
+0x80000100 to 0x8007a283: 0x0
+0x8007a2f4 to 0x80268717: 0x54
+0x80268720 to 0x8040d97b: 0x50
+0x8040d980 to 0x8041027f: 0x40
+0x804105f0 to 0x8044ebe7: 0x188
+0x8044ec00 to 0x804ac804: 0x1A0
+0x804ac880 to 0x8081f013: 0x200
+```
+So for example if you want to convert the Boom Street Virtual Address 0x80410648 (beginning of Venture Card Table) to the corresponding Fortune Street Virtual Address it would be 0x80410648 - 0x188 = 0x804104C0
+
+Some of the virtual addresses do not have a physical address. This means that they are calculated during run time of the game and cannot be hex editted. All global variables are normally like that.
+
+# Global Variables
+
+<details>
+  <summary>Click to expand!</summary>
+
+| Virtual Address |                   Name |                              Description |
+| --------------- | ---------------------- | ---------------------------------------- |
+|      0x8055240c |               Rule Set |         0 = Standard Mode, 1 = Easy Mode |
+| Theme           |                  Mario |                        |
+
+</details>
+
+# Data Tables
+
+<details>
+  <summary>Click to expand!</summary>
+
+| Virtual Address |                        Symbol |                                Structure | Description |
+| --------------- | ----------------------------- | ---------------------------------------- | ----------- |
+|      0x80453b38 |   Gm::Place::RankTable        |         6 integer values | The values at which the next higher model of the shop is shown |
+|      0x80453b50 |   Gm::Place::CalcGain@payrate |   6 integer values                      | Determines how the pay rate increases depending on the amount of shops owned in the same district |
+|      0x80453b68 |   Gm::Place::CalcGain@gainrate |   12 integer values                      | Determines how the value increases depending on the amount of shops owned in the same district |
+| 0x80453b98 |   Gm::Player::CalcCommission@rate |  4 integer values                      | The values for the different commision types (boon square, boom square, venture card 118) |
+
+</details>
+
+# Hardcoded values
+
+<details>
+  <summary>Click to expand!</summary>
+
+| Virtual Address |                 Name/Symbol | Data type | Description |
+| --------------- | --------------------------- | --------- | ----------- |
+|      0x80815734 |  Game::GPProcMonopoly::Proc | Integer   | During auctions this is the bid increase value 10. |
+|      0x80173BFA |  Tutorial Map Easy          | Short     | The id of the map that is loaded when starting the easy tutorial. |
+|      0x80173c06 |  Tutorial Map Standard      | Short     | The id of the map that is loaded when starting the standard tutorial. |
+
+</details>
+
+
+# Functions
+
+<details>
+  <summary>Click to expand!</summary>
+
+| Virtual Address |                           Name |                              Description |
+| --------------- | ------------------------------ | ---------------------------------------- |
+|      0x800fbd4c | Game::GPProcMoveStop::ProcShip | The function determines how yoshi island lift and magmalice hands behave |
+
+</details>
