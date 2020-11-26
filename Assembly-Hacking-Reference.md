@@ -20,7 +20,7 @@ Some of the virtual addresses do not have a physical address. This means that th
 <details>
   <summary>Click to expand!</summary>
 
-| Virtual Address |                   Name | Structure |                              Description |
+| Virtual Address |            Name/Symbol | Structure |                              Description |
 | --------------- | ---------------------- | --------- | ---------------------------------------- |
 |      0x8055240c |               Rule Set |      Byte | 0 = Standard Mode, 1 = Easy Mode |
 |      0x8054d018 |             Game Board |  Array of x Square. Each square takes 0x54 bytes      | Here the current board data is stored in memory. There is a fixed amount of space allocated for it, that is the reason why having too many squares can crash the game. |
@@ -33,7 +33,7 @@ Some of the virtual addresses do not have a physical address. This means that th
 <details>
   <summary>Click to expand!</summary>
 
-| Virtual Address |                        Symbol |                                Structure | Description |
+| Virtual Address |                   Name/Symbol |                                Structure | Description |
 | --------------- | ----------------------------- | ---------------------------------------- | ----------- |
 |      0x80453b38 |   Gm::Place::RankTable        |         6 integer values | The values at which the next higher model of the shop is shown |
 |      0x80453b50 |   Gm::Place::CalcGain@payrate |   6 integer values                      | Determines how the pay rate increases depending on the amount of shops owned in the same district |
@@ -61,8 +61,9 @@ Some of the virtual addresses do not have a physical address. This means that th
 <details>
   <summary>Click to expand!</summary>
 
-| Virtual Address |                           Name |                              Description |
+| Virtual Address |                    Name/Symbol |                              Description |
 | --------------- | ------------------------------ | ---------------------------------------- |
 |      0x800fbd4c | Game::GPProcMoveStop::ProcShip | The function determines how yoshi island lift and magmalice hands behave |
+|      0x8007e148 |            stw r25,0x53f4(r29) | Sets the rule set of the currently selected board. Change from 933d53f4 to 60000000 (NOP) to have always standard rules. |
 
 </details>
