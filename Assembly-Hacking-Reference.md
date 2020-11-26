@@ -22,8 +22,11 @@ Some of the virtual addresses do not have a physical address. This means that th
 * https://smashboards.com/threads/assembly-guides-resources-q-a.397941/
 * http://wiki.tockdom.com/wiki/Compiler#ABI
 * https://sametwice.com/rlwinm
-* https://www.cs.uaf.edu/2010/fall/cs301/lecture/12_01_PowerPC.html
-* http://math-atlas.sourceforge.net/devel/assembly/ppc_isa.pdf
+
+PowerPC Reference
+* Quick Reference: http://class.ece.iastate.edu/arun/CprE281_F05/lab/labw10a/Labw10a_Files/PowerPC%20Assembly%20Quick%20Reference.htm
+* In-Depth: http://math-atlas.sourceforge.net/devel/assembly/ppc_isa.pdf
+
 
 # Global Variables
 
