@@ -1,7 +1,7 @@
 # Info
 
 In this page there are some important virtual addresses stored.
-All addresses in this page are Boom Street addresses. If you want to get the corresponding Fortune Street address, here is the entire delta mapping of Boom Street Virtual Address to Fortune Street Virtual Address:
+**All addresses on this page are Boom Street Virtual Addresses**. If you want to get the corresponding Fortune Street address, here is the entire delta mapping of Boom Street Virtual Address to Fortune Street Virtual Address:
 ```
 0x80000100 to 0x8007a283: 0x0
 0x8007a2f4 to 0x80268717: 0x54
