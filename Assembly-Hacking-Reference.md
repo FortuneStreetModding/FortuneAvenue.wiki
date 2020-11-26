@@ -15,6 +15,13 @@ So for example if you want to convert the Boom Street Virtual Address 0x80410648
 
 Some of the virtual addresses do not have a physical address. This means that they are calculated during run time of the game and cannot be hex editted. All global variables are normally like that.
 
+## Resources and Tutorials
+
+* https://wiibrew.org/wiki/Assembler_Tutorial 
+* https://mkwii.com/showthread.php?tid=940 
+* https://smashboards.com/threads/assembly-guides-resources-q-a.397941/
+* http://wiki.tockdom.com/wiki/Compiler#ABI
+
 # Global Variables
 
 <details>
