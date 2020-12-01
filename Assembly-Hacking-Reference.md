@@ -46,6 +46,7 @@ Some of the virtual addresses do not have a physical address. This means that th
 |      0x8055240c |               Rule Set |      Byte | 0 = Standard Mode, 1 = Easy Mode |
 |      0x8054d018 |             Game Board |  Array of x Square. Each square takes 0x54 bytes      | Here the current board data is stored in memory. There is a fixed amount of space allocated for it, that is the reason why having too many squares can crash the game. |
 | 0x8055242c | Board Square Count | Byte | This variable holds the amount of squares the current board has. Since this is a signed byte value, its max value is 127. But the game crashes way before that. |
+| 0x805521bc | Venture Card Table | 128 short values | This table holds the currently loaded in-game venture cards. |
 
 </details>
 
