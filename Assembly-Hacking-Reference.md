@@ -13,6 +13,8 @@ In this page there are some important virtual addresses stored.
 ```
 So for example if you want to convert the Boom Street Virtual Address 0x80410648 (beginning of Venture Card Table) to the corresponding Fortune Street Virtual Address it would be 0x80410648 - 0x188 = 0x804104C0
 
+There is also a calculator for that here: https://fortunestreetmodding.github.io/
+
 Some of the virtual addresses do not have a physical address. This means that they are calculated during run time of the game and cannot be hex editted. All global variables are normally like that.
 
 ## Resources and Tutorials
