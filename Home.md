@@ -9,5 +9,6 @@ We currently have seven guides available:
 * [Fortune Avenue User Guide](Fortune-Avenue-User-Guide)
 * [CSMM Users Guide (beta)](CSMM-User-Guide)
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
+* [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
 
 Many more are planned so stay tuned!
