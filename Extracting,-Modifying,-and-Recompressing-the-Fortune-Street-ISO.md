@@ -34,10 +34,10 @@ exists, it simply skips extraction and compresses the files that already exist i
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image066.png"><br>
-<sub><i>The filesystem is now ready for exploring! The _working_directory folder holds it all. So for example, \_working_directory\DATA\files\bg\langEN</i> holds environment files for the NTSC version, Fortune Street.</sub>
+<sub><i>The filesystem is now ready for exploring! The _working_directory folder holds it all. So for example, \_working_directory\DATA\files\bg\langEN holds environment files for the NTSC version, Fortune Street.</i></sub>
 </p>
 
-From here, you can swap whichever files in you would like. 
+From here, you can swap whichever files you would like. 
 
 ### Recompressing the ISO
 Once you've copied your files into their appropriate directories, you're ready to recompress the ISO and test it out in Dolphin. Go back to the **Windows** folder and **open CustomStreetManager.exe**. Click **Set Input WBFS/ISO** and select an input ISO. **This ISO can be anything because it is basically ignored when the \_working_directory folder exists.** Click **Set Output ISO** and name it something you will remember, since this will actually be our test ISO. Click **Go!**. Once the process is complete, **click Close** and **exit CSMM**. The resultant ISO is ready for testing.
