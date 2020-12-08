@@ -34,7 +34,7 @@ exists, it simply skips extraction and compresses the files that already exist i
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image066.png"><br>
-<sub><i>Your .cmpres file will now replace one of the environment files in \_working_directory\DATA\files\bg\langEN</i></sub>
+<sub><i>The filesystem is now ready for exploring! The _working_directory folder holds it all. So for example, \_working_directory\DATA\files\bg\langEN</i> holds environment files for the NTSC version, Fortune Street.</sub>
 </p>
 
 From here, you can swap whichever files in you would like. 
