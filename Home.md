@@ -7,7 +7,7 @@ We currently have eight guides available:
 * [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)
 * [Extracting, Modifying, and Recompressing the Fortune Street ISO](Extracting,-Modifying,-and-Recompressing-the-Fortune-Street-ISO)
 * [Fortune Avenue User Guide](Fortune-Avenue-User-Guide)
-* [CSMM Users Guide (beta)](CSMM-User-Guide)
+* [CSMM (Beta) Users Guide](CSMM-User-Guide)
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
 
