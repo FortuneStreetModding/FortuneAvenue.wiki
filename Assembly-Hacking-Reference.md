@@ -25,6 +25,7 @@ Some of the virtual addresses do not have a physical address. This means that th
 * https://smashboards.com/threads/assembly-guides-resources-q-a.397941/
 * http://wiki.tockdom.com/wiki/Compiler#ABI
 * https://sametwice.com/rlwinm
+* https://mkwii.com/showthread.php?tid=434
 
 ### PowerPC Reference
 * Quick Reference: http://class.ece.iastate.edu/arun/CprE281_F05/lab/labw10a/Labw10a_Files/PowerPC%20Assembly%20Quick%20Reference.htm
