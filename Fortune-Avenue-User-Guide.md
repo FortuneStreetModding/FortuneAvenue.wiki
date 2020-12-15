@@ -62,7 +62,7 @@ The **Bank** square will automatically appear as Square ID 0. _(The number in th
 </tr>
 <tr>
    <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--063.jpg"></td>
-   <td><b>Target Amount</b> is the Net Worth required to win the game on this map by default.</td>
+   <td><b>Target Amount</b> is the Net Worth required to win the game on this map. This value is actually unused by the game.</td>
 </tr>
 <tr>
    <td width = 150em><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--007.png"></td>
@@ -404,7 +404,7 @@ Since squares are 64x64, this table is a helpful reference tool for positioning 
 
 <table>
    <tr>
-      <td>3. Move the square by giving it coordinates.</td>
+      <td>3. Move the square by dragging it with the mouse or directly entering the coordinates.</td>
    </tr>
    <tr>
       <td><img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/fsuserguide/image--056.jpg"></td>
