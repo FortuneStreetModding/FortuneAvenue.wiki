@@ -23,6 +23,15 @@ The structure is as follows:
 - If the heading contains the keywords Properties, Configuration or Localization then the table contained in that section is parsed as a key value map
 - If the heading contains the keywords Background, Background Music or Venture Card then the table contained in that section is parsed as true/false list with the the string :o: denoting a true entry.
 
+## Map Configuration
+
+In this section of the map descriptor file the following properties need to be specified:
+
+| Property | Description |
+| ----- | --------- |
+| Rules | This determines the rules under which this map will be played. It can either be `Standard` or `Easy`. |
+| Theme | Which theme to use for the map. It can be either `Mario` or `Dragon Quest`. This affects visuals and music but has no effect on the actual game play. |
+
 # Cache
 
 When opening an input WBFS/ISO file, CSMM will extract its contents and you can see a new folder residing in the same directory as Fortune Avenue. The name of the folder will be the same as the WBFS/ISO you selected. This cache will be kept and reused by CSMM for the case that the same WBFS/ISO will be patched again. 
