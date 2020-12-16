@@ -34,15 +34,30 @@ In this section of the map descriptor file the following properties need to be s
 
 # FAQ
 
+### Which file types can CSMM modify?
+
+
+| Extension | File Type | Description |
+| --------- | --------- | ----------- |
+| dol | Game Binary Code | The dol file CSMM modifies around 10k bytes of data in the main.dol file. It relocates the map data tables, installs various ASM hacks (e.g. the Event Square, some bug fixes in the game, etc) and of course writes the data of the stages themselves. |
+| frb | Map File | CSMM will add (and replace existing) .frb files in this directory. |
+| csv | Localization File | The vanilla main.dol reuses the same description and names of the maps for both their easy and standard variants. CSMM allocates new messages so that it is possible to have different map names and descriptions in easy and standard mode. It will only modify the map name and description messages and leave the rest of the .csv file unmodified. That way, custom message edits will be preserved. |
+| arc | Archive | The game_sequence files are archives which CSMM needs to unpack and then pack again in order to inject new map icons. This process takes up more time to patch and is only done if any of the to be injected maps contain any non-vanilla map icons. |
+| tpl | Texture | CSMM will convert the provided map icons from .png to .tpl to insert them into the game. |
+| brlyt | UI Layout File | The brlyt files are layout files which describe how a menu looks like. In the map selection screen one of these files describes how the map icons can look like and which textures they can take. As such, in order to insert new map icons into the game, CSMM has to modify these layout files. |
+| brlan | UI Animation File | The brlan files are ui animation files which describe how a menu can animate. Even though there is no animation in the map icons, this file still needs to include the new textures for the new map icons in order to work properly. |
+
 ### Which fortune street files does CSMM modify?
 
-| File <img width=400/> | Description |
-| ---- | ----------- |
-| /sys/main.dol | CSMM modifies around 10k bytes of data in the main.dol file. It relocates the map data tables, installs various ASM hacks (e.g. the Event Square, some bug fixes in the game, etc) and of course writes the data of the stages themselves. |
-| /files/param/XXX.frb | CSMM will add (and replace existing) .frb files in this directory. |
-| /files/localize/ui_message.&ast;.csv | The vanilla main.dol reuses the same description and names of the maps for both their easy and standard variants. CSMM allocates new messages so that it is possible to have different map names and descriptions in easy and standard mode. It will only modify the map name and description messages and leave the rest of the .csv file unmodified. That way, custom message edits will be preserved. |
-| /files/game/lang&ast;/game_sequence_&ast;.arc/timg/ui_menu007_XXX.tpl <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/timg/ui_menu007_XXX.tpl <br> /files/game/game_sequence.arc/timg/ui_menu007_XXX.tpl <br> /files/game/game_sequence_wifi.arc/timg/ui_menu007_XXX.tpl | If there are any new map icons to be inserted into the game, CSMM will convert the map icons from png to tpl and add (and replace existing) ones in this location. Note that the game_sequence files are archives, as such CSMM first needs to extract them and then to repack them again. This process takes up more time to patch. |
-| /files/game/lang&ast;/game_sequence_&ast;.arc<br\>/files/game/lang&ast;/game_sequence_wifi_&ast;.arc<br\>/files/game/game_sequence.arc<br\>/files/game/game_sequence_wifi.arc | If there are any new map icons to be inserted into the game, CSMM will inject them in these files.  |
+| File | Modification Type |
+| ---- | ----------------- |
+| /sys/main.dol | Modify |
+| /files/param/XXX.frb | Add/Replace |
+| /files/localize/ui_message.&ast;.csv | Modify |
+| /files/game/game_sequence.arc <br> /files/game/game_sequence_wifi.arc <br> /files/game/lang&ast;/game_sequence_&ast;.arc <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc <br> | Unpack/Pack |
+| /files/game/game_sequence.arc/arc/timg/ui_menu007_XXX.tpl <br> /files/game/game_sequence_wifi.arc/arc/timg/ui_menu007_XXX.tpl <br> /files/game/lang&ast;/game_sequence_&ast;.arc/arc/timg/ui_menu007_XXX.tpl <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/arc/timg/ui_menu007_XXX.tpl | Add/Replace |
+| /files/game/game_sequence.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/game_sequence_wifi.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/lang&ast;/game_sequence_&ast;.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/arc/blyt/ui_menu_19_00a.brlyt | Modify |
+| /files/game/game_sequence.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/game_sequence_wifi.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/lang&ast;/game_sequence_&ast;.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/arc/anim/ui_menu_19_00a.brlan | Modify |
 
 ### What is affected by which theme is choosen?
 
