@@ -64,7 +64,7 @@ In this section of the map descriptor file the following properties need to be s
 | Mario | Dragon Quest |
 | ----- | --------- |
 | Warp Pipes | Warp Swirls |
-| Doors | Warp Swirls |
+| Doors | Portals |
 
 # Cache
 
