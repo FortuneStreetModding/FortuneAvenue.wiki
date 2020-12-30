@@ -1,4 +1,4 @@
-## Welcome to the Fortune Street Modding Wiki! 
+## Welcome to the Fortune Street Modding Wiki!
 
 We currently have eight guides available:
 
