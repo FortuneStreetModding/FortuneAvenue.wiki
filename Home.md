@@ -12,3 +12,5 @@ We currently have eight guides available:
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
 
 Many more are planned so stay tuned!
+
+...
