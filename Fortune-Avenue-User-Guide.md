@@ -12,7 +12,7 @@
    * [Change of Suits](#change-of-suits)
    * [Other Event Spaces](#other-event-spaces)
    * [Backstreets](#backstreets)
-   * [One Way Alley Doors](#one-way-alley-doors)
+   * [One Way Alley Doors](#one-way-alley-door)
    * [Lifts](#lifts)
 * [Position](#position)
    * [Origin Point](#origin-point)
