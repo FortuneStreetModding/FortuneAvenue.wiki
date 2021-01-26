@@ -59,6 +59,31 @@ In this section of the map descriptor file the following properties need to be s
 | /files/game/game_sequence.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/game_sequence_wifi.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/lang&ast;/game_sequence_&ast;.arc/arc/blyt/ui_menu_19_00a.brlyt <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/arc/blyt/ui_menu_19_00a.brlyt | Modify |
 | /files/game/game_sequence.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/game_sequence_wifi.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/lang&ast;/game_sequence_&ast;.arc/arc/anim/ui_menu_19_00a.brlan <br> /files/game/lang&ast;/game_sequence_wifi_&ast;.arc/arc/anim/ui_menu_19_00a.brlan | Modify |
 
+### Which virtual addresses in the main.dol does CSMM modify?
+
+Boom Street Addresses
+
+| Boom Street Addresses | What                     | Files                     |  Description                               |
+| --------------------- | ------------------------ | ------------------------- | ------------------------------------------ |
+|   804363c8 - 80436a87 | MapDefaultSettingsTable  | defaulttargetamounttable.cpp, tourbankruptcylimittable.cpp, tourclearranktable.cpp, tourinitialcashtable.cpp, touropponentstable.cpp, tourinitialcashtable.cpp     | Completely relocated and all references to this table are adapted to the new location. Reused as free space, space left is nulled. |
+|   80428e50 - 804298cf | MapDataTable             | backgroundtable.cpp, bgmidtable.cpp, bgsequencetable.cpp, designtypetable.cpp, frbmaptable.cpp, mapgalaxyparamtable.cpp, maporigintable.cpp, mapswitchparamtable.cpp, rulesettable.cpp, stagenameidtable.cpp      | Completely relocated and all references to this table are adapted to the new location. Reused as free space, space left is nulled. |
+|   80410648 - 80411b9b | VentureCardTable         | venturecardtable.cpp      | Completely removed and used as free space. Instead, a bitpacked table is inserted into free space and all references to this table are adapted to the new location. ASM hack to decode the bitpacked tables is inserted. Reused as free space, space left is nulled. |
+|   80436bc0 - 80436c07 | MapDescriptionTable      | mapdescriptiontable.cpp   | Completely relocated and expanded. All references to this table are adapted to the new location. ASM hack inserted to deal with the expansion. |
+|   8047f5c0 - 8047f607 | MapIconTable             | mapicontable.cpp          | Completely relocated and expanded as needed. All references to this table are adapted to the new location. ASM hack inserted to deal with the expansion. |
+|   80428978 - 80428e4f | MapDataStringTable       | maindol.cpp               | Completely removed and used as free space. |
+|   8042bc78 - 8042c23f | Unused Costume Table 1   | maindol.cpp               | Completely removed and used as free space. |
+|   8042dfc0 - 8042e22f | Unused Costume Table 2   | maindol.cpp               | Completely removed and used as free space. |
+|   8042ef30 - 8042f7ef | Unused Costume Table 3   | maindol.cpp               | Completely removed and used as free space. |
+|   801f8520 - 801f94bb | Unused MapSelectScene_E3 | maindol.cpp               | Completely removed and used as free space. |
+|   801ed6a8 - 801edab7 | Unused WorldMenuScene    | maindol.cpp               | Completely removed and used as free space. |
+|   801edad4 - 801ee71f | Unused FreePlayScene     | maindol.cpp               | Completely removed and used as free space. |
+|   801fce28 - 801ff777 | Unused SelectMapUI       | maindol.cpp               | Completely removed and used as free space. |
+|   Various addresses   | Map Expansion            | mapsetzoneorder.cpp       | Inserted several subroutines into free space and injected hooks at various locations to enable additional map slots. |
+|   Various addresses   | EventSquare              | eventsquare.cpp           | Inserted several subroutines into free space and injected hooks at various locations. |
+|   Various addresses   | PracticeBoard            | practiceboard.cpp         | Change the easy mode and standard mode practice boards. Two locations changed. |
+|   Free Space          | InternalNameTable        | internalnametable.cpp     | Inserted data for the internal name of the maps to be used as the filenames for the exported md files. No ingame relevance. |
+|   Various addresses   | Map defines Rules ASM    | rulesettable.cpp          | ASM hacks so that the map defines which rules to use (standard or easy) instead of the menu. Also makes it possible to select vacant lots in easy mode menu. |
+
 ### What is affected by which theme is choosen?
 
 | Mario | Dragon Quest |
