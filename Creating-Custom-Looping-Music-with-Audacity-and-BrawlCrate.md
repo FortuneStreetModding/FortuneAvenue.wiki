@@ -32,7 +32,7 @@ These three themes are global, meaning if you swap in multiple maps, you can sti
 </p>
 
 ### Creating a new track
-So let's finally create a theme for the environment box we made in our other guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)! We'll use the Monkey Tennis 2: Normal Court 2 theme so it fits the environment. You can find a short game rip of this track (and a ton of other music, it is an excellent source for this!) on Kingdom Hearts Insider: [Super Monkey Ball 2: Original Game Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/super-monkey-ball-2)
+So let's finally create a theme for the environment box we made in our other guide, [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)! We'll use the Monkey Tennis 2: Normal Court 2 theme so it fits the environment. You can find a short game rip of this track (and a ton of other music, it is an excellent source for this!) on Kingdom Hearts Insider: [Super Monkey Ball 2: Original Game Soundtrack](https://downloads.khinsider.com/game-soundtracks/album/super-monkey-ball-2). (The track you want is #126.)
 
 ### Normalizing the track to 0.0 dB
 **Download the MP3 file above** and save it somewhere, then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
