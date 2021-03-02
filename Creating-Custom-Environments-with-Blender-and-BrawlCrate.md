@@ -24,8 +24,6 @@
    * [Configuring shader settings](#configuring-shader-settings)
    * [Configuring material settings for fully- or partially-transparent textures](#configuring-material-settings-for-fully--or-partially-transparent-textures)
    * [Importing the default Intro and Switch camera animations](#importing-the-default-intro-and-switch-camera-animations)
-* [NTCompress](#ntcompress)
-   * [Compressing the .brres file into .cmpres](#compressing-the-brres-file-into-cmpres)
 * [Adding the Files to the Fortune Street ISO](#adding-the-files-to-the-fortune-street-iso)
    * [Moving the .cmpres file](#moving-the-cmpres-file)
    * [Moving the .scene file](#moving-the-scene-file)
