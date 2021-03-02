@@ -50,8 +50,7 @@ If you'd like to learn how to create new custom music for the game, continue for
 
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
-**Nikkums' House** *(where the most active FS modding-related discussion
-is taking place)*:\
+**Custom Street on Discord:**\
 <https://discord.gg/DE9Hn7T>
 
 **For the latest Fortune Street modding tools:**\
