@@ -26,7 +26,7 @@ There are many methods to do this, but if you have never done it before, see our
 | game        | Holds board and UI object data as well as minigame data. Uses the same language schema as bg                     |
 | effect      | Holds information about the VFX used in the game.                                                                |
 | localize    | Holds .csv files containing most in-game text.                                                                   |
-| param       | Holds .frb map files.                                                                                            |
+| param       | Holds .frb board files.                                                                                            |
 | scene       | Holds .scene files, which describe the objects in the .cmpres files in bg and their behavior (such as animation).|
 | sound       | Holds the music files as well as Itast.brsar, an Index file of sorts for the music files in the stream subfolder.|
 
@@ -38,9 +38,9 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 | Audio             | [Audacity](https://www.audacityteam.org/download/), [BrawlCrate](https://github.com/soopercool101/BrawlCrate). See our guide [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate) for more on this.|
 | Boards            | The [Fortune Avenue](https://github.com/FortuneStreetModding/FortuneAvenue/releases) board editor.     |
 | Characters        | [BrawlCrate](https://github.com/soopercool101/BrawlCrate) can replace models, textures, and materials found in the .brres files in the `chara` folder. [Blender](https://www.blender.org/download/) and other 3D modeling programs can be used to create and export models for this. |
-| Dialogue          | [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel), [LibreOffice Calc](https://www.libreoffice.org/download/download/), [Notepad++](https://notepad-plus-plus.org/downloads/), [Visual Studio Code](https://code.visualstudio.com/), and many other programs can edit CSV files. Even the Notepad built into Windows can open these files.
-| Environment       | A combination of tools. [Blender](https://www.blender.org/download/), [Autodesk FBX Converter](https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives), [BrawlCrate](https://github.com/soopercool101/BrawlCrate), [NTCompress](https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts). <br> See our guide [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate) for more on this.
-| Game Objects | [NTCompress](https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts) can decompress the .cmpres files found in the `game` folder and [its subfolders](#language-charts) and [BrawlCrate](https://github.com/soopercool101/BrawlCrate) can open and edit the resulting .brres files. This includes tile and shop models, warp panels, the casino, etc. |
+| Dialogue          | Any text editor can open the .csv files that sit on disc, even Windows' built-in Notepad.
+| Environment       | A combination of tools. [Blender](https://www.blender.org/download/), [Autodesk FBX Converter](https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives), [BrawlCrate](https://github.com/soopercool101/BrawlCrate). <br> See our guide [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate) for more on this.
+| Game Objects | [BrawlCrate](https://github.com/soopercool101/BrawlCrate) can natively open the .cmpres files found in the `game` folder and [its subfolders](#language-charts). These files include tile and shop models, warp panels, the casino, etc. |
 | Scene             | Any text editor can the .scene files found in the `scene` folder. I recommend [Notepad++](https://notepad-plus-plus.org/downloads/).
 | UI                | A program called [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) can open the .arc files in the `game` folder and edit the .brlyt UI files within. |
 
