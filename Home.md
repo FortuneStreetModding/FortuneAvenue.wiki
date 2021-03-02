@@ -10,5 +10,3 @@ We currently have eight guides available:
 * [CSMM (Beta) Users Guide](CSMM-User-Guide)
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
-
-Many more are planned so stay tuned!
