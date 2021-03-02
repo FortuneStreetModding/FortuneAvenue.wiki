@@ -55,10 +55,6 @@ This guide does not cover these topics:
 files from the .brres files)*:\
 <https://github.com/soopercool101/BrawlCrate/releases>
 
-**NTCompress.exe** *(Windows only, this is used to turn .brres files
-into .cmpres and vice versa)*:\
-<https://github.com/YYoshi241/NEWER-SMBW-LH-Scripts>
-
 **The helper files.** These include the **Castle Ground model** from Peach's Castle that you can use as a size-guide in Blender, default **Intro and Switch camera files** that work out of the box and can also be edited in BrawlCrate, and a **thin/template .scene file** that you can use to build up an entirely new scene, which is preconfigured to work with the aforementioned camera files:\ 
 <https://cdn.discordapp.com/attachments/696605668647370766/762411810295906354/fs-environment-helperfiles.zip>
 
@@ -351,31 +347,9 @@ Now that it looks okay, let's **add the Intro and Switch camera files**. You can
 <sub><i>Notice that I named my file bg003_EN.brres. This is not required yet -- bg003_EN.brres is the file that contains Peach's Castle's background for the US version, Fortune Street. The country code will vary for other versions of this game. Boom Street's English language version, if I am not mistaken, uses _UK. Your version may use a different code depending on your Wii System Language. For Fortune Street, however, it is always _EN.</i></sub>
 </p>
 
-Finally, **save the BRRES file** by going to **File > Save**. 
+This, so far, is fantastic! But we have a .brres file that we need to turn into a .cmpres file. These file types are roughly the same but .cmpres files, as their name suggests, are compressed versions. Luckily, BrawlCrate can handle this natively. **Select the main node in the left panel** (the one that I named bg003_EN.brres), then on the right side, under **Misc**, change **Compression** to **ExtendedLZ77**. 
 
-## NTCompress
-### Compressing the .brres file into .cmpres
-Now, we need to get it **compressed into a .cmpres file** that we can then **swap into a Fortune Street ISO**. We use **NTCompress.exe** for this. **Copy the ntcompress.exe file** to the same directory as the .brres file you just saved, and **open a PowerShell window to that directory**. An easy way to do this in Windows 10 is to **hold Shift**, then **right-click in the empty space** next to the .brres and ntcompress.exe files, then choose **Open PowerShell window here** in the context menu.
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image059.png"><br>
-<sub><i>I really like this shortcut a lot. Who knew that modding Fortune Street would turn you into a Windows power user? (Note: Command Prompt works just as well in this case. The commands we use will be the same.)</i></sub>
-</p>
-
-Once you have a PowerShell window open, you need to **type a command to invoke ntcompress.exe** and tell it to **compress bg003_EN.brres
-into bg003_EN.cmpres**. The command to do this is as follows:
-
-`.\ntcompress.exe -l bg003_EN.brres -o bg003_EN.cmpres`
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image061.png"><br>
-<sub><i>I think the arrows are helpful in understanding what this is actually doing, aren't they?</i></sub>
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image062.png"><br>
-<sub><i>Now we have a bg003_EN.cmpres file to swap into an ISO!</i></sub>
-</p>
+Finally, **save the CMPRES file** by going to **File > Save As**. Change the Save as Type dropdown to All Files, then update the extension of the file to be .cmpres.
 
 ## Adding the Files to the Fortune Street ISO
 ### Moving the .cmpres file
