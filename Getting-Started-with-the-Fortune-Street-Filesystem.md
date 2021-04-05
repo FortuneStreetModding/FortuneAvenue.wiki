@@ -74,7 +74,7 @@ The **Music Filename** corresponds with files found in `/files/sound/stream/`
 |         109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
 
 ### Character Files
-The character files can be found in the `/files/chara` folder, and the icons are in `/files/game`.
+Character files can be found in the `/files/chara` folder, and the icons are in `/files/game`.
 
 |  Character  | Abbreviation | Character Filename | Icon Filename |
 |:-----------:|:------------:|:------------------:|:-------------:|
