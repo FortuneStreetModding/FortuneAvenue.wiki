@@ -79,7 +79,7 @@ The **Music Filename** corresponds with files found in `/files/sound/stream/`
 ### Character Files
 Character files can be found in the `/files/chara` folder, and the icons are in `/files/game`.
 
-#### Dragon Quest:
+#### Dragon Quest
 |  Character  | Abbreviation | Character Filename | Icon Filename |
 |:-----------:|:------------:|:------------------:|:-------------:|
 |   Alena     |      aln     | ch_dq_aln.brres | ui_game_f_aln.arc |
@@ -96,7 +96,7 @@ Character files can be found in the `/files/chara` folder, and the icons are in 
 |   Stella    |      snd     | ch_dq_snd.brres | ui_game_f_snd.arc |
 |   Yangus    |      ygs     | ch_dq_ygs.brres | ui_game_f_ygs.arc |
 
-#### Super Mario:
+#### Super Mario
 |  Character  | Abbreviation | Character Filename | Icon Filename |
 |:-----------:|:------------:|:------------------:|:-------------:|
 |   Birdo     |      ctr     | ch_dq_ctr.brres | ui_game_f_ctr.arc |
@@ -113,7 +113,7 @@ Character files can be found in the `/files/chara` folder, and the icons are in 
 |    Wario    |      wro     | ch_dq_wro.brres | ui_game_f_wro.arc |
 |    Yoshi    |      yss     | ch_dq_yss.brres | ui_game_f_yss.arc |
 
-#### Other Non-Playable Characters:
+#### Other Non-Playable Characters
 These characters appear in-game but not in a playable capacity; as such, they do not have player icons.
 
 |  Character  | Abbreviation | Character Filename |
