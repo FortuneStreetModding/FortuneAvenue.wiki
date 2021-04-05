@@ -7,9 +7,12 @@
 * [File Charts](#file-charts)
    * [Background, Scene, and Music Files](#background-scene-and-music-files)
    * [Character Files](#character-files)
+      * [Dragon Quest](#dragon-quest)
+      * [Super Mario](#super-mario)
+      * [Other Non-Playable Characters](#other-non-playable-characters)
 * [Language Charts](#language-charts)
    * [Boom Street](#boom-street)
-   * [Boom Street: Unsupported Language Behavior](#boom-street-unsupported-language-behavior)
+      * [Unsupported Language Behavior in Boom Street](#unsupported-language-behavior-in-boom-street)
    * [Fortune Street](#fortune-street)
    * [Itadaki Street Wii](#itadaki-street-wii)
 * [Next Steps](#next-steps)
@@ -76,34 +79,48 @@ The **Music Filename** corresponds with files found in `/files/sound/stream/`
 ### Character Files
 Character files can be found in the `/files/chara` folder, and the icons are in `/files/game`.
 
+#### Dragon Quest:
 |  Character  | Abbreviation | Character Filename | Icon Filename |
 |:-----------:|:------------:|:------------------:|:-------------:|
 |   Alena     |      aln     | ch_dq_aln.brres | ui_game_f_aln.arc |
 |   Angelo    |      kkr     | ch_dq_kkr.brres | ui_game_f_kkr.arc |
 |   Bianca    |      bnk     | ch_dq_bnk.brres | ui_game_f_bnk.arc |
-|   Birdo     |      ctr     | ch_dq_ctr.brres | ui_game_f_ctr.arc |
-|   Bowser    |      cpa     | ch_dq_cpa.brres | ui_game_f_cpa.arc |
-|  Bowser Jr. |      cpj     | ch_dq_cpj.brres | ui_game_f_cpj.arc |
 |   Carver    |      hsn     | ch_dq_hsn.brres | ui_game_f_hsn.arc |
-|    Daisy    |      dzy     | ch_dq_dzy.brres | ui_game_f_dzy.arc |
-| Diddy Kong  |      ddk     | ch_dq_ddk.brres | ui_game_f_ddk.arc |
-| Donkey Kong |      dkk     | ch_dq_dkk.brres | ui_game_f_dkk.arc |
 | Dragonlord  |      ruo     | ch_dq_ruo.brres | ui_game_f_ruo.arc |
 |   Jessica   |      zsc     | ch_dq_zsc.brres | ui_game_f_zsc.arc |
 |   Kiryl     |      krf     | ch_dq_krf.brres | ui_game_f_krf.arc |
-|   Luigi     |      lig     | ch_dq_lig.brres | ui_game_f_lig.arc |
-|   Mario     |      mro     | ch_dq_mro.brres | ui_game_f_mro.arc |
 |   Patty     |      red     | ch_dq_red.brres | ui_game_f_red.arc |
 |   Platypunk |      mmj     | ch_dq_mmj.brres | ui_game_f_mmj.arc |
-|   Peach     |      pch     | ch_dq_pch.brres | ui_game_f_pch.arc |
 |   Princessa |      pdn     | ch_dq_pdn.brres | ui_game_f_pdn.arc |
 |   Slime     |      slm     | ch_dq_slm.brres | ui_game_f_slm.arc |
 |   Stella    |      snd     | ch_dq_snd.brres | ui_game_f_snd.arc |
+|   Yangus    |      ygs     | ch_dq_ygs.brres | ui_game_f_ygs.arc |
+
+#### Super Mario:
+|  Character  | Abbreviation | Character Filename | Icon Filename |
+|:-----------:|:------------:|:------------------:|:-------------:|
+|   Birdo     |      ctr     | ch_dq_ctr.brres | ui_game_f_ctr.arc |
+|   Bowser    |      cpa     | ch_dq_cpa.brres | ui_game_f_cpa.arc |
+|  Bowser Jr. |      cpj     | ch_dq_cpj.brres | ui_game_f_cpj.arc |
+|    Daisy    |      dzy     | ch_dq_dzy.brres | ui_game_f_dzy.arc |
+| Diddy Kong  |      ddk     | ch_dq_ddk.brres | ui_game_f_ddk.arc |
+| Donkey Kong |      dkk     | ch_dq_dkk.brres | ui_game_f_dkk.arc |
+|   Luigi     |      lig     | ch_dq_lig.brres | ui_game_f_lig.arc |
+|   Mario     |      mro     | ch_dq_mro.brres | ui_game_f_mro.arc |
+|   Peach     |      pch     | ch_dq_pch.brres | ui_game_f_pch.arc |
 |    Toad     |      knp     | ch_dq_knp.brres | ui_game_f_knp.arc |
 |   Waluigi   |      wlg     | ch_dq_wlg.brres | ui_game_f_wlg.arc |
 |    Wario    |      wro     | ch_dq_wro.brres | ui_game_f_wro.arc |
-|   Yangus    |      ygs     | ch_dq_ygs.brres | ui_game_f_ygs.arc |
 |    Yoshi    |      yss     | ch_dq_yss.brres | ui_game_f_yss.arc |
+
+#### Other Non-Playable Characters:
+These characters appear in-game but not in a playable capacity; as such, they do not have player icons.
+
+|  Character  | Abbreviation | Character Filename |
+|:-----------:|:------------:|:------------------:|
+|  Goodybag   |      odl     |   ch_en_odl.brres  |
+|  Healslime  |      hsm     |   ch_en_hsm.brres  |
+|  Lakitu     |      jgm     |   ch_en_jgm.brres  |
 
 ## Language Charts
 
@@ -120,7 +137,7 @@ The filename of those objects will also need to be altered to match the language
 |      Italian       |       langIT        |       _IT       |       bg003_IT.cmpres        |      game_board_IT.arc       |                     |
 |      Spanish       |       langES        |       _ES       |       bg003_ES.cmpres        |      game_board_ES.arc       |                     |
 
-### Boom Street: Unsupported Language Behavior
+#### Unsupported Language Behavior in Boom Street
 | Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
 |:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
 |       Dutch        |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
