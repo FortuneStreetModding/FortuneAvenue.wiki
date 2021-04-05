@@ -8,7 +8,7 @@
    * [Character Files](#character-files)
       * [Dragon Quest](#dragon-quest)
       * [Super Mario](#super-mario)
-      * [Other Non-Playable Characters](#other-non-playable-characters)
+      * [Cameo Characters](#cameo-characters)
 * [Language Charts](#language-charts)
    * [Boom Street](#boom-street)
       * [Unsupported Language Behavior in Boom Street](#unsupported-language-behavior-in-boom-street)
@@ -112,7 +112,7 @@ Character files can be found in the `/files/chara` folder, and the icons are in 
 |    Wario    |      wro     | ch_dq_wro.brres | ui_game_f_wro.arc |
 |    Yoshi    |      yss     | ch_dq_yss.brres | ui_game_f_yss.arc |
 
-#### Other Non-Playable Characters
+#### Cameo Characters
 These characters appear in-game but not in a playable capacity; as such, they do not have player icons.
 
 |  Character  | Abbreviation | Character Filename |
