@@ -122,7 +122,7 @@ These characters appear in-game but not in a playable capacity; as such, they do
 |  Lakitu     |      jgm     |   ch_en_jgm.brres  |
 
 ## Language Charts
-These charts are helpful when replacing environments in the `bg` folder, or replacing board objects in the `game` folder. Both folders utilize a similar language structure. For example, if you are using a Boom Street ISO and your System Language is set to Italian, you would need to copy your new environment box to `bg/langIT`, whereas if your language is English and you are using a Fortune Street ISO, you would need to move those same assets to `bg/langEN`. 
+These charts are helpful when replacing backgrounds in the `bg` folder or replacing board objects in the `game` folder. Both folders utilize a similar language structure. For example, if you are modifying Boom Street and your Wii System Language is set to Italian, you would need to copy your new background to `bg/langIT`, whereas if your language is English and you are modifying Fortune Street, you would need to move those same assets to `bg/langEN`. 
 
 The filename of those objects will also need to be altered to match the language folder it is being placed in. The Filename Suffix for each language and game version has been listed in the tables below, along with examples of such filenames.
 
