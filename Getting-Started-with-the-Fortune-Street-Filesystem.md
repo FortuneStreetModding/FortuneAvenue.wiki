@@ -4,7 +4,9 @@
    * [Extracting the Fortune Street ISO](#extracting-the-fortune-street-iso)
    * [Important Folders in the Filesystem and What They Do](#important-folders-in-the-filesystem-and-what-they-do)
    * [How to Edit Various Aspects of the Game](#how-to-edit-various-aspects-of-the-game)
-   * [Environment, Scene, and Music File Chart](#environment-scene-and-music-file-chart)
+* [File Charts](#file-charts)
+   * [Background, Scene, and Music Files](#background-scene-and-music-files)
+   * [Character Files](#character-files)
 * [Language Charts](#language-charts)
    * [Boom Street](#boom-street)
    * [Boom Street: Unsupported Language Behavior](#boom-street-unsupported-language-behavior)
@@ -19,7 +21,7 @@ There are many methods to do this, but if you have never done it before, see our
 ### Important Folders in the Filesystem and What They Do
 |    Folder   | Function                                                                                                         |
 |:-----------:|:-----------------------------------------------------------------------------------------------------------------|
-| bg          | Holds environments and their data. Fortune Street always uses /langEN but folder use depends on system<br> language in Boom Street. Itadaki Street uses the base folder.|
+| bg          | Holds backgrounds and their data. Fortune Street always uses /langEN but folder use depends on system<br> language in Boom Street. Itadaki Street uses the base folder.|
 | chance_card | Holds assets for each of the 128 chance cards.                                                                   |
 | chara       | Holds the character model data.                                                                                  |
 | common      | Holds the stage curtain effect, loading screen images, and save/load dialogue information.                       |
@@ -36,17 +38,18 @@ Many tools exist that are compatible with the files found in the Fortune Street 
 | Aspect            | How to Edit                        |
 |:-----------------:|:-----------------------------------|
 | Audio             | [Audacity](https://www.audacityteam.org/download/), [BrawlCrate](https://github.com/soopercool101/BrawlCrate). See our guide [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate) for more on this.|
+| Backgrounds       | A combination of tools. [Blender](https://www.blender.org/download/), [Autodesk FBX Converter](https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives), [BrawlCrate](https://github.com/soopercool101/BrawlCrate). <br> See our guide [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate) for more on this.
 | Boards            | The [Fortune Avenue](https://github.com/FortuneStreetModding/FortuneAvenue/releases) board editor.     |
 | Characters        | [BrawlCrate](https://github.com/soopercool101/BrawlCrate) can replace models, textures, and materials found in the .brres files in the `chara` folder. [Blender](https://www.blender.org/download/) and other 3D modeling programs can be used to create and export models for this. |
 | Dialogue          | Any text editor can open the .csv files that sit on disc, even Windows' built-in Notepad.
-| Environment       | A combination of tools. [Blender](https://www.blender.org/download/), [Autodesk FBX Converter](https://www.autodesk.com/developer-network/platform-technologies/fbx-converter-archives), [BrawlCrate](https://github.com/soopercool101/BrawlCrate). <br> See our guide [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate) for more on this.
 | Game Objects | [BrawlCrate](https://github.com/soopercool101/BrawlCrate) can natively open the .cmpres files found in the `game` folder and [its subfolders](#language-charts). These files include tile and shop models, warp panels, the casino, etc. |
 | Scene             | Any text editor can the .scene files found in the `scene` folder. I recommend [Notepad++](https://notepad-plus-plus.org/downloads/).
 | UI                | A program called [Switch Toolbox](https://github.com/KillzXGaming/Switch-Toolbox) can open the .arc files in the `game` folder and edit the .brlyt UI files within. |
 
-### Environment, Scene, and Music File Chart
-In the chart below, the **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street. For Boom Street, the language code used depends on your Wii's System Language setting, and English uses the `/files/bg/langUK/` folder. Itadaki Street Wii uses the parent folder `/files/bg/` with no language suffix attached.\
-The **Scene numbers** correspond with the files located in `/files/scene/`\
+## File Charts
+### Background, Scene, and Music Files
+In the chart below, the **BG numbers** correspond with the files located in `/files/bg/langEN/` for Fortune Street. For Boom Street, the language code used depends on your Wii's System Language setting, and English uses the `/files/bg/langUK/` folder. Itadaki Street Wii uses the parent folder `/files/bg/` with no language suffix attached.
+The **Scene numbers** correspond with the files located in `/files/scene/`
 The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
 | BG and Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
@@ -69,6 +72,38 @@ The **Music Filename** corresponds with files found in `/files/sound/stream/`
 |         107        | Alefgard           |            Yes            | 35_BGM_MAP_ALEFGARD.brstm  |
 |         108        | Alltrades Abbey    |            Yes            | 36_BGM_MAP_DHAMA.brstm     |
 |         109        | The Observatory    |            Yes            | 37_BGM_MAP_ANGEL.brstm     |
+
+### Character Files
+The character files can be found in the `/files/chara` folder, and the icons are in `/files/game`.
+
+|  Character  | Abbreviation | Character Filename | Icon Filename |
+|:-----------:|:------------:|:------------------:|:-------------:|
+|   Alena     |      aln     | ch_dq_aln.brres | ui_game_f_aln.arc |
+|   Angelo    |      kkr     | ch_dq_kkr.brres | ui_game_f_kkr.arc |
+|   Bianca    |      bnk     | ch_dq_bnk.brres | ui_game_f_bnk.arc |
+|   Birdo     |      ctr     | ch_dq_ctr.brres | ui_game_f_ctr.arc |
+|   Bowser    |      cpa     | ch_dq_cpa.brres | ui_game_f_cpa.arc |
+|  Bowser Jr. |      cpj     | ch_dq_cpj.brres | ui_game_f_cpj.arc |
+|   Carver    |      hsn     | ch_dq_hsn.brres | ui_game_f_hsn.arc |
+|    Daisy    |      dzy     | ch_dq_dzy.brres | ui_game_f_dzy.arc |
+| Diddy Kong  |      ddk     | ch_dq_ddk.brres | ui_game_f_ddk.arc |
+| Donkey Kong |      dkk     | ch_dq_dkk.brres | ui_game_f_dkk.arc |
+| Dragonlord  |      ruo     | ch_dq_ruo.brres | ui_game_f_ruo.arc |
+|   Jessica   |      zsc     | ch_dq_zsc.brres | ui_game_f_zsc.arc |
+|   Kiryl     |      krf     | ch_dq_krf.brres | ui_game_f_krf.arc |
+|   Luigi     |      lig     | ch_dq_lig.brres | ui_game_f_lig.arc |
+|   Mario     |      mro     | ch_dq_mro.brres | ui_game_f_mro.arc |
+|   Patty     |      red     | ch_dq_red.brres | ui_game_f_red.arc |
+|   Platypunk |      mmj     | ch_dq_mmj.brres | ui_game_f_mmj.arc |
+|   Peach     |      pch     | ch_dq_pch.brres | ui_game_f_pch.arc |
+|   Princessa |      pdn     | ch_dq_pdn.brres | ui_game_f_pdn.arc |
+|   Slime     |      slm     | ch_dq_slm.brres | ui_game_f_slm.arc |
+|   Stella    |      snd     | ch_dq_snd.brres | ui_game_f_snd.arc |
+|    Toad     |      knp     | ch_dq_knp.brres | ui_game_f_knp.arc |
+|   Waluigi   |      wlg     | ch_dq_wlg.brres | ui_game_f_wlg.arc |
+|    Wario    |      wro     | ch_dq_wro.brres | ui_game_f_wro.arc |
+|   Yangus    |      ygs     | ch_dq_ygs.brres | ui_game_f_ygs.arc |
+|    Yoshi    |      yss     | ch_dq_yss.brres | ui_game_f_yss.arc |
 
 ## Language Charts
 
