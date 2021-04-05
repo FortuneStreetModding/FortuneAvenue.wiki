@@ -55,7 +55,7 @@ In the chart below, the **BG numbers** correspond with the files located in `/fi
 The **Scene numbers** correspond with the files located in `/files/scene/`
 The **Music Filename** corresponds with files found in `/files/sound/stream/`
 
-| BG and Scene Number| Associated Map Name| Do Environment Swaps Work?| Associated Music Filename  |
+| BG and Scene Number| Associated Map Name| Do Background Swaps Work? | Associated Music Filename  |
 |:------------------:|:------------------:|:-------------------------:|:--------------------------:|
 |         001        | Yoshi's Island     |            No             | 20_BGM_MAP_YOSHI.brstm     |
 |         002        | Mario Circuit      |            Yes            | 21_BGM_MAP_CIRCUIT.brstm   |
