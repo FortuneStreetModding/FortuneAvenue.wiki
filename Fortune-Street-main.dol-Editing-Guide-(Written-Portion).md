@@ -1,4 +1,4 @@
-# Fortune Street main.dol Editing Guide
+# Fortune Street main.dol Editing Guide (Written Portion)
 ## By MysticMismagius
 With codes from Deflaktor, Nikkums, and Noah Schroeder
 
