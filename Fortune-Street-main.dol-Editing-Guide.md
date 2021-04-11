@@ -12,13 +12,13 @@ With codes from Deflaktor, Nikkums, and Noah Schroeder
 
 [Editing the main.dol file](#editing-the-maindol-file)
 
-[Hexadecimal Numbers Are Weird](hexadecimal-numbers-are-weird)
+[Hexadecimal Numbers Are Weird](#hexadecimal-numbers-are-weird)
 
-[CSMM’s Effect on the Main.dol file](csmms-effect-on-the-maindol-file)
+[CSMM’s Effect on the Main.dol file](#csmms-effect-on-the-maindol-file)
 
-[File Hygiene and Version Differences]
+[File Hygiene and Version Differences](#file-hygiene-and-version-differences)
 
-[External Links]
+[External Links](#external-links)
 
 ## The Basics
 
@@ -97,7 +97,7 @@ Click on a byte of data and type directly into it to edit it. When you do this i
 
 This indicates that the byte has been changed from the last saved version of the file. If you save the edited main.dol file, the text will return to its normal color. This feature may not exist on your hex editor if you are not using HxD. Either way, remember to save often or risk losing everything you’ve worked on.
 
-##Hexadecimal Numbers Are Weird
+## Hexadecimal Numbers Are Weird
 
 Some of the edits in this guide will require you to convert a decimal number of your choice into hexadecimal. For example, a few of the edits require you to enter the number of a venture card so that the game knows to use the effect of that card. Say that you wanted to use card 79 for one such edit. If you just typed in “79” in the offset, you would end up seeing the effects of card 121. This happens because 79 in hexadecimal is 121 in decimal form (and 79 in decimal is 4F in hexadecimal). Unless you are able to translate decimal to hexadecimal and vice versa in your head, you will need a calculator that handles this translation.
 
@@ -118,22 +118,95 @@ Every percentage calculation edit that we currently know of in Fortune Street is
 
 ## CSMM’s Effect on the main.dol file
 
+Some modders may be using the Custom Street Mod Manager (CSMM) and making main.dol edits for the same ROM. While this can be done, do note that the CSMM makes its own changes to the main.dol file when it is used. 
 
+Some main.dol edits are rendered useless by CSMM’s .md file. These include:
+* Making Easy mode boards load in Standard mode (CSMM allows the user to change the difficulty mode that boards load in on a board-by-board basis)
+* Changing the venture card deck on a board 
+* Changing which characters appear in Tour Mode
+* Changing the default Target Net Worth and Initial Cash on a board
 
+If you use CSMM and want to make these kinds of changes, export an .md file for the board you want to alter, make the changes there, and then import the edited .md file when you’re ready to install the map. The .md file is fairly straightforward to edit: just use a plain text editor like Notepad or TextEdit and write your desired changes in the place of the thing you want to be changed.
 
+CSMM also makes other edits to the main.dol. For example, in a vanilla copy of Fortune Street, the board names and descriptions point to the same lines of text for the Easy mode and Standard mode versions of a board. CSMM makes new lines of text for the Easy mode half, separating the text for these boards so that you can write different names and descriptions for the same board on different sides. In order to tell the game to point to the new lines when pulling up the description for boards on the Easy mode half, CSMM makes a change to the main.dol. If one were to put a vanilla main.dol (or a main.dol edited from vanilla) into an ISO edited with CSMM, they would find something like this when they select a board:
 
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830694448877797397/Borked_text.png" width="675">
+<p align="center"><sub><i>I don't even know what that title is supposed to be.</i></sub>
+</p>
 
+For the purposes of main.dol editing, this means that you’ll have to handle your ISO in a specific way so nothing breaks when CSMM gets involved. Here is the best way to edit the main.dol file with CSMM in mind, starting from a vanilla Fortune Street ROM:
+1. Extract the main.dol file from your .iso
+2. Make your desired edits to the main.dol 
+3. Inject the edited main.dol into the .iso
+4. Use CSMM to install maps and make CSMM-exclusive changes. 
 
+## File Hygiene and Version Differences
 
+The main.dol, being the main executable for Wii games, is a very sensitive file. If you mess up at all with your edits (and you will mess it up the first time), you may end up with various game-breaking errors.
 
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830695783481212948/ERROR_002.png" width="675">
+<p align="center"><sub><i>If this message shows up when you try to boot the game, your main.dol is super borked.</i></sub>
+</p>
 
+You need backups, basically. And considering both the game and CSMM have version differences that impact the main.dol file, you will need multiple backups depending on what you use.
 
+First, let’s go over the game itself. The PAL version of the game (known as Boom Street) has multi-language support, while the NTSC versions (Fortune Street and Itadaki Street Wii) do not. This is important because the existence of multi-language support shifts the addresses in Boom Street’s main.dol by roughly 54 bytes. Therefore, if you edit a main.dol from Boom Street and then try to insert it into Fortune/Itadaki Street, or vice versa, it WILL NOT WORK and your game will refuse to boot. Make sure your main.dol is for the correct version before you begin. The easiest way to ensure that you have a main.dol of the correct version is as follows: extract a main.dol from a vanilla ROM, then when you’re done editing it, reinject that main.dol into the same ROM or a copy thereof.
 
+I am American and work with Fortune Street, so the values I use for the spreadsheet portion of this guide work with the NTSC versions of the game. If you are working with Boom Street, Deflaktor made a calculator that you can use to follow along. 
 
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830696609419362354/7._Calculator.png" width="675">
 
+Simply plug the offset values from the spreadsheet into “Fortune Street File”, and the offset for Boom Street will appear in “Boom Street File”.
 
+Now let’s go over CSMM. There are two current versions of CSMM: the .NET version, and the Qt version. Both of these make changes to the main.dol file when you use them to install maps into your .iso, and the changes each version makes seem to be different. If you use CSMM, do NOT mix the .NET and Qt versions with the same main.dol file. If you do, this error message will appear, and the game will refuse to boot.
 
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830697031764017172/8._CSMM_Versions_Dont_Mix.png" width="675">
+<p align="center"><sub><i>I had to learn this one the hard way, when CSMM Qt had just come out.</i></sub>
+</p>
 
+At the bare minimum, you should have two copies of the main.dol.
+1. A copy extracted straight from the vanilla ROM that you never touch. Make copies of this main.dol whenever you want to make a new edited version.
+2. A copy that you edit directly.
 
+This is sufficient if you don’t use CSMM at all and only work with one version of Fortune Street. You can make as many copies of the vanilla main.dol as you need, so if your edits somehow break you can start over with a new copy.
 
+If you use CSMM, you will need to add one or two more copies to your main.dol folder. This is done by putting your edited (but not affected by any version of CSMM) copy into the .iso, using CSMM on it, and then extracting the main.dol file from the ROM that CSMM generates. If you use both versions of CSMM, you will need to do this twice: once for the .NET version and again for the Qt version.
 
+If you use both the NTSC and PAL versions of the game, then you will have to double the amount of copies you use. Your vanilla, edited, and applicable CSMM versions of the main.dol will each need an additional copy, so they each have one copy for Fortune/Itadaki Street and one for Boom Street.
+
+[As mentioned earlier,](#extraction-and-injection) only the ".dol extension matters to the filesystem manager, so don't feel obligated to name all of these backup files "main.dol". They should each have a name that indicates the necessary information so you don't get them mixed up. For example, here's what my main.dol folder looks like:
+
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830699061593505792/Screen_Shot_2021-04-11_at_3.01.12_AM.png" width="675">
+<p align="center"><sub><i>I use both versions of CSMM, but only use the NTSC version of the game. If I were using PAL also, I would include "NTSC" or "PAL" at the beginning of each filename to distinguish the two.</i></sub>
+</p>
+
+Yes, this is a lot of files and a lot of work. It’s still far better than having to redo the entire editing process from scratch when you change game or CSMM versions. I had to remake all of my main.dol edits from scratch when CSMM Qt came out, and I 0/10 do not recommend.
+
+## External Links
+
+* Online Hexadecimal Calculator: https://www.calculator.net/hex-calculator.html 
+
+* Magic Number/Shift generator: https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm
+
+This is an old website that you have to access through the Wayback Machine, so it’s a bit slow to load for me. Despite this, it gets the job done. If you have something newer, feel free to use that.
+
+* Unused character color textures: https://mega.nz/folder/X3AW2Ryb#PT0GwIkc3XQqBxbwOYzTNQ
+
+Through main.dol editing, you can provide access to four dummied out character UI colors, as well as changing the hex code of any character UI color. But the shop models, tile color, and squares on the minimap will not change color, because those are textures that need to be edited separately. 
+
+* Google Office versions of this guide:
+
+Doc: https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ 
+
+Spreadsheet: https://docs.google.com/spreadsheets/d/1F8uVgTjJztocHCTGh5NZAYghoriBB6YVTgjD_abM1P8 
+
+Google Office is quick to edit, and it’s where I originally wrote this guide before posting it to GitHub. Instant updates will be made here whenever I learn something new.
+
+* Custom Street Discord Server: https://discord.com/invite/DE9Hn7T 
+
+This is where the most active Fortune Street modding discussion happens. If you have any questions, comments, have found an error in this guide, or have made a new discovery, let me know here.
