@@ -12,9 +12,9 @@ With codes from Deflaktor, Nikkums, and Noah Schroeder
 
 [Editing the main.dol file](#editing-the-maindol-file)
 
-[Hexadecimal Numbers Are Weird]
+[Hexadecimal Numbers Are Weird](hexadecimal-numbers-are-weird)
 
-[CSMM’s Effects on the Main.dol file]
+[CSMM’s Effect on the Main.dol file](csmms-effect-on-the-maindol-file)
 
 [File Hygiene and Version Differences]
 
@@ -43,6 +43,8 @@ This is the format for displaying edits for this guide.
 **Original Bytes:** The bytes to be edited, as they exist on the vanilla game’s main.dol.
 
 **Patched Bytes:** The bytes after editing. Many of these edits contain at least one variable, as shown by either a set of question marks (??), or a letter higher than F (XX). This means that the edit is customizable to your tastes. It will function slightly differently depending on what you set the variable to, but as long as the non-variable parts of the edit are the same, the code should work.
+
+**Notes:** A lot of these edits aren't really self-explanatory. Notes provide more detailed information on what an edit does, and provides other information you may need to know while editing that part of the main.dol.
 
 **Author:** The person who made/discovered the edit. Many of these edits were not discovered by me, and I could not have made this guide without the help of the talented modders who discovered them!
 
@@ -92,6 +94,29 @@ The black text on the right side of the window is the hex digits in the middle, 
 Click on a byte of data and type directly into it to edit it. When you do this in HxD, the text will turn red: 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/830691200671547402/Red_Text.png" width="675">
+
+This indicates that the byte has been changed from the last saved version of the file. If you save the edited main.dol file, the text will return to its normal color. This feature may not exist on your hex editor if you are not using HxD. Either way, remember to save often or risk losing everything you’ve worked on.
+
+##Hexadecimal Numbers Are Weird
+
+Some of the edits in this guide will require you to convert a decimal number of your choice into hexadecimal. For example, a few of the edits require you to enter the number of a venture card so that the game knows to use the effect of that card. Say that you wanted to use card 79 for one such edit. If you just typed in “79” in the offset, you would end up seeing the effects of card 121. This happens because 79 in hexadecimal is 121 in decimal form (and 79 in decimal is 4F in hexadecimal). Unless you are able to translate decimal to hexadecimal and vice versa in your head, you will need a calculator that handles this translation.
+
+The calculator apps that come with Windows and Mac computers have a Programmer mode that can convert decimal to hexadecimal and vice versa. If you are on Linux, or otherwise cannot access these apps, look up “hexadecimal calculator” on any search engine and one should pop up.
+
+Additionally, some edits require percentage calculation through the main.dol. In order to do this, you need two values: a “magic number” and a “shift”. To be honest, I don’t know how this works well enough to explain it, so I had Noah Schroeder write up a quick explanation on them.
+
+_“Calculations like the balloon port and tax office (Or any percentage calculation that involves your assets) can be calculated on this site:_
+
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/830692854748807208/Hackers_Delight.png" width="675">
+
+_By putting in a divisor, you essentially are putting in the X in 100/X = Y%. If you want it to be 5%, you would do 20, for 10% it would be 10, for 50%, it would be 2. Thus, saying that you can choose any % you want is a bit of a stretch, as if you are looking for a specific number, it has to be a factor of 100, like 50, 25, 20, 10, ect. I haven't tried to see if it rounds to the nearest percent if you try something like 7 or 3.”_
+
+_Then you look at the first line, and it will tell you the hex you need to alter. 5% (20) has 6666 6667. But, the specific way that it's calculated needs to be in shifts, since 6666 6667 could mean a lot of different numbers without knowing the specific shift count. The website will also tell you the shift amount, and the way how you write the shift in hex form is by adding 0670 in hex for every shift. (Remember that in hex, 0 is a number) So, a shift of 0 is 06 70, a shift of 1 is 0E70, 2 is 1670, 3 is 1E70, four is 2670, ect.”_
+
+Every percentage calculation edit that we currently know of in Fortune Street is signed.
+
+## CSMM’s Effect on the main.dol file
 
 
 
