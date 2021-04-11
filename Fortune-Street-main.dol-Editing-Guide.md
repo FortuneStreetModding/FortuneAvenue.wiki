@@ -191,6 +191,8 @@ Yes, this is a lot of files and a lot of work. It’s still far better than havi
 
 * Online Hexadecimal Calculator: https://www.calculator.net/hex-calculator.html 
 
+* Deflaktor's Fortune Street Address Calculator: https://fortunestreetmodding.github.io/calculator
+
 * Magic Number/Shift generator: https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm
 
 This is an old website that you have to access through the Wayback Machine, so it’s a bit slow to load for me. Despite this, it gets the job done. If you have something newer, feel free to use that.
