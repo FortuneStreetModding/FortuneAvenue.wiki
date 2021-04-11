@@ -10,4 +10,4 @@ We currently have nine guides available:
 * [CSMM (Beta) Users Guide](CSMM-User-Guide)
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
-* [Fortune Street main.dol Editing Guide (Written Portion)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide)
+* [Fortune Street main.dol Editing Guide (Written Portion)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion))
