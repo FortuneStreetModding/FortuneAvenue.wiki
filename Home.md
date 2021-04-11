@@ -1,6 +1,6 @@
 ## Welcome to the Fortune Street Modding Wiki!
 
-We currently have eight guides available:
+We currently have nine guides available:
 
 * [Getting Started with the Fortune Street Filesystem](Getting-Started-with-the-Fortune-Street-Filesystem)
 * [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)
@@ -10,3 +10,4 @@ We currently have eight guides available:
 * [CSMM (Beta) Users Guide](CSMM-User-Guide)
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
+* [Fortune Street main.dol Editing Guide (Written Portion)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide)
