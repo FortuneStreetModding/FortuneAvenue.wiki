@@ -189,32 +189,32 @@ Yes, this is a lot of files and a lot of work. It’s still far better than havi
 
 ## External Links
 
-* Fortune Street main.dol Editing Guide (Tabular Portion, Part 1): https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion,-Part-1)
+* [Fortune Street main.dol Editing Guide (Tabular Portion, Part 1)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion,-Part-1))
 
 * Fortune Street main.dol Editing Guide (Tabular Portion, Part 2): UNDER CONSTRUCTION
 
 * Fortune Street main.dol Editing Guide (Tabular Portion, Part 3): UNDER CONSTRUCTION
 
-* Online Hexadecimal Calculator: https://www.calculator.net/hex-calculator.html 
+* [Online Hexadecimal Calculator](https://www.calculator.net/hex-calculator.html)
 
-* Deflaktor's Fortune Street Address Calculator: https://fortunestreetmodding.github.io/calculator
+* [Deflaktor's Fortune Street Address Calculator](https://fortunestreetmodding.github.io/calculator)
 
-* Magic Number/Shift generator: https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm
+* [Magic Number/Shift generator](https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm)
 
 This is an old website that you have to access through the Wayback Machine, so it’s a bit slow to load for me. Despite this, it gets the job done. If you have something newer, feel free to use that.
 
-* Unused character color textures: https://mega.nz/folder/X3AW2Ryb#PT0GwIkc3XQqBxbwOYzTNQ
+* [Unused character color textures](https://mega.nz/folder/X3AW2Ryb#PT0GwIkc3XQqBxbwOYzTNQ)
 
 Through main.dol editing, you can provide access to four dummied out character UI colors, as well as changing the hex code of any character UI color. But the shop models, tile color, and squares on the minimap will not change color, because those are textures that need to be edited separately. 
 
 * Google Office versions of this guide:
 
-Written Portion: https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ 
+> *[Written Portion](https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ)*
 
-Tabular Portion: https://docs.google.com/spreadsheets/d/1F8uVgTjJztocHCTGh5NZAYghoriBB6YVTgjD_abM1P8 
+> *[Tabular Portion](https://docs.google.com/spreadsheets/d/1F8uVgTjJztocHCTGh5NZAYghoriBB6YVTgjD_abM1P8)* 
 
 Google Office is quick to edit, and it’s where I originally wrote this guide before posting it to GitHub. Instant updates will be made here whenever I learn something new.
 
-* Custom Street Discord Server: https://discord.com/invite/DE9Hn7T 
+* [Custom Street Discord Server](https://discord.com/invite/DE9Hn7T)
 
 This is where the most active Fortune Street modding discussion happens. If you have any questions, comments, have found an error in this guide, or have made a new discovery, let me know here.
