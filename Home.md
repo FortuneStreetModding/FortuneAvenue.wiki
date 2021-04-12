@@ -11,3 +11,4 @@ We currently have nine guides available:
 * [Assembly Hacking Reference](Assembly-Hacking-Reference)
 * [Vanilla Venture Card Statistics](Vanilla-Venture-Card-Statistics)
 * [Fortune Street main.dol Editing Guide (Written Portion)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion))
+* [Fortune Street main.dol Editing Guide (Tabular Portion, Part 1)](https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Tabular-Portion,-Part-1))
