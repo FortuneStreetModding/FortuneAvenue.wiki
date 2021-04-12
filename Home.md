@@ -1,6 +1,6 @@
 ## Welcome to the Fortune Street Modding Wiki!
 
-We currently have nine guides available:
+We currently have ten guides available:
 
 * [Getting Started with the Fortune Street Filesystem](Getting-Started-with-the-Fortune-Street-Filesystem)
 * [Creating Custom Environments with Blender and BrawlCrate](Creating-Custom-Environments-with-Blender-and-BrawlCrate)
