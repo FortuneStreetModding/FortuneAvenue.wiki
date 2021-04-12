@@ -105,14 +105,14 @@ The calculator apps that come with Windows and Mac computers have a Programmer m
 
 Additionally, some edits require percentage calculation through the main.dol. In order to do this, you need two values: a “magic number” and a “shift”. To be honest, I don’t know how this works well enough to explain it, so I had Noah Schroeder write up a quick explanation on them.
 
-_“Calculations like the balloon port and tax office (Or any percentage calculation that involves your assets) can be calculated on this site:_
+> _“Calculations like the balloon port and tax office (Or any percentage calculation that involves your assets) can be calculated on this site:_
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/830692854748807208/Hackers_Delight.png" width="675">
 
-_By putting in a divisor, you essentially are putting in the X in 100/X = Y%. If you want it to be 5%, you would do 20, for 10% it would be 10, for 50%, it would be 2. Thus, saying that you can choose any % you want is a bit of a stretch, as if you are looking for a specific number, it has to be a factor of 100, like 50, 25, 20, 10, ect. I haven't tried to see if it rounds to the nearest percent if you try something like 7 or 3.”_
+> _By putting in a divisor, you essentially are putting in the X in 100/X = Y%. If you want it to be 5%, you would do 20, for 10% it would be 10, for 50%, it would be 2. Thus, saying that you can choose any % you want is a bit of a stretch, as if you are looking for a specific number, it has to be a factor of 100, like 50, 25, 20, 10, ect. I haven't tried to see if it rounds to the nearest percent if you try something like 7 or 3.”_
 
-_Then you look at the first line, and it will tell you the hex you need to alter. 5% (20) has 6666 6667. But, the specific way that it's calculated needs to be in shifts, since 6666 6667 could mean a lot of different numbers without knowing the specific shift count. The website will also tell you the shift amount, and the way how you write the shift in hex form is by adding 0670 in hex for every shift. (Remember that in hex, 0 is a number) So, a shift of 0 is 06 70, a shift of 1 is 0E70, 2 is 1670, 3 is 1E70, four is 2670, ect.”_
+> _Then you look at the first line, and it will tell you the hex you need to alter. 5% (20) has 6666 6667. But, the specific way that it's calculated needs to be in shifts, since 6666 6667 could mean a lot of different numbers without knowing the specific shift count. The website will also tell you the shift amount, and the way how you write the shift in hex form is by adding 0670 in hex for every shift. (Remember that in hex, 0 is a number) So, a shift of 0 is 06 70, a shift of 1 is 0E70, 2 is 1670, 3 is 1E70, four is 2670, ect.”_
 
 Every percentage calculation edit that we currently know of in Fortune Street is signed.
 
