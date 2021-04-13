@@ -127,7 +127,7 @@ These charts are helpful when replacing backgrounds in the `bg` folder or replac
 The filename of those objects will also need to be altered to match the language folder it is being placed in. The Filename Suffix for each language and game version has been listed in the tables below, along with examples of such filenames.
 
 ### Boom Street
-| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Background Filename  | Example Game Object Filename | Notes               |
 |:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
 |      English       |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
 |      French        |       langFR        |       _FR       |       bg003_FR.cmpres        |      game_board_FR.arc       |                     |
@@ -136,14 +136,14 @@ The filename of those objects will also need to be altered to match the language
 |      Spanish       |       langES        |       _ES       |       bg003_ES.cmpres        |      game_board_ES.arc       |                     |
 
 #### Unsupported Language Behavior in Boom Street
-| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Background Filename  | Example Game Object Filename | Notes               |
 |:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
 |       Dutch        |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
 | Simplified Chinese |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
 |Traditional Chinese |       langUK        |       _UK       |       bg003_UK.cmpres        |      game_board_UK.arc       |                     |
 
 ### Fortune Street
-| Wii System Language| Which Folder is Used| Filename Suffix | Example Environment Filename | Example Game Object Filename | Notes               |
+| Wii System Language| Which Folder is Used| Filename Suffix | Example Background Filename  | Example Game Object Filename | Notes               |
 |:------------------:|:-------------------:|:---------------:|:----------------------------:|:----------------------------:|:--------------------|
 |        ANY         |       langEN        |       _EN       |       bg003_EN.cmpres        |      game_board_EN.arc       |                     |
 
