@@ -9,6 +9,8 @@ This will create an initial profile `C:\dolphin-wiimmfi\User` which can then be 
 
 3. Download [Wiimmfi Unbanner](https://github.com/FortuneStreetModding/FortuneAvenue/files/6373048/Wiimmfi.Unbanner.zip) and start it. Type the path `C:\dolphin-wiimmfi` when being prompted for it. 
 
+It closed abruptly without feedback, but it should have patched your user profile correctly.
+
 4. Start Dolphin and start up your CSMM patched version of Fortune Street. Create a profile and start up wiimmfi.
 
 You can now play on wiimmfi.
